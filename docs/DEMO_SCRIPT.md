@@ -5,7 +5,7 @@ Nine and a half minutes, for the Chief Underwriting Officer, the Compliance lead
 ## Before you start
 
 1. `make run`, or open your deployed link. Go to **Controls** and press **Reset the demo**. The clock starts at 9 a.m. on Tuesday, January 5, 2027.
-2. Look at the header. **Live agents** means a key is set. **Recorded agent runs** means the model's answers were saved from an earlier run. Say which one your audience is seeing. With live agents, reset at least fifteen minutes early so the first seven files are read before you begin.
+2. Look at the header. **Live agents** means a key is set. **Recorded agent runs** means the model's answers were saved from an earlier run. Say which one your audience is seeing. Either way, the seven files in the queue open with their recorded runs. With a key, Tolland is read live as your audience watches, and so is any file you press **Read again** on.
 3. Choose **Maya Ortiz** in the top right. Close other tabs. Zoom the browser to 110%.
 4. Have this open on a second screen.
 
@@ -17,7 +17,7 @@ Nine and a half minutes, for the Chief Underwriting Officer, the Compliance lead
 |---|---|
 | **Queue**, as Maya | "Dana told us three things. Brokers wait three working days for a first answer, while they send the same business to other insurers. Underwriters spend time on business you don't want. And the worst mistake is a wrong insured value, because the price hangs on it." |
 | | "First Read does the first read. Your people make every decision. Everything here is synthetic. The inbox and the policy system are stand-ins, and no message is sent." |
-| Point to the header | "The agents today are [live / recorded from a real run]. The checks around them run for real either way." |
+| Point to the header | "These seven were read before we started, and the runs were recorded. The checks around them run for real." *With a key:* "Later you will see one read live." |
 
 ### 0:40 The queue (50 seconds)
 

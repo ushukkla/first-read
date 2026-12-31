@@ -10,7 +10,7 @@ from fastapi.testclient import TestClient
 
 from firstread import controls
 from firstread.agents.orchestrator import RunRefused
-from firstread.api.server import create_server
+from firstread.api.server import LEFT_IN_INBOX, create_server
 from firstread.app_state import build
 from firstread.audit import SYSTEM
 from firstread.domain.guide import RULES_PATH, Guide, GuideProblem
@@ -69,6 +69,28 @@ def test_the_daily_limit_applies_to_live_runs(settings, monkeypatch):
     sid, _ = app.desk.receive(eml("tolland"))
     with pytest.raises(RunRefused, match="Today's limit"):
         app.first_read.start(sid, SYSTEM, mode="live", background=False)
+
+
+def test_a_reset_costs_nothing_and_does_not_clear_the_limit(settings, monkeypatch):
+    """A public link with a key: anyone can press reset."""
+    from firstread.agents import orchestrator
+
+    started = []
+    monkeypatch.setattr(orchestrator, "LiveClient", lambda s: started.append(1) or type("Down", (), {"mode": "live", "model": "m", "create": lambda *a, **k: (_ for _ in ()).throw(orchestrator.ModelError("no network in tests"))})())
+    with TestClient(create_server(replace(settings, mode="auto", api_key="not-a-key", daily_run_limit=1))) as client:
+        for _ in range(2):
+            wait_until_read(client)
+            files = client.get("/api/files").json()["files"]
+            assert len(files) == 7 and not started and {client.get(f"/api/files/{f['id']}").json()["runs"][0]["mode"] for f in files} == {"replay"}
+            client.post("/api/demo/reset")
+        wait_until_read(client)
+        sid = client.post(f"/api/mailbox/{LEFT_IN_INBOX}/deliver").json()["file"]
+        wait_until_read(client, sid)
+        assert client.get(f"/api/files/{sid}").json()["runs"][0]["mode"] == "live" and started
+        client.post("/api/demo/reset")
+        wait_until_read(client)
+        sid = client.post(f"/api/mailbox/{LEFT_IN_INBOX}/deliver").json()["file"]
+        assert client.get(f"/api/files/{sid}").json()["runs"] == [], "the limit of one was used before the reset"
 
 
 # --- the API

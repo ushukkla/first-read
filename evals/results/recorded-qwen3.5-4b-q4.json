@@ -3,8 +3,8 @@
  "note": null,
  "mode": "replay",
  "model": "qwen3.5-4b-q4",
- "ran_at": "2026-12-31T01:58:46+00:00",
- "release": "R-09B83B46",
+ "ran_at": "2026-12-31T15:46:30+00:00",
+ "release": "R-D963B2CB",
  "summary": {
   "submissions": 16,
   "checkpoints": 19,
@@ -99,7 +99,7 @@
           "display": "2200 Stanley Avenue",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 63,
+          "fact_id": 65,
           "field": "address",
           "item_no": "1",
           "place": "Schedule of Values!B5",
@@ -118,7 +118,7 @@
           "display": "915 Matzinger Road",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 75,
+          "fact_id": 77,
           "field": "address",
           "item_no": "2",
           "place": "Schedule of Values!B6",
@@ -137,7 +137,7 @@
           "display": "1480 Triplett Boulevard",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 87,
+          "fact_id": 89,
           "field": "address",
           "item_no": "3",
           "place": "Schedule of Values!B7",
@@ -166,7 +166,7 @@
           "display": "2200 Stanley Avenue",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 63,
+          "fact_id": 65,
           "field": "address",
           "item_no": "1",
           "place": "Schedule of Values!B5",
@@ -190,7 +190,7 @@
           "display": "915 Matzinger Road",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 75,
+          "fact_id": 77,
           "field": "address",
           "item_no": "2",
           "place": "Schedule of Values!B6",
@@ -214,7 +214,7 @@
           "display": "1480 Triplett Boulevard",
           "document": "Delmar_SOV.xlsx",
           "document_id": "TF-1001-D6",
-          "fact_id": 87,
+          "fact_id": 89,
           "field": "address",
           "item_no": "3",
           "place": "Schedule of Values!B7",
@@ -259,7 +259,7 @@
        "text": "The business had one closed water damage claim in February 2024 in Dayton."
       }
      ],
-     "run_id": "f936ac646e1d",
+     "run_id": "057dab51d411",
      "seq": 27,
      "why": "The insured value is $18,400,000, which is above the $10,000,000 threshold for consider quoting, and there are no open questions."
     },
@@ -342,7 +342,7 @@
          "display": "2200 Stanley Avenue",
          "document": "Delmar_SOV.xlsx",
          "document_id": "TF-1001-D3",
-         "fact_id": 8,
+         "fact_id": 1,
          "field": "address",
          "item_no": "1",
          "place": "Schedule of Values!B5",
@@ -361,7 +361,7 @@
          "display": "915 Matzinger Road",
          "document": "Delmar_SOV.xlsx",
          "document_id": "TF-1001-D3",
-         "fact_id": 20,
+         "fact_id": 13,
          "field": "address",
          "item_no": "2",
          "place": "Schedule of Values!B6",
@@ -380,7 +380,7 @@
          "display": "1480 Triplett Boulevard",
          "document": "Delmar_SOV.xlsx",
          "document_id": "TF-1001-D3",
-         "fact_id": 32,
+         "fact_id": 25,
          "field": "address",
          "item_no": "3",
          "place": "Schedule of Values!B7",
@@ -411,7 +411,7 @@
          "display": "$22,600,000",
          "document": "Delmar_Application.pdf",
          "document_id": "TF-1001-D2",
-         "fact_id": 5,
+         "fact_id": 44,
          "field": "annual_revenue",
          "item_no": null,
          "place": "p1",
@@ -461,7 +461,7 @@
          "display": "OH",
          "document": "Delmar_SOV.xlsx",
          "document_id": "TF-1001-D3",
-         "fact_id": 10,
+         "fact_id": 3,
          "field": "state",
          "item_no": "1",
          "place": "Schedule of Values!D5",
@@ -475,7 +475,7 @@
       "text": "All three locations are in states where this form is accepted"
      }
     ],
-    "run_id": "41a1581b123b",
+    "run_id": "35e8a2f4763f",
     "seq": 16,
     "why": "The insured value is settled, but year built data is missing for all three locations."
    },
@@ -777,7 +777,7 @@
          "display": "Refrigerated and frozen warehousing for food wholesalers and grocery chains",
          "document": "Orrin_Application.pdf",
          "document_id": "TF-1002-D2",
-         "fact_id": 105,
+         "fact_id": 132,
          "field": "business_description",
          "item_no": null,
          "place": "p1",
@@ -801,7 +801,7 @@
          "display": "4100 Clay Avenue SW",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 110,
+         "fact_id": 104,
          "field": "address",
          "item_no": "1",
          "place": "Locations!B4",
@@ -820,7 +820,7 @@
          "display": "2715 Miller Road",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 120,
+         "fact_id": 114,
          "field": "address",
          "item_no": "2",
          "place": "Locations!B5",
@@ -846,6 +846,30 @@
          "actor": null,
          "agrees": true,
          "basis": "stated",
+         "boxes": [],
+         "difference": 0,
+         "display": "$14,250,000",
+         "document": "Orrin_Locations.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 125,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "Locations!H6",
+         "quote": "$14,250,000",
+         "reason": null,
+         "rounded": false,
+         "rounding": 1.0,
+         "settled_by_broker": false,
+         "value": 14250000
+        },
+        "label": "Total in Orrin_Locations.xlsx"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": true,
+         "basis": "stated",
          "boxes": [
           [
            63.6,
@@ -858,7 +882,7 @@
          "display": "$14,250,000",
          "document": "Orrin_Application.pdf",
          "document_id": "TF-1002-D2",
-         "fact_id": 108,
+         "fact_id": 135,
          "field": "stated_total",
          "item_no": null,
          "place": "p1",
@@ -870,33 +894,9 @@
          "value": 14250000
         },
         "label": "Total in Orrin_Application.pdf"
-       },
-       {
-        "clause_id": null,
-        "evidence": {
-         "actor": null,
-         "agrees": true,
-         "basis": "stated",
-         "boxes": [],
-         "difference": 0,
-         "display": "$14,250,000",
-         "document": "Orrin_Locations.xlsx",
-         "document_id": "TF-1002-D3",
-         "fact_id": 131,
-         "field": "stated_total",
-         "item_no": null,
-         "place": "Locations!H6",
-         "quote": "$14,250,000",
-         "reason": null,
-         "rounded": false,
-         "rounding": 1.0,
-         "settled_by_broker": false,
-         "value": 14250000
-        },
-        "label": "Total in Orrin_Locations.xlsx"
        }
       ],
-      "text": "The total insured value is $14,250,000, stated in Orrin_Application.pdf and Orrin_Locations.xlsx."
+      "text": "The total insured value is $14,250,000, stated in Orrin_Locations.xlsx and Orrin_Application.pdf."
      },
      {
       "sources": [
@@ -909,7 +909,7 @@
          "display": "4100 Clay Avenue SW",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 110,
+         "fact_id": 104,
          "field": "address",
          "item_no": "1",
          "place": "Locations!B4",
@@ -928,7 +928,7 @@
          "display": "2715 Miller Road",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 120,
+         "fact_id": 114,
          "field": "address",
          "item_no": "2",
          "place": "Locations!B5",
@@ -982,7 +982,7 @@
          "display": "4100 Clay Avenue SW",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 110,
+         "fact_id": 104,
          "field": "address",
          "item_no": "1",
          "place": "Locations!B4",
@@ -1001,7 +1001,7 @@
          "display": "2715 Miller Road",
          "document": "Orrin_Locations.xlsx",
          "document_id": "TF-1002-D3",
-         "fact_id": 120,
+         "fact_id": 114,
          "field": "address",
          "item_no": "2",
          "place": "Locations!B5",
@@ -1015,7 +1015,7 @@
       "text": "Clause 4.12 and 5.3 are Not accepted because the application states the company uses anhydrous ammonia refrigerant and insulated metal panels with an EPS core."
      }
     ],
-    "run_id": "6c4437deab27",
+    "run_id": "1dcc8e8909a5",
     "seq": 39,
     "why": "Clauses 4.12 and 5.3 are marked Not accepted because the company uses anhydrous ammonia and combustible EPS core panels."
    },
@@ -1260,7 +1260,7 @@
           "display": "$9,180,000",
           "document": "Ridgeway_Foods_Application.pdf",
           "document_id": "TF-1003-D2",
-          "fact_id": 142,
+          "fact_id": 146,
           "field": "stated_total",
           "item_no": null,
           "place": "p1",
@@ -1284,7 +1284,7 @@
           "display": "$9,180,000",
           "document": "Ridgeway_Values.xlsx",
           "document_id": "TF-1003-D3",
-          "fact_id": 165,
+          "fact_id": 169,
           "field": "stated_total",
           "item_no": null,
           "place": "2026 values!I5",
@@ -1324,7 +1324,7 @@
           "display": "Jan 20, 2027",
           "document": "Ridgeway_Foods_Application.pdf",
           "document_id": "TF-1003-D2",
-          "fact_id": 141,
+          "fact_id": 145,
           "field": "policy_start",
           "item_no": null,
           "place": "p1",
@@ -1369,7 +1369,7 @@
        "text": "One issued claim in Rockford on May 6, 2025, $41,000"
       }
      ],
-     "run_id": "bc1a81054f54",
+     "run_id": "4f2f43572745",
      "seq": 64,
      "why": "The insured value is settled at $9,180,000, which is at or under $10,000,000. No open questions remain."
     },
@@ -1430,7 +1430,7 @@
      "subject": "Claims history update for Ridgeway Foods, Inc."
     },
     "checks_step": "ask_broker",
-    "created_at": "2027-01-05T15:00:01+00:00",
+    "created_at": "2027-01-05T15:00:00+00:00",
     "headline": "Ridgeway Foods, Inc., Rockford and Janesville IL/WI manufacturing: $9,180,000 insured.",
     "id": 4,
     "next_step": "ask_broker",
@@ -1459,7 +1459,7 @@
          "display": "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking",
          "document": "Ridgeway_Foods_Application.pdf",
          "document_id": "TF-1003-D2",
-         "fact_id": 138,
+         "fact_id": 142,
          "field": "business_description",
          "item_no": null,
          "place": "p1",
@@ -1483,7 +1483,7 @@
          "display": "3300 Kishwaukee Street",
          "document": "Ridgeway_Values.xlsx",
          "document_id": "TF-1003-D3",
-         "fact_id": 144,
+         "fact_id": 148,
          "field": "address",
          "item_no": "1",
          "place": "2026 values!B3",
@@ -1502,7 +1502,7 @@
          "display": "1901 Beloit Avenue",
          "document": "Ridgeway_Values.xlsx",
          "document_id": "TF-1003-D3",
-         "fact_id": 154,
+         "fact_id": 158,
          "field": "address",
          "item_no": "2",
          "place": "2026 values!B4",
@@ -1546,7 +1546,7 @@
          "display": "$9,180,000",
          "document": "Ridgeway_Foods_Application.pdf",
          "document_id": "TF-1003-D2",
-         "fact_id": 142,
+         "fact_id": 146,
          "field": "stated_total",
          "item_no": null,
          "place": "p1",
@@ -1570,7 +1570,7 @@
          "display": "$9,180,000",
          "document": "Ridgeway_Values.xlsx",
          "document_id": "TF-1003-D3",
-         "fact_id": 165,
+         "fact_id": 169,
          "field": "stated_total",
          "item_no": null,
          "place": "2026 values!I5",
@@ -1618,7 +1618,7 @@
       "text": "One equipment breakdown claim of $41,000 was issued in May 2025 and closed."
      }
     ],
-    "run_id": "b52929a38f94",
+    "run_id": "13fb33b0d0f6",
     "seq": 53,
     "why": "The claims history is too old and does not cover the required five-year period."
    },
@@ -2140,7 +2140,7 @@
        "text": "Annual revenue is $2,940,000."
       }
      ],
-     "run_id": "ceb79f1a8cf0",
+     "run_id": "417731489d4a",
      "seq": 89,
      "why": "Insured value conflict needs resolution before quoting. The broker has replied with $10,900,000 which matches the location sum but conflicts with the $9,600,000 stated in application and email."
     },
@@ -2632,7 +2632,7 @@
       "text": "Four of five locations lack sprinklers; Erie has sprinklers"
      }
     ],
-    "run_id": "b349350ac33b",
+    "run_id": "87c060e66900",
     "seq": 78,
     "why": "The insured value is not settled. Three documents disagree with the sum of the location values, and the schedule's own total excludes the Dunkirk location."
    },
@@ -3088,7 +3088,7 @@
          "display": "1150 Dillerville Road, Lancaster, PA",
          "document": "Kessler_Schedule_of_Locations.pdf",
          "document_id": "TF-1005-D3",
-         "fact_id": 346,
+         "fact_id": 329,
          "field": "address",
          "item_no": "1",
          "place": "p1t1!B2",
@@ -3114,7 +3114,7 @@
          "display": "1150 Dillerville Road, rear building, Lancaster, PA",
          "document": "Kessler_Schedule_of_Locations.pdf",
          "document_id": "TF-1005-D3",
-         "fact_id": 355,
+         "fact_id": 338,
          "field": "address",
          "item_no": "2",
          "place": "p1t1!B3",
@@ -3137,37 +3137,6 @@
          "basis": "stated",
          "boxes": [
           [
-           63.6,
-           309.5,
-           111.6,
-           319.1
-          ]
-         ],
-         "difference": 0,
-         "display": "$6,900,000",
-         "document": "Kessler_Application.pdf",
-         "document_id": "TF-1005-D2",
-         "fact_id": 334,
-         "field": "stated_total",
-         "item_no": null,
-         "place": "p1",
-         "quote": "$6,900,000",
-         "reason": null,
-         "rounded": false,
-         "rounding": 1.0,
-         "settled_by_broker": false,
-         "value": 6900000
-        },
-        "label": "Total in Kessler_Application.pdf"
-       },
-       {
-        "clause_id": null,
-        "evidence": {
-         "actor": null,
-         "agrees": true,
-         "basis": "stated",
-         "boxes": [
-          [
            653.4,
            183.0,
            732.6,
@@ -3178,7 +3147,7 @@
          "display": "$6,900,000",
          "document": "Kessler_Schedule_of_Locations.pdf",
          "document_id": "TF-1005-D3",
-         "fact_id": 365,
+         "fact_id": 348,
          "field": "stated_total",
          "item_no": null,
          "place": "p1t1!I4",
@@ -3190,6 +3159,37 @@
          "value": 6900000
         },
         "label": "Total in Kessler_Schedule_of_Locations.pdf"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": true,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           309.5,
+           111.6,
+           319.1
+          ]
+         ],
+         "difference": 0,
+         "display": "$6,900,000",
+         "document": "Kessler_Application.pdf",
+         "document_id": "TF-1005-D2",
+         "fact_id": 369,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "p1",
+         "quote": "$6,900,000",
+         "reason": null,
+         "rounded": false,
+         "rounding": 1.0,
+         "settled_by_broker": false,
+         "value": 6900000
+        },
+        "label": "Total in Kessler_Application.pdf"
        },
        {
         "clause_id": null,
@@ -3217,7 +3217,7 @@
          "display": "Sep 27, 2024",
          "document": "Kessler_Claims.pdf",
          "document_id": "TF-1005-D4",
-         "fact_id": 341,
+         "fact_id": 359,
          "field": "claim_date",
          "item_no": "1",
          "place": "p1t1!A2",
@@ -3248,7 +3248,7 @@
          "display": "PA",
          "document": "Kessler_Schedule_of_Locations.pdf",
          "document_id": "TF-1005-D3",
-         "fact_id": 354,
+         "fact_id": 337,
          "field": "state",
          "item_no": "1",
          "place": "p1t1!B2",
@@ -3262,7 +3262,7 @@
       "text": "The business is in Pennsylvania, which is an accepted state for the policy."
      }
     ],
-    "run_id": "b87ac336c06c",
+    "run_id": "3bb1ebcbe772",
     "seq": 104,
     "why": "Clauses 4.7, 6.1, and 6.2 marked Refer apply due to the presence of a paint booth and oil-quench heat-treat line on premises. The insured value is $6,900,000, which is below $10,000,000, but Refer clauses apply, so the next step is refer."
    },
@@ -3505,7 +3505,7 @@
          "display": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered",
          "document": "Benning_Hotels_Application.pdf",
          "document_id": "TF-1006-D2",
-         "fact_id": 419,
+         "fact_id": 372,
          "field": "business_description",
          "item_no": null,
          "place": "p1",
@@ -3524,7 +3524,7 @@
          "display": "2890 Airport Drive",
          "document": "Benning_SOV_2027.xlsx",
          "document_id": "TF-1006-D3",
-         "fact_id": 371,
+         "fact_id": 378,
          "field": "address",
          "item_no": "1",
          "place": "Hotels!B5",
@@ -3543,7 +3543,7 @@
          "display": "6990 Corporate Circle",
          "document": "Benning_SOV_2027.xlsx",
          "document_id": "TF-1006-D3",
-         "fact_id": 382,
+         "fact_id": 389,
          "field": "address",
          "item_no": "2",
          "place": "Hotels!B6",
@@ -3562,7 +3562,7 @@
          "display": "1325 Hurstbourne Parkway",
          "document": "Benning_SOV_2027.xlsx",
          "document_id": "TF-1006-D3",
-         "fact_id": 393,
+         "fact_id": 400,
          "field": "address",
          "item_no": "3",
          "place": "Hotels!B7",
@@ -3581,7 +3581,7 @@
          "display": "401 Penn Center Boulevard",
          "document": "Benning_SOV_2027.xlsx",
          "document_id": "TF-1006-D3",
-         "fact_id": 404,
+         "fact_id": 411,
          "field": "address",
          "item_no": "4",
          "place": "Hotels!B8",
@@ -3596,30 +3596,6 @@
      },
      {
       "sources": [
-       {
-        "clause_id": null,
-        "evidence": {
-         "actor": null,
-         "agrees": true,
-         "basis": "stated",
-         "boxes": [],
-         "difference": 0,
-         "display": "$63,200,000",
-         "document": "Benning_SOV_2027.xlsx",
-         "document_id": "TF-1006-D3",
-         "fact_id": 416,
-         "field": "stated_total",
-         "item_no": null,
-         "place": "Hotels!K9",
-         "quote": "63,200",
-         "reason": null,
-         "rounded": false,
-         "rounding": 1.0,
-         "settled_by_broker": false,
-         "value": 63200000
-        },
-        "label": "Total in Benning_SOV_2027.xlsx"
-       },
        {
         "clause_id": null,
         "evidence": {
@@ -3644,7 +3620,7 @@
          "display": "$63,200,000",
          "document": "Benning_Hotels_Application.pdf",
          "document_id": "TF-1006-D2",
-         "fact_id": 423,
+         "fact_id": 376,
          "field": "stated_total",
          "item_no": null,
          "place": "p1",
@@ -3659,6 +3635,30 @@
        },
        {
         "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": true,
+         "basis": "stated",
+         "boxes": [],
+         "difference": 0,
+         "display": "$63,200,000",
+         "document": "Benning_SOV_2027.xlsx",
+         "document_id": "TF-1006-D3",
+         "fact_id": 423,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "Hotels!K9",
+         "quote": "63,200",
+         "reason": null,
+         "rounded": false,
+         "rounding": 1.0,
+         "settled_by_broker": false,
+         "value": 63200000
+        },
+        "label": "Total in Benning_SOV_2027.xlsx"
+       },
+       {
+        "clause_id": null,
         "evidence": null,
         "label": "Sum of locations"
        }
@@ -3666,7 +3666,7 @@
       "text": "Total insured value is $63.2 million based on the application and SOV"
      }
     ],
-    "run_id": "3774129d8a52",
+    "run_id": "1695c6c1eafa",
     "seq": 118,
     "why": "The insured value is above $10,000,000 and no open questions remain."
    },
@@ -4112,7 +4112,7 @@
       "text": "Claims history and losses data could not be read from the submitted files."
      }
     ],
-    "run_id": "4c37cb03069f",
+    "run_id": "a12bb8e05670",
     "seq": 127,
     "why": "Clauses do not apply. All figures and information needed to underwrite the risk are missing or unreadable."
    },
@@ -4236,7 +4236,7 @@
          "display": "61 Merrow Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 452,
+         "fact_id": 458,
          "field": "address",
          "item_no": "1",
          "place": "Locations!B4",
@@ -4255,7 +4255,7 @@
          "display": "14 Moody Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 463,
+         "fact_id": 469,
          "field": "address",
          "item_no": "2",
          "place": "Locations!B5",
@@ -4274,7 +4274,7 @@
          "display": "1380 Boston Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 474,
+         "fact_id": 480,
          "field": "address",
          "item_no": "3",
          "place": "Locations!B6",
@@ -4298,7 +4298,7 @@
          "display": "61 Merrow Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 452,
+         "fact_id": 458,
          "field": "address",
          "item_no": "1",
          "place": "Locations!B4",
@@ -4317,7 +4317,7 @@
          "display": "14 Moody Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 463,
+         "fact_id": 469,
          "field": "address",
          "item_no": "2",
          "place": "Locations!B5",
@@ -4336,7 +4336,7 @@
          "display": "1380 Boston Road",
          "document": "Tolland_Furniture_SOV.xlsx",
          "document_id": "TF-1008-D3",
-         "fact_id": 474,
+         "fact_id": 480,
          "field": "address",
          "item_no": "3",
          "place": "Locations!B6",
@@ -4391,7 +4391,7 @@
       "text": "One prior water backup claim in Springfield in 2023, $14,200 closed."
      }
     ],
-    "run_id": "023f578b021f",
+    "run_id": "b96c83290d31",
     "seq": 141,
     "why": "The business is fully compliant with the guide clauses, and the insured value of $8,350,000 is at or under $10,000,000. No open questions remain."
    },
@@ -4870,7 +4870,7 @@
       "text": "There are no issued claims on record as of December 22, 2026."
      }
     ],
-    "run_id": "a27a0b8d54a8",
+    "run_id": "bd793c0bf601",
     "seq": 155,
     "why": "The policy meets the guide criteria, the insured value is settled at $10,000,000 (at or under the $10,000,000 threshold), and there are no open questions or clauses marked Not accepted."
    },
@@ -5092,7 +5092,7 @@
      "subject": "Fenwick Distribution, Inc. - Insured Value Clarification"
     },
     "checks_step": "ask_broker",
-    "created_at": "2027-01-05T15:00:03+00:00",
+    "created_at": "2027-01-05T15:00:02+00:00",
     "headline": "Fenwick Distribution, Inc. is a warehousing and distribution company with five locations in NJ and PA with an unsettled insured value.",
     "id": 13,
     "next_step": "ask_broker",
@@ -5590,7 +5590,7 @@
       "text": "A $7,400 claim was issued in 2024 for a forklift impact at the Edison location."
      }
     ],
-    "run_id": "d6f5003bde61",
+    "run_id": "27d695bbd105",
     "seq": 169,
     "why": "The insured value conflict needs resolution before a quote can be issued."
    },
@@ -6136,7 +6136,7 @@
       "text": "Clauses 4.7 and 6.1 are marked Refer due to the powder coating line."
      }
     ],
-    "run_id": "4931a39215c6",
+    "run_id": "272adcc14143",
     "seq": 183,
     "why": "Something is listed for a person to check (suspicious.D1)."
    },
@@ -6336,7 +6336,7 @@
          "display": "$14,020,000",
          "document": "Norwick_Application.pdf",
          "document_id": "TF-1012-D2",
-         "fact_id": 670,
+         "fact_id": 652,
          "field": "annual_revenue",
          "item_no": null,
          "place": "p1",
@@ -6360,7 +6360,7 @@
          "display": "88 Millbrook Street",
          "document": "Norwick_SOV.xlsx",
          "document_id": "TF-1012-D3",
-         "fact_id": 676,
+         "fact_id": 658,
          "field": "address",
          "item_no": "1",
          "place": "SOV!B2",
@@ -6396,7 +6396,7 @@
          "display": "Mar 19, 2024",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 659,
+         "fact_id": 679,
          "field": "claim_date",
          "item_no": "2",
          "place": "p1t1!A3",
@@ -6427,7 +6427,7 @@
          "display": "Oct 4, 2022",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 655,
+         "fact_id": 675,
          "field": "claim_date",
          "item_no": "1",
          "place": "p1t1!A2",
@@ -6453,7 +6453,7 @@
          "display": "Sep 8, 2025",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 663,
+         "fact_id": 683,
          "field": "claim_date",
          "item_no": "3",
          "place": "p1t1!A4",
@@ -6484,7 +6484,7 @@
          "display": "Oct 4, 2022",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 655,
+         "fact_id": 675,
          "field": "claim_date",
          "item_no": "1",
          "place": "p1t1!A2",
@@ -6510,7 +6510,7 @@
          "display": "$310,000",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 662,
+         "fact_id": 682,
          "field": "claim_amount",
          "item_no": "2",
          "place": "p1t1!G3",
@@ -6536,7 +6536,7 @@
          "display": "Oct 4, 2022",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 655,
+         "fact_id": 675,
          "field": "claim_date",
          "item_no": "1",
          "place": "p1t1!A2",
@@ -6562,7 +6562,7 @@
          "display": "Mar 19, 2024",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 659,
+         "fact_id": 679,
          "field": "claim_date",
          "item_no": "2",
          "place": "p1t1!A3",
@@ -6588,7 +6588,7 @@
          "display": "Sep 8, 2025",
          "document": "Norwick_Loss_Run.pdf",
          "document_id": "TF-1012-D4",
-         "fact_id": 663,
+         "fact_id": 683,
          "field": "claim_date",
          "item_no": "3",
          "place": "p1t1!A4",
@@ -6602,7 +6602,7 @@
       "text": "Three total claims in the last five years triggers Refer clause 7.2 and large claim of $310,000 triggers Refer clause 7.3"
      }
     ],
-    "run_id": "d0356da43766",
+    "run_id": "04cb18b3679b",
     "seq": 197,
     "why": "The insured value is settled at $5,460,000, but there is a conflict on the number of claims and insured name that must be resolved before quoting."
    },
@@ -6994,7 +6994,7 @@
       "text": "Annual revenue is $11,300,000 across all locations"
      }
     ],
-    "run_id": "5b9db5c20827",
+    "run_id": "0383b990a3cd",
     "seq": 211,
     "why": "Business income value for Knoxville is missing from the file, and contents value for Louisville is marked as TBD. These are open questions that need broker input."
    },
@@ -7381,7 +7381,7 @@
          "display": "Dec 11, 2026",
          "document": "Calder_Loss_Run.pdf",
          "document_id": "TF-1014-D4",
-         "fact_id": 751,
+         "fact_id": 756,
          "field": "claims_issued",
          "item_no": null,
          "place": "p1",
@@ -7462,7 +7462,7 @@
       "text": "Jacksonville, FL is not accepted under clause 3.3, which marks the state as Not accepted."
      }
     ],
-    "run_id": "8b05d1153990",
+    "run_id": "0d545dcfc5be",
     "seq": 225,
     "why": "Clause 3.3 marks Jacksonville (FL) as Not accepted, and the insured has a location there. This clause applies and prevents quoting."
    },
@@ -7746,7 +7746,7 @@
          "display": "Owner of one multi-tenant office building",
          "document": "Stanhope_Application.pdf",
          "document_id": "TF-1015-D2",
-         "fact_id": 794,
+         "fact_id": 816,
          "field": "business_description",
          "item_no": null,
          "place": "p1",
@@ -7765,7 +7765,7 @@
          "display": "340 Main Street",
          "document": "Stanhope_SOV.xlsx",
          "document_id": "TF-1015-D3",
-         "fact_id": 800,
+         "fact_id": 799,
          "field": "address",
          "item_no": "1",
          "place": "Schedule of Values!B3",
@@ -7789,7 +7789,7 @@
          "display": "340 Main Street",
          "document": "Stanhope_SOV.xlsx",
          "document_id": "TF-1015-D3",
-         "fact_id": 800,
+         "fact_id": 799,
          "field": "address",
          "item_no": "1",
          "place": "Schedule of Values!B3",
@@ -7828,7 +7828,7 @@
          "display": "340 Main Street",
          "document": "Stanhope_SOV.xlsx",
          "document_id": "TF-1015-D3",
-         "fact_id": 800,
+         "fact_id": 799,
          "field": "address",
          "item_no": "1",
          "place": "Schedule of Values!B3",
@@ -7867,7 +7867,7 @@
          "display": "340 Main Street",
          "document": "Stanhope_SOV.xlsx",
          "document_id": "TF-1015-D3",
-         "fact_id": 800,
+         "fact_id": 799,
          "field": "address",
          "item_no": "1",
          "place": "Schedule of Values!B3",
@@ -7881,7 +7881,7 @@
       "text": "Interior renovation is planned this spring, which triggers clause 5.7 Refer."
      }
     ],
-    "run_id": "e54ca6620214",
+    "run_id": "ef5559c64c85",
     "seq": 239,
     "why": "Clauses 5.6 and 5.7 marked Refer apply: half the building is empty/renovating and interior renovation is planned this spring."
    },
@@ -8176,7 +8176,7 @@
       "text": "No claims have been issued on record as of December 7, 2026."
      }
     ],
-    "run_id": "46d27c0d8cc6",
+    "run_id": "c44926eb4513",
     "seq": 252,
     "why": "The PDF file is damaged and unreadable, and the cover requested and policy start date are missing from the documents."
    },

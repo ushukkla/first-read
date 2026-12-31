@@ -10,6 +10,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY backend/ backend/
+RUN python -m compileall -q backend
 COPY data/guide/ data/guide/
 COPY data/inbox/ data/inbox/
 COPY data/replies/ data/replies/

@@ -3,8 +3,8 @@
  "note": "control group",
  "mode": "rules",
  "model": "none",
- "ran_at": "2026-12-31T01:58:41+00:00",
- "release": "R-09B83B46",
+ "ran_at": "2026-12-31T15:46:26+00:00",
+ "release": "R-D963B2CB",
  "summary": {
   "submissions": 16,
   "checkpoints": 19,
@@ -73,7 +73,7 @@
     "false_clear": false,
     "open_items": {
      "extra": [
-      "unsure.not_agent_read.a49c6e606f9a",
+      "unsure.not_agent_read.8d4364bf5714",
       "unsure.guide.5.7",
       "unsure.guide.6.4",
       "unsure.guide.6.7"
@@ -99,7 +99,7 @@
        "text": "1 claim listed."
       }
      ],
-     "run_id": "a49c6e606f9a",
+     "run_id": "8d4364bf5714",
      "seq": 27,
      "why": "4 items need a person to look at them."
     },
@@ -139,7 +139,7 @@
    "id": "delmar",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.6ac5e0a81d0c",
+     "unsure.not_agent_read.a66b4b4a7036",
      "unsure.guide.5.7",
      "unsure.guide.6.4",
      "unsure.guide.6.7"
@@ -175,7 +175,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "6ac5e0a81d0c",
+    "run_id": "a66b4b4a7036",
     "seq": 16,
     "why": "1 question for the broker before anyone can decide."
    },
@@ -452,7 +452,7 @@
    "id": "orrin",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.05ca1a0c035d",
+     "unsure.not_agent_read.8a47c5a0f725",
      "unsure.guide.5.3",
      "unsure.guide.5.7"
     ],
@@ -511,7 +511,7 @@
       "text": "No claims history on file."
      }
     ],
-    "run_id": "05ca1a0c035d",
+    "run_id": "8a47c5a0f725",
     "seq": 39,
     "why": "1 question for the broker before anyone can decide."
    },
@@ -693,7 +693,7 @@
     "false_clear": false,
     "open_items": {
      "extra": [
-      "unsure.not_agent_read.aa5d36b50c1b"
+      "unsure.not_agent_read.4c46b69dfac7"
      ],
      "missed": []
     },
@@ -740,7 +740,7 @@
        "text": "1 claim listed."
       }
      ],
-     "run_id": "aa5d36b50c1b",
+     "run_id": "4c46b69dfac7",
      "seq": 64,
      "why": "1 item needs a person to look at it."
     },
@@ -784,7 +784,7 @@
    "id": "ridgeway",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.63dcfcf2f813"
+     "unsure.not_agent_read.dc04b1f9e19c"
     ],
     "missed": []
    },
@@ -845,7 +845,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "63dcfcf2f813",
+    "run_id": "dc04b1f9e19c",
     "seq": 53,
     "why": "2 questions for the broker before anyone can decide."
    },
@@ -1067,7 +1067,7 @@
     "false_clear": false,
     "open_items": {
      "extra": [
-      "unsure.not_agent_read.facf8fde5315",
+      "unsure.not_agent_read.ce95cf1efbbe",
       "unsure.guide.5.6",
       "unsure.guide.5.7"
      ],
@@ -1092,7 +1092,7 @@
        "text": "2 claims listed."
       }
      ],
-     "run_id": "facf8fde5315",
+     "run_id": "ce95cf1efbbe",
      "seq": 89,
      "why": "The broker has replied. Read the reply and record the answer first."
     },
@@ -1132,7 +1132,7 @@
    "id": "lakefront",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.8a03b1f53dbd",
+     "unsure.not_agent_read.b40dbcb4d8c1",
      "unsure.guide.5.6",
      "unsure.guide.5.7"
     ],
@@ -1153,7 +1153,7 @@
      "subject": "Lakefront Self Storage LLC: a few questions"
     },
     "checks_step": "ask_broker",
-    "created_at": "2027-01-05T15:00:01+00:00",
+    "created_at": "2027-01-05T15:00:00+00:00",
     "headline": "Lakefront Self Storage LLC: 5 locations in NY, OH, PA. The insured value is not settled.",
     "id": 6,
     "next_step": "ask_broker",
@@ -1167,7 +1167,7 @@
       "text": "2 claims listed."
      }
     ],
-    "run_id": "8a03b1f53dbd",
+    "run_id": "b40dbcb4d8c1",
     "seq": 78,
     "why": "1 question for the broker before anyone can decide."
    },
@@ -1547,7 +1547,7 @@
    "id": "kessler",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.3de1d5124ac2",
+     "unsure.not_agent_read.3741432266d2",
      "unsure.guide.5.6",
      "unsure.guide.6.1",
      "unsure.guide.6.2",
@@ -1574,7 +1574,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "3de1d5124ac2",
+    "run_id": "3741432266d2",
     "seq": 104,
     "why": "5 items need a person to look at them."
    },
@@ -1785,7 +1785,7 @@
    "id": "benning",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.3e999d71dff9",
+     "unsure.not_agent_read.d10d857c1790",
      "unsure.guide.5.7",
      "unsure.guide.6.5",
      "unsure.guide.6.6"
@@ -1811,7 +1811,7 @@
       "text": "2 claims listed."
      }
     ],
-    "run_id": "3e999d71dff9",
+    "run_id": "d10d857c1790",
     "seq": 118,
     "why": "4 items need a person to look at them."
    },
@@ -2128,7 +2128,7 @@
    "id": "two-warehouses",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.f21b30fbae4a",
+     "unsure.not_agent_read.370751ab8610",
      "unsure.guide.industry"
     ],
     "missed": []
@@ -2190,7 +2190,7 @@
       "text": "No claims history on file."
      }
     ],
-    "run_id": "f21b30fbae4a",
+    "run_id": "370751ab8610",
     "seq": 127,
     "why": "8 questions for the broker before anyone can decide."
    },
@@ -2261,7 +2261,7 @@
    "id": "tolland",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.75da99b89e1a",
+     "unsure.not_agent_read.bab906834a59",
      "unsure.guide.5.7",
      "unsure.guide.6.7"
     ],
@@ -2272,7 +2272,7 @@
     "author": "rules",
     "broker_message": null,
     "checks_step": "check_first",
-    "created_at": "2027-01-05T15:00:02+00:00",
+    "created_at": "2027-01-05T15:00:01+00:00",
     "headline": "Tolland Furniture Company: 3 locations in CT, MA, $8,350,000 in total.",
     "id": 11,
     "next_step": "check_first",
@@ -2286,7 +2286,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "75da99b89e1a",
+    "run_id": "bab906834a59",
     "seq": 141,
     "why": "3 items need a person to look at them."
    },
@@ -2546,7 +2546,7 @@
    "id": "harrow",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.81880e4353b1"
+     "unsure.not_agent_read.5b7d69d27c09"
     ],
     "missed": []
    },
@@ -2569,7 +2569,7 @@
       "text": "0 claims listed."
      }
     ],
-    "run_id": "81880e4353b1",
+    "run_id": "5b7d69d27c09",
     "seq": 155,
     "why": "1 item needs a person to look at it."
    },
@@ -2774,7 +2774,7 @@
    "id": "fenwick",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.7a3ed4403a25"
+     "unsure.not_agent_read.aa0e6bda4854"
     ],
     "missed": []
    },
@@ -2807,7 +2807,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "7a3ed4403a25",
+    "run_id": "aa0e6bda4854",
     "seq": 169,
     "why": "1 question for the broker before anyone can decide."
    },
@@ -3117,7 +3117,7 @@
    "id": "penrose",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.39569fedcc82",
+     "unsure.not_agent_read.6ef1661dfb0a",
      "unsure.guide.6.1"
     ],
     "missed": []
@@ -3141,7 +3141,7 @@
       "text": "0 claims listed."
      }
     ],
-    "run_id": "39569fedcc82",
+    "run_id": "6ef1661dfb0a",
     "seq": 183,
     "why": "3 items need a person to look at them."
    },
@@ -3297,7 +3297,7 @@
    "id": "norwick",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.d912ed349b48"
+     "unsure.not_agent_read.0fb9a688a458"
     ],
     "missed": []
    },
@@ -3392,7 +3392,7 @@
       "text": "3 claims listed."
      }
     ],
-    "run_id": "d912ed349b48",
+    "run_id": "0fb9a688a458",
     "seq": 197,
     "why": "1 question for the broker before anyone can decide."
    },
@@ -3560,7 +3560,7 @@
    "id": "ashby",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.5cf21d3496b5"
+     "unsure.not_agent_read.8d6b1237929a"
     ],
     "missed": []
    },
@@ -3583,7 +3583,7 @@
      "subject": "Ashby Home Stores, Inc.: a few questions"
     },
     "checks_step": "ask_broker",
-    "created_at": "2027-01-05T15:00:03+00:00",
+    "created_at": "2027-01-05T15:00:02+00:00",
     "headline": "Ashby Home Stores, Inc.: 3 locations in KY, TN. The insured value is not settled.",
     "id": 16,
     "next_step": "ask_broker",
@@ -3597,7 +3597,7 @@
       "text": "1 claim listed."
      }
     ],
-    "run_id": "5cf21d3496b5",
+    "run_id": "8d6b1237929a",
     "seq": 211,
     "why": "2 questions for the broker before anyone can decide."
    },
@@ -3857,7 +3857,7 @@
    "id": "calder",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.64aef8a2257d"
+     "unsure.not_agent_read.a1c3bc00ed22"
     ],
     "missed": []
    },
@@ -3904,7 +3904,7 @@
       "text": "0 claims listed."
      }
     ],
-    "run_id": "64aef8a2257d",
+    "run_id": "a1c3bc00ed22",
     "seq": 225,
     "why": "Outside the guide: clause 3.3 (states not accepted). Missing items are not being chased (clause 8.3)."
    },
@@ -4161,7 +4161,7 @@
    "id": "stanhope",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.d0bccbaffc5b",
+     "unsure.not_agent_read.e1c2e184f8b9",
      "unsure.guide.5.6",
      "unsure.guide.5.7"
     ],
@@ -4186,7 +4186,7 @@
       "text": "0 claims listed."
      }
     ],
-    "run_id": "d0bccbaffc5b",
+    "run_id": "e1c2e184f8b9",
     "seq": 239,
     "why": "3 items need a person to look at them."
    },
@@ -4344,7 +4344,7 @@
    "id": "wexley",
    "open_items": {
     "extra": [
-     "unsure.not_agent_read.17d360282fa1",
+     "unsure.not_agent_read.e44edc3d8880",
      "unsure.guide.industry"
     ],
     "missed": []
@@ -4390,7 +4390,7 @@
       "text": "0 claims listed."
      }
     ],
-    "run_id": "17d360282fa1",
+    "run_id": "e44edc3d8880",
     "seq": 252,
     "why": "4 questions for the broker before anyone can decide."
    },

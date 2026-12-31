@@ -37,6 +37,8 @@ CHANGES = [
     ("unrelated quote rules a clause out","backend/firstread/agents/guide_checker.py","            self._must_face_what_is_there(x.clause_id, evidence)","            pass"),
     ("misquoted exception is dropped","backend/firstread/agents/guide_checker.py","                    self.raised.add(clause_id)","                    pass"),
     ("business both listed and unlisted","backend/firstread/agents/guide_checker.py","rules[\"catch_all_clause\"] and self._placed():","rules[\"catch_all_clause\"] and False:"),
+    ("reset clears the live run limit","backend/firstread/api/server.py",', live_runs=self.settings.data_dir / "live-runs.json")',")"),
+    ("reset reads the demo files live","backend/firstread/api/server.py","mode=self._first_mode(w.email.message_id)","mode=None"),
     ("amount over the limit ruled out","backend/firstread/agents/guide_checker.py","        if x.result == \"does_not_apply\" and over:","        if False:"),
     ("exception left out of the summary","backend/firstread/agents/packet_writer.py","        if unseen:","        if False:"),
     ("blanket sprinkler claim not checked","backend/firstread/agents/packet_writer.py","        if not wrong:","        if True:"),

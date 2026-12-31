@@ -1,18 +1,20 @@
 # Render blueprint. Nothing is deployed until you create a service from it yourself.
+# On the free plan the service sleeps after 15 minutes without a visit. It then takes about a minute to wake, with a fresh demo.
+# To keep it awake and keep its data, change the plan to starter and add the disk at the bottom.
 services:
   - type: web
     name: first-read
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /api/session
-    disk:
-      name: first-read-data
-      mountPath: /app/var
-      sizeGB: 1
     envVars:
       - key: ANTHROPIC_API_KEY
-        sync: false            # entered in Render's dashboard, never committed
+        sync: false            # typed into Render's page, never committed. Leave it empty to show recorded runs only
       - key: FIRSTREAD_MODEL
         value: claude-sonnet-5-6
       - key: FIRSTREAD_DAILY_RUN_LIMIT
-        value: "60"
+        value: "40"
+#    disk:
+#      name: first-read-data
+#      mountPath: /app/var
+#      sizeGB: 1

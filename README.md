@@ -28,13 +28,13 @@ cp .env.example .env      # put your key in ANTHROPIC_API_KEY
 make run
 ```
 
-Files that were already read stay as they are. **Controls, Reset the demo** has the agents read all of them again, live.
+New submissions are now read live. The seven already in the queue open with their recorded runs, so starting and resetting the demo cost nothing. **Read again** on a file has the agents read it live.
 
 The header shows how the agents are running. There are three ways:
 
 | Header says | What it means |
 |---|---|
-| **Live agents** | A key is set. Every new submission is read by the model as you watch |
+| **Live agents** | A key is set. Every new submission is read by the model as you watch. **What the agents did** says which model read a file and whether the run was live |
 | **Recorded agent runs** | No key. The eight demo submissions use model answers saved from a real run. The tools, evidence checks, arithmetic and gates run again for real |
 | **No AI, rules only** | No model. Labels are matched by code, and every file waits for a person to read the wording. Anything you upload without a key is read this way |
 
@@ -104,7 +104,7 @@ Three demo files are scored twice, before and after the broker's reply, so 8 fil
 - **"Agents" here means a small open model, not Claude.** No Claude key was available while building, so the agents ran on Qwen3.5 4B on the build machine. Its answers were saved, and the demo replays them. Claude Sonnet 5.6, the default, has not been run.
 - **The held-out column is the fair one.** The tools were improved while reading the demo set, then frozen before the held-out set was run. That first run had no false clear, but two of eight insured values were not settled as they should have been, and three runs were cut off. The evaluation lists the six problems it showed and what changed.
 - **Much of the accuracy comes from the checks.** On the held-out set they refused 40 of the model's 133 tool calls and said why, and the model tried again. The rules-only column shows what is left without any model: figures are read, but files wait for a person to read the wording.
-- **213 tests pass**, and removing any one of 62 safeguards makes at least one of them fail.
+- **214 tests pass**, and removing any one of 64 safeguards makes at least one of them fail.
 
 
 ## Assumptions
@@ -159,9 +159,11 @@ Dana had no example risks, essentials list, retention rules or handoff details t
 
 ## Deploy it
 
-Nothing has been deployed. `Dockerfile` and `render.yaml` are ready for a host that runs a container and offers a small disk. Set `ANTHROPIC_API_KEY` in the host's settings, never in the repository. Without a disk, the demo starts fresh on each restart, which is fine for a presentation.
+`render.yaml` sets it up on [Render](https://render.com), and `Dockerfile` runs it on any host that takes a container. Set `ANTHROPIC_API_KEY` in the host's settings, never in the repository.
 
-Anyone with the link can use the demo and start live runs, so keep `FIRSTREAD_DAILY_RUN_LIMIT` low.
+The free plan sleeps after 15 minutes without a visit, takes about a minute to wake, and starts with a fresh demo each time. `render.yaml` says what to change to keep it awake and keep its data.
+
+Anyone with the link can start live runs. `FIRSTREAD_DAILY_RUN_LIMIT` caps them, and a reset does not clear the count, but a restart on a host without a disk does. Set a spending limit on the key as well.
 
 ## In this repository
 

@@ -8,7 +8,7 @@ from pathlib import Path
 from . import controls, store
 from .adapters.mailbox import StandInMailbox
 from .adapters.policy_system import StandInPolicySystem
-from .agents.orchestrator import FirstRead
+from .agents.orchestrator import FirstRead, LiveRuns
 from .clock import Clock, utcnow
 from .config import ROOT, Settings
 from .db import Database
@@ -30,7 +30,7 @@ class App:
     desk: Desk
 
 
-def build(settings: Settings, approve_release: bool = False) -> App:
+def build(settings: Settings, approve_release: bool = False, live_runs: Path | None = None) -> App:
     folder = settings.data_dir
     folder.mkdir(parents=True, exist_ok=True)
     db = Database(folder / "firstread.sqlite")
@@ -39,7 +39,7 @@ def build(settings: Settings, approve_release: bool = False) -> App:
     originals = store.Originals(folder / "originals")
     policy = StandInPolicySystem(folder / "policy_system.sqlite", clock.now)
     mailbox = StandInMailbox(ROOT / "data")
-    first_read = FirstRead(db, clock, settings, guide, policy)
+    first_read = FirstRead(db, clock, settings, guide, policy, LiveRuns(live_runs or folder / "live-runs.json", settings.daily_run_limit))
     app = App(settings, db, clock, guide, originals, mailbox, policy, first_read, Desk(db, clock, guide, originals, mailbox, policy, first_read))
     if approve_release:
         approve_current(app, "Approved automatically when the demo data was loaded")

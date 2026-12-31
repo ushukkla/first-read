@@ -1,6 +1,6 @@
 # Evaluation: recorded-qwen3.5-4b-q4
 
-Mode: replay. Model: qwen3.5-4b-q4. Release R-09B83B46. Run 2026-12-31T01:58:46+00:00.
+Mode: replay. Model: qwen3.5-4b-q4. Release R-D963B2CB. Run 2026-12-31T15:46:30+00:00.
 
 | Measure | All (16 submissions) | Demo set (8 submissions) | Held-out set (8 submissions) |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Evaluation: rules-only
 
-Control group. Mode: rules. Model: none. Release R-09B83B46. Run 2026-12-31T01:58:41+00:00.
+Control group. Mode: rules. Model: none. Release R-D963B2CB. Run 2026-12-31T15:46:26+00:00.
 
 | Measure | All (16 submissions) | Demo set (8 submissions) | Held-out set (8 submissions) |
 |---|---|---|---|

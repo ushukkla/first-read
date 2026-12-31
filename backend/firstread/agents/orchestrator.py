@@ -13,12 +13,13 @@ import uuid
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from itertools import count
+from pathlib import Path
 from typing import Any
 
 from .. import controls, store
 from ..adapters.policy_system import PolicySystem, PolicySystemDown
 from ..audit import SYSTEM, Actor, append
-from ..clock import Clock
+from ..clock import OFFICE_TZ, Clock, utcnow
 from ..config import Settings
 from ..db import Database, dumps, insert
 from ..domain.checks import join, ref
@@ -86,9 +87,26 @@ class StepRecorder:
                    at=self.clock.now().isoformat(timespec="milliseconds"))
 
 
+class LiveRuns:
+    """Counts the live runs started today, in a file of its own, so that resetting the demo does not clear the limit."""
+
+    def __init__(self, path: Path, limit: int):
+        self.path, self.limit, self._lock = path, limit, threading.Lock()
+
+    def take(self) -> None:
+        today = utcnow().astimezone(OFFICE_TZ).date().isoformat()
+        with self._lock:
+            used = json.loads(self.path.read_text()).get(today, 0) if self.path.exists() else 0
+            if used >= self.limit:
+                raise RunRefused(f"Today's limit of {self.limit} live runs has been reached.")
+            part = self.path.with_suffix(".part")
+            part.write_text(json.dumps({today: used + 1}))
+            part.replace(self.path)
+
+
 class FirstRead:
-    def __init__(self, db: Database, clock: Clock, settings: Settings, guide: Guide, policy: PolicySystem, workers: int = 2):
-        self.db, self.clock, self.settings, self.guide, self.policy = db, clock, settings, guide, policy
+    def __init__(self, db: Database, clock: Clock, settings: Settings, guide: Guide, policy: PolicySystem, live_runs: LiveRuns, workers: int = 2):
+        self.db, self.clock, self.settings, self.guide, self.policy, self.live_runs = db, clock, settings, guide, policy, live_runs
         self.pool = ThreadPoolExecutor(max_workers=workers, thread_name_prefix="first-read")
         self._lock = threading.Lock()
         with db.tx() as c:                      # a restart cannot leave a file stuck in "reading"
@@ -138,11 +156,6 @@ class FirstRead:
         release = controls.current(self.db, self.settings, self.guide)
         if not release["approved"]:
             raise RunRefused(f"The agents are paused. Release {release['id']} has not been approved by the Chief Underwriting Officer and Compliance.")
-        if mode == "live":
-            today = self.clock.today().isoformat()
-            n = self.db.one("SELECT COUNT(*) AS n FROM runs WHERE mode = 'live' AND substr(started_at, 1, 10) >= ?", today)["n"]
-            if n >= self.settings.daily_run_limit:
-                raise RunRefused(f"Today's limit of {self.settings.daily_run_limit} live runs has been reached.")
         run_id = uuid.uuid4().hex[:12]
         try:
             client = self._client(mode, submission_id)
@@ -156,6 +169,8 @@ class FirstRead:
                 raise RunRefused("The agents are already reading this file.")
             if row[0] in ("quoted", "declined"):
                 raise RunRefused("This file has been decided. It can no longer be read again.")
+            if mode == "live":
+                self.live_runs.take()
             model = client.model if client else "none"
             insert(c, "runs", id=run_id, submission_id=submission_id, kind=kind, mode=mode, model=model, release_id=release["id"], guide_version=self.guide.version,
                    status="running", started_by=started_by.name, started_at=self._now())

@@ -19,6 +19,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
 
 from .. import controls, store
+from ..agents.clients import load_recording
 from ..agents.orchestrator import MODE_LABELS, RunRefused
 from ..app_state import App, build, data_folder_is_empty
 from ..audit import SYSTEM as INBOX, verify_chain
@@ -130,14 +131,19 @@ class Holder:
 
     def _open(self, folder: Path) -> App:
         fresh = data_folder_is_empty(folder)
-        app = build(replace(self.settings, data_dir=folder), approve_release=fresh)
+        app = build(replace(self.settings, data_dir=folder), approve_release=fresh, live_runs=self.settings.data_dir / "live-runs.json")
         self.pointer.parent.mkdir(parents=True, exist_ok=True)
         self.pointer.write_text(folder.name)
         if fresh:
             for w in app.mailbox.waiting(set()):
                 if w.key != LEFT_IN_INBOX:
-                    app.desk.accept(w.raw, INBOX)
+                    app.desk.accept(w.raw, INBOX, mode=self._first_mode(w.email.message_id))
         return app
+
+    def _first_mode(self, message_id: str) -> str | None:
+        """The demo files open with their recorded runs even when there is a key, so starting or resetting never costs
+        anything. New emails are read live, and any file can be read again."""
+        return "replay" if self.settings.mode == "auto" and load_recording(self.settings.recordings_dir, message_id) else None
 
     def reset(self) -> None:
         with self.lock:

@@ -189,7 +189,7 @@ The mode is shown in the header, on every run and in the audit log. A model outa
 | Two people act on one file | The second gets "someone changed this file" and has to reload |
 | The same email arrives twice | Ignored, by message ID |
 | Someone edits the database | Triggers refuse it. Going around the triggers breaks the hash chain, which every audit page checks |
-| Costs run away | A daily limit on live runs, and limits on turns and answer length |
+| Costs run away | A daily limit on live runs that resetting the demo does not clear, and limits on turns and answer length. The demo files open with recorded runs, so a reset is free |
 | A stray setting sends data elsewhere | The API address is set explicitly. `ANTHROPIC_BASE_URL` in the environment is ignored |
 
 What this does not protect against: an administrator with full access to the server could rebuild the whole hash chain. In production the latest hash should go to storage they cannot change.

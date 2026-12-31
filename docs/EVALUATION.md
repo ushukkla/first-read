@@ -107,9 +107,9 @@ The first of these led to a gap in our own code. If an agent passed over a secon
 
 ## The tests
 
-- 213 tests, all passing on Python 3.11 and 3.13.
+- 214 tests, all passing on Python 3.11 and 3.13.
 - Boundaries are tested on both sides: $10,000,000 and $10,000,001, $50,000,000 and $50,000,001, 90 and 91 days, five years and one day short of it, and each building limit in the guide.
-- `tests/mutation_check.py` removes 62 safeguards one at a time from a copy of the code and runs the tests against each. Examples: treating a blank as zero, allowing a $1 difference, letting one approval release a change, letting a person clear an exception they referred to themselves.
+- `tests/mutation_check.py` removes 64 safeguards one at a time from a copy of the code and runs the tests against each. Examples: treating a blank as zero, allowing a $1 difference, letting one approval release a change, letting a person clear an exception they referred to themselves.
 - The live client is tested against a fake Claude API for the shape of the request, for passing thinking blocks back unchanged, and for what a person is told when the key is wrong, the limit is reached or the service is down.
 
 ## What this does not show
