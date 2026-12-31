@@ -55,6 +55,24 @@ function DocumentView({ doc, target }: { doc: Doc; target: Extract<Target, { kin
   );
 }
 
+/** Bring the marked place to the middle of the pane. The page stays where the reader left it, except on a narrow screen, where the pane is part of the page. */
+function reveal(el: HTMLElement | null) {
+  const pane = el?.closest<HTMLElement>(".source");
+  if (!el || !pane) return;
+  const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  if (getComputedStyle(pane).position !== "sticky") { el.scrollIntoView({ block: "center", inline: "center", behavior }); return; }
+  const within = (n: number, most: number) => Math.max(0, Math.min(n, most));
+  let dx = 0, dy = 0;                                 // how far the boxes inside this one are about to move the mark
+  for (let box = el.parentElement; box && box !== pane; box = box.parentElement) {
+    if (!/auto|scroll/.test(getComputedStyle(box).overflow)) continue;
+    const a = el.getBoundingClientRect(), b = box.getBoundingClientRect();
+    const top = within(box.scrollTop + a.top - dy - b.top - (box.clientHeight - a.height) / 2, box.scrollHeight - box.clientHeight);
+    const left = within(box.scrollLeft + a.left - dx - b.left - (box.clientWidth - a.width) / 2, box.scrollWidth - box.clientWidth);
+    dy += top - box.scrollTop; dx += left - box.scrollLeft;
+    box.scrollTo({ top, left, behavior });
+  }
+}
+
 const onPage = (place: string | null, no: number) => !!place && (place === `p${no}` || place.startsWith(`p${no}t`));
 
 function PdfPage({ doc, page, boxes, basis }: { doc: Doc; page: Source["pages"][0]; boxes: Box[] | null; basis?: string }) {
@@ -62,7 +80,7 @@ function PdfPage({ doc, page, boxes, basis }: { doc: Doc; page: Source["pages"][
   const [ready, setReady] = useState(false);
   const w = page.width ?? 612, h = page.height ?? 792;
   const rects = (boxes ?? []).filter((b): b is [number, number, number, number] => Array.isArray(b));
-  useEffect(() => { if (ready) first.current?.scrollIntoView({ block: "center", behavior: "smooth" }); }, [ready, boxes]);
+  useEffect(() => { if (ready) reveal(first.current); }, [ready, boxes]);
   return (
     <div className="page" style={{ aspectRatio: `${w} / ${h}` }}>
       <img src={`/api/documents/${doc.id}/pages/${page.no}.png`} alt={`${doc.filename}, page ${page.no}`} onLoad={() => setReady(true)} />
@@ -84,7 +102,7 @@ function TextPage({ text, boxes, quote }: { text: string; boxes: Box[] | null; q
     const m = new RegExp(words).exec(text);
     return m ? [m.index, m.index + m[0].length] : null;
   }, [boxes, quote, text]);
-  useEffect(() => { ref.current?.scrollIntoView({ block: "center", behavior: "smooth" }); }, [span]);
+  useEffect(() => { reveal(ref.current); }, [span]);
   return (
     <div className="mail">
       {span ? <>{text.slice(0, span[0])}<mark ref={ref}>{text.slice(span[0], span[1])}</mark>{text.slice(span[1])}</> : text}
@@ -99,7 +117,7 @@ function Workbook({ src, place }: { src: Source; place: string | null }) {
   const [name, setName] = useState(at?.sheet ?? src.sheets.find((s) => !s.hidden)?.name ?? src.sheets[0]?.name);
   useEffect(() => { if (at) setName(at.sheet); }, [place]);
   const hit = useRef<HTMLTableCellElement>(null);
-  useEffect(() => { hit.current?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" }); }, [place, name]);
+  useEffect(() => { reveal(hit.current); }, [place, name]);
   const sheet = src.sheets.find((s) => s.name === name);
   if (!sheet) return null;
   const columns = Array.from({ length: sheet.columns }, (_, i) => letter(i + 1));

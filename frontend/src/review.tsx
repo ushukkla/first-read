@@ -71,7 +71,7 @@ function Decide({ file, act }: { file: FileView; act: Act }) {
   const verb = choice === "quote" ? "Record decision to quote" : choice === "decline" ? "Record decision to decline" : choice === "refer" ? (target ? `Refer to ${target.name}` : "Refer") : "Choose a decision";
   return (
     <Section title="Next step" id="decide">
-      {referred ? <p>This file was referred to a person. The agents do not suggest an outcome for referrals.</p> : (
+      {referred ? <div className="suggest"><p>This file was referred to a person. The agents do not suggest an outcome for referrals.</p></div> : (
         <div className="suggest">
           <p><span className="suggest__label">The first read suggests:</span> <strong>{s.label}</strong></p>
           <p>{p && p.author === "agent" && p.next_step === s.step ? p.why : s.why}</p>

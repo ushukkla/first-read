@@ -2,6 +2,8 @@
 
 First Read prepares commercial insurance submissions for an underwriter's decision. Agents read each broker email and its attachments, show where every figure came from, check the appetite guide and draft the questions for the broker. People approve every message and make every decision to quote, decline or refer.
 
+**Try it: [first-read.onrender.com](https://first-read.onrender.com).** It sleeps when nobody is using it, so the first visit can take a minute. All visitors share one demo. **Controls, Reset the demo** starts again.
+
 It was built for Tarnfield Commercial Insurance, a fictional insurer, as a three-day challenge.
 
 > **Synthetic data only.** Every company, person, email, attachment and guide clause here is invented. The inbox and the policy system are stand-ins. No message is ever sent.

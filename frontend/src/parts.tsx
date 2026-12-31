@@ -240,6 +240,11 @@ function AnswerForm({ file, field, reply, act, close }: { file: FileView; field:
 
 /* ---------- documents, notices, checklist ---------- */
 
+const aboutDocument = (d: FileView["documents"][number]) => {
+  const s = [d.type && (DOC_TYPE[d.type] ?? d.type), d.version > 1 && `version ${d.version}`, d.replaced ? "replaced" : d.set_aside && "set aside", `stored ${day(d.created_at)}`].filter(Boolean).join(", ");
+  return s[0].toUpperCase() + s.slice(1);
+};
+
 /** With `act`, documents can be set aside once the broker has replied, and used again. */
 export function Documents({ file, act }: { file: FileView; act?: Act }) {
   const open = useOpenSource(), again = useCommand();
@@ -251,7 +256,7 @@ export function Documents({ file, act }: { file: FileView; act?: Act }) {
         {file.documents.map((d) => (
           <li key={d.id} className={d.replaced || d.set_aside ? "docs__old" : ""}>
             <button className="link" onClick={() => open({ kind: "document", document_id: d.id, place: null, evidence: null })}>{d.filename}</button>
-            <span className="muted">{d.type ? DOC_TYPE[d.type] ?? d.type : ""}{d.version > 1 ? `, version ${d.version}` : ""}{d.replaced ? ", replaced" : d.set_aside ? ", set aside" : ""}, {day(d.created_at)}</span>
+            <span className="muted">{aboutDocument(d)}</span>
             {!d.readable && <span className="bad">Could not be read</span>}
             {act && replied && !d.is_email && !d.replaced && (d.set_aside
               ? <button className="link" disabled={again.busy} onClick={() => again.run(() => act("use-again", { document_id: d.id }))}>Use it again</button>

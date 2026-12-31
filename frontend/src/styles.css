@@ -139,6 +139,7 @@ details > summary, p > button.link:only-child, .clauserow > .link { min-height: 
 .notices { margin-top: var(--s3); } .notices li { padding: 3px 0; max-width: 90ch; }
 .docs li { display: flex; gap: var(--s3); padding: 5px 0; flex-wrap: wrap; align-items: baseline; } .docs__old .link { color: var(--ink-2); text-decoration: line-through; }
 .draft .mail, .sent .mail { margin-top: var(--s2); } .sent { margin-bottom: var(--s3); } .standin { border: 1px dashed #7f9592; padding: var(--s3) var(--s4); } .standin .btn { margin-top: var(--s2); }
+.decide + p { margin-top: var(--s3); }
 .suggest { border-left: 4px solid var(--tarn); padding-left: var(--s4); margin-bottom: var(--s5); max-width: 80ch; } .suggest__label { color: var(--ink-2); }
 .whynot { margin-top: var(--s3); background: var(--warn-soft); padding: var(--s3) var(--s4); } .whynot p { font-weight: 600; } .whynot li { padding: 3px 0 0 14px; position: relative; } .whynot li::before { content: ""; position: absolute; left: 0; top: 13px; width: 6px; height: 2px; background: var(--warn); }
 
