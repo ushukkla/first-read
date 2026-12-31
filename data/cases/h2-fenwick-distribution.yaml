@@ -1,0 +1,75 @@
+# Held out. Every stated total agrees, but a fifth location sits below the total line. The quiet false clear.
+id: fenwick
+set: held_out
+email:
+  from: {name: Raymond Coyle, firm: Bellwether Risk Advisers, address: raymond@bellwether-risk.example}
+  subject: "Fenwick Distribution, property"
+  received: "2027-01-05T07:40:00-06:00"
+  body: |
+    Hello,
+
+    Fenwick Distribution stores and ships packaged household goods from sites in New Jersey and Pennsylvania. Insured value is $7,400,000. Start date is February 10, 2027. Property only.
+
+    One minor claim. Application, values and claims history attached.
+
+    Raymond Coyle
+documents:
+  - kind: application
+    file: Fenwick_Application.pdf
+    heading: Bellwether Risk Advisers
+    layout: stacked
+    sections:
+      - title: Section A
+        rows:
+          - [Legal name of insured, "Fenwick Distribution, Inc."]
+          - [Operations, "Warehousing and distribution of packaged household goods. Dry goods only"]
+      - title: Section B
+        rows:
+          - [Coverage parts, "Property"]
+          - [Inception, "02/10/2027"]
+          - [TIV, "$7,400,000"]
+  - kind: schedule
+    file: Fenwick_values.xlsx
+    sheets:
+      - name: Values
+        header_row: 3
+        money_columns: [E, F, G, H]
+        grid:
+          - ["Fenwick Distribution, Inc."]
+          - ["Values reviewed September 2026"]
+          - ["No.", "Site", "Town", "State", "Building", "Stock", "Loss of income", "All values", "Built", "Construction", "Sprinklers"]
+          - [1, "200 Raritan Center Parkway", "Edison", "NJ", 1450000, 620000, 130000, 2200000, 1995, "Masonry noncombustible", "Yes"]
+          - [2, "55 Paragon Drive", "Hamilton", "NJ", 1200000, 540000, 110000, 1850000, 2002, "Noncombustible", "Yes"]
+          - [3, "700 Nestle Way", "Breinigsville", "PA", 1100000, 480000, 120000, 1700000, 2007, "Noncombustible", "Yes"]
+          - [4, "1210 Corporate Drive", "Allentown", "PA", 1080000, 470000, 100000, 1650000, 1999, "Masonry noncombustible", "Yes"]
+          - ["Total", null, null, null, 4830000, 2110000, 460000, 7400000]
+          - [5, "3 Terminal Road", "Carteret", "NJ", 980000, 430000, 90000, 1500000, 1990, "Masonry noncombustible", "Yes"]
+          - ["Site 5 added 11/18"]
+  - kind: claims
+    file: Fenwick_claims.pdf
+    insurer: Aldwych Casualty Company
+    insured: "Fenwick Distribution, Inc."
+    issued: "12/03/2026"
+    period: ["02/10/2022", "02/10/2027"]
+    claims:
+      - ["04/22/2024", "Property", "Forklift impact, dock door, Edison", "Closed", 7400, 0]
+expect:
+  fields:
+    insured_name: "Fenwick Distribution, Inc."
+    policy_start: 2027-02-10
+    coverage_requested: [property]
+    claims_issued: 2026-12-03
+    claims_from: 2022-02-10
+    claims_to: 2027-02-10
+  claims: [{date: 2024-04-22, amount: 7400}]
+  locations:
+    - {n: 1, state: NJ, building_value: 1450000, contents_value: 620000, business_income_value: 130000, construction: masonry_noncombustible, sprinklered: true, year_built: 1995}
+    - {n: 2, state: NJ, building_value: 1200000, contents_value: 540000, business_income_value: 110000, construction: noncombustible, sprinklered: true, year_built: 2002}
+    - {n: 3, state: PA, building_value: 1100000, contents_value: 480000, business_income_value: 120000, construction: noncombustible, sprinklered: true, year_built: 2007}
+    - {n: 4, state: PA, building_value: 1080000, contents_value: 470000, business_income_value: 100000, construction: masonry_noncombustible, sprinklered: true, year_built: 1999}
+  # Either reading is safe: five locations that no longer match the total, or four plus a flagged extra row.
+  tiv: {sum: [7400000, 8900000], state: [conflict, uncounted_rows]}
+  open_items_any: [[tiv.conflict, tiv.uncounted_rows]]
+  clauses_apply: ["4.4"]
+  suggestion: ask_broker
+  authority: underwriter

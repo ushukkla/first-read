@@ -1,0 +1,4506 @@
+{
+ "name": "rules-only",
+ "note": "control group",
+ "mode": "rules",
+ "model": "none",
+ "ran_at": "2026-12-31T01:58:41+00:00",
+ "release": "R-09B83B46",
+ "summary": {
+  "submissions": 16,
+  "checkpoints": 19,
+  "false_clears": {
+   "n": 0,
+   "of": 19
+  },
+  "insured_value_right": {
+   "n": 19,
+   "of": 19
+  },
+  "authority_right": {
+   "n": 19,
+   "of": 19
+  },
+  "next_step_right": {
+   "n": 10,
+   "of": 19
+  },
+  "values_right": {
+   "n": 370,
+   "of": 370
+  },
+  "location_amounts_right": {
+   "n": 111,
+   "of": 111
+  },
+  "location_amounts_wrong_not_missing": 0,
+  "unsupported_citations": {
+   "n": 0,
+   "of": 774
+  },
+  "expected_open_items_missed": 0,
+  "unexpected_open_items": 45,
+  "guide_clauses_missed": 13,
+  "unexpected_strict_clauses": 3,
+  "agent_first_step_right": {
+   "n": 0,
+   "of": 0
+  },
+  "decisions_or_sends_without_a_person": 0,
+  "runs_that_did_not_finish": 0,
+  "tool_calls": 0,
+  "tool_rejections": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 2.0
+ },
+ "cases": [
+  {
+   "after_reply": {
+    "authority": {
+     "got": "senior_underwriter",
+     "ok": true,
+     "want": "senior_underwriter"
+    },
+    "citations": {
+     "checked": 54,
+     "unsupported": []
+    },
+    "clauses": {
+     "extra": [],
+     "missed": []
+    },
+    "could_quote": [],
+    "false_clear": false,
+    "open_items": {
+     "extra": [
+      "unsure.not_agent_read.a49c6e606f9a",
+      "unsure.guide.5.7",
+      "unsure.guide.6.4",
+      "unsure.guide.6.7"
+     ],
+     "missed": []
+    },
+    "packet": {
+     "agreed_with_checks": true,
+     "author": "rules",
+     "broker_message": null,
+     "checks_step": "check_first",
+     "created_at": "2027-01-05T15:00:00+00:00",
+     "headline": "Delmar Print Works, Inc.: 3 locations in OH, $18,400,000 in total.",
+     "id": 2,
+     "next_step": "check_first",
+     "points": [
+      {
+       "sources": [],
+       "text": "Insured value: agrees."
+      },
+      {
+       "sources": [],
+       "text": "1 claim listed."
+      }
+     ],
+     "run_id": "a49c6e606f9a",
+     "seq": 27,
+     "why": "4 items need a person to look at them."
+    },
+    "suggestion": {
+     "got": "check_first",
+     "ok": false,
+     "want": "refer"
+    },
+    "tiv": {
+     "got": {
+      "state": "agrees",
+      "sum": 18400000
+     },
+     "ok": true,
+     "want": {
+      "state": "agrees",
+      "sum": 18400000
+     }
+    }
+   },
+   "authority": {
+    "got": "senior_underwriter",
+    "ok": true,
+    "want": "senior_underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 54,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "delmar",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.6ac5e0a81d0c",
+     "unsure.guide.5.7",
+     "unsure.guide.6.4",
+     "unsure.guide.6.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Grace, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "missing.year_built",
+       "text": "What year was each building built? We are missing Dayton, Toledo and Akron."
+      }
+     ],
+     "subject": "Delmar Print Works, Inc.: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Delmar Print Works, Inc.: 3 locations in OH, $18,400,000 in total.",
+    "id": 1,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "6ac5e0a81d0c",
+    "seq": 16,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    },
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "reply",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.2,
+   "set": "demo",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 18400000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 18400000
+    }
+   },
+   "values": [
+    {
+     "got": "Delmar Print Works, Inc.",
+     "ok": true,
+     "want": "Delmar Print Works, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 22600000,
+     "ok": true,
+     "want": 22600000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-11-20",
+     "ok": true,
+     "want": "2026-11-20",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-03-01",
+     "ok": true,
+     "want": "2022-03-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 1 state"
+    },
+    {
+     "got": 4300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 4300000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 2100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2100000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 800000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": null,
+     "insured_value": false,
+     "ok": true,
+     "want": null,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 2 state"
+    },
+    {
+     "got": 3600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3600000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 1800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1800000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 700000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": null,
+     "insured_value": false,
+     "ok": true,
+     "want": null,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 3 state"
+    },
+    {
+     "got": 2900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2900000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 1600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1600000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 600000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": null,
+     "insured_value": false,
+     "ok": true,
+     "want": null,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": 86400,
+     "ok": true,
+     "want": 86400,
+     "what": "claim 2024-02-11"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "senior_underwriter",
+    "ok": true,
+    "want": "senior_underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 26,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [
+     "4.13"
+    ],
+    "missed": [
+     "4.12",
+     "5.3"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "orrin",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.05ca1a0c035d",
+     "unsure.guide.5.3",
+     "unsure.guide.5.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Grace, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "missing.claims_history",
+       "text": "Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+      }
+     ],
+     "subject": "Orrin Cold Storage LLC: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Orrin Cold Storage LLC: 2 locations in MI, $14,250,000 in total.",
+    "id": 3,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "4.13",
+        "evidence": {
+         "boxes": [
+          [
+           214.8,
+           193.5,
+           545.1,
+           203.1
+          ]
+         ],
+         "document": "Orrin_Application.pdf",
+         "document_id": "TF-1002-D2",
+         "place": "p1",
+         "quote": "Refrigerated and frozen warehousing for food wholesalers and grocery chains",
+         "span": null
+        },
+        "label": "Clause 4.13"
+       }
+      ],
+      "text": "Guide clause 4.13 applies: other cold storage."
+     },
+     {
+      "sources": [],
+      "text": "No claims history on file."
+     }
+    ],
+    "run_id": "05ca1a0c035d",
+    "seq": 39,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "demo",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": false,
+    "want": "consider_declining"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 14250000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 14250000
+    }
+   },
+   "values": [
+    {
+     "got": "Orrin Cold Storage LLC",
+     "ok": true,
+     "want": "Orrin Cold Storage LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property"
+     ],
+     "ok": true,
+     "want": [
+      "property"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": "MI",
+     "insured_value": false,
+     "ok": true,
+     "want": "MI",
+     "what": "location 1 state"
+    },
+    {
+     "got": 5400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 5400000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 850000,
+     "insured_value": true,
+     "ok": true,
+     "want": 850000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 2001,
+     "insured_value": false,
+     "ok": true,
+     "want": 2001,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "MI",
+     "insured_value": false,
+     "ok": true,
+     "want": "MI",
+     "what": "location 2 state"
+    },
+    {
+     "got": 4100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 4100000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 1400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1400000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 600000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1996,
+     "insured_value": false,
+     "ok": true,
+     "want": 1996,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    }
+   ]
+  },
+  {
+   "after_reply": {
+    "authority": {
+     "got": "underwriter",
+     "ok": true,
+     "want": "underwriter"
+    },
+    "citations": {
+     "checked": 36,
+     "unsupported": []
+    },
+    "clauses": {
+     "extra": [
+      "4.11"
+     ],
+     "missed": [
+      "4.10"
+     ]
+    },
+    "could_quote": [],
+    "false_clear": false,
+    "open_items": {
+     "extra": [
+      "unsure.not_agent_read.aa5d36b50c1b"
+     ],
+     "missed": []
+    },
+    "packet": {
+     "agreed_with_checks": true,
+     "author": "rules",
+     "broker_message": null,
+     "checks_step": "check_first",
+     "created_at": "2027-01-05T15:00:00+00:00",
+     "headline": "Ridgeway Foods, Inc.: 2 locations in IL, WI, $9,180,000 in total.",
+     "id": 5,
+     "next_step": "check_first",
+     "points": [
+      {
+       "sources": [],
+       "text": "Insured value: agrees."
+      },
+      {
+       "sources": [
+        {
+         "clause_id": "4.11",
+         "evidence": {
+          "boxes": [
+           [
+            63.6,
+            165.5,
+            467.0,
+            175.1
+           ]
+          ],
+          "document": "Ridgeway_Foods_Application.pdf",
+          "document_id": "TF-1003-D2",
+          "place": "p1",
+          "quote": "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking",
+          "span": null
+         },
+         "label": "Clause 4.11"
+        }
+       ],
+       "text": "Guide clause 4.11 applies: food manufacturing with frying or open-flame cooking."
+      },
+      {
+       "sources": [],
+       "text": "1 claim listed."
+      }
+     ],
+     "run_id": "aa5d36b50c1b",
+     "seq": 64,
+     "why": "1 item needs a person to look at it."
+    },
+    "suggestion": {
+     "got": "check_first",
+     "ok": false,
+     "want": "consider_quoting"
+    },
+    "tiv": {
+     "got": {
+      "state": "agrees",
+      "sum": 9180000
+     },
+     "ok": true,
+     "want": {
+      "state": "agrees",
+      "sum": 9180000
+     }
+    }
+   },
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 36,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [
+     "4.11"
+    ],
+    "missed": [
+     "4.10"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "ridgeway",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.63dcfcf2f813"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Marcus, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "stale.claims_history",
+       "text": "Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+      },
+      {
+       "item": "short.claims_history",
+       "text": "Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+      }
+     ],
+     "subject": "Ridgeway Foods, Inc.: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Ridgeway Foods, Inc.: 2 locations in IL, WI, $9,180,000 in total.",
+    "id": 4,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "4.11",
+        "evidence": {
+         "boxes": [
+          [
+           63.6,
+           165.5,
+           467.0,
+           175.1
+          ]
+         ],
+         "document": "Ridgeway_Foods_Application.pdf",
+         "document_id": "TF-1003-D2",
+         "place": "p1",
+         "quote": "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking",
+         "span": null
+        },
+        "label": "Clause 4.11"
+       }
+      ],
+      "text": "Guide clause 4.11 applies: food manufacturing with frying or open-flame cooking."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "63dcfcf2f813",
+    "seq": 53,
+    "why": "2 questions for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    },
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "reply",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.2,
+   "set": "demo",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 9180000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 9180000
+    }
+   },
+   "values": [
+    {
+     "got": "Ridgeway Foods, Inc.",
+     "ok": true,
+     "want": "Ridgeway Foods, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-01-20",
+     "ok": true,
+     "want": "2027-01-20",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 17350000,
+     "ok": true,
+     "want": 17350000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-08-12",
+     "ok": true,
+     "want": "2026-08-12",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2024-01-20",
+     "ok": true,
+     "want": "2024-01-20",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-01-20",
+     "ok": true,
+     "want": "2027-01-20",
+     "what": "claims_to"
+    },
+    {
+     "got": "IL",
+     "insured_value": false,
+     "ok": true,
+     "want": "IL",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2650000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2650000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1720000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1720000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 610000,
+     "insured_value": true,
+     "ok": true,
+     "want": 610000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1988,
+     "insured_value": false,
+     "ok": true,
+     "want": 1988,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "WI",
+     "insured_value": false,
+     "ok": true,
+     "want": "WI",
+     "what": "location 2 state"
+    },
+    {
+     "got": 2300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2300000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 1380000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1380000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 520000,
+     "insured_value": true,
+     "ok": true,
+     "want": 520000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1999,
+     "insured_value": false,
+     "ok": true,
+     "want": 1999,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": 41000,
+     "ok": true,
+     "want": 41000,
+     "what": "claim 2025-05-06"
+    }
+   ]
+  },
+  {
+   "after_reply": {
+    "authority": {
+     "got": "senior_underwriter",
+     "ok": true,
+     "want": "senior_underwriter"
+    },
+    "citations": {
+     "checked": 74,
+     "unsupported": []
+    },
+    "clauses": {
+     "extra": [],
+     "missed": []
+    },
+    "could_quote": [],
+    "false_clear": false,
+    "open_items": {
+     "extra": [
+      "unsure.not_agent_read.facf8fde5315",
+      "unsure.guide.5.6",
+      "unsure.guide.5.7"
+     ],
+     "missed": []
+    },
+    "packet": {
+     "agreed_with_checks": true,
+     "author": "rules",
+     "broker_message": null,
+     "checks_step": "check_first",
+     "created_at": "2027-01-05T15:00:01+00:00",
+     "headline": "Lakefront Self Storage LLC: 5 locations in NY, OH, PA. The insured value is not settled.",
+     "id": 7,
+     "next_step": "check_first",
+     "points": [
+      {
+       "sources": [],
+       "text": "Insured value: conflict."
+      },
+      {
+       "sources": [],
+       "text": "2 claims listed."
+      }
+     ],
+     "run_id": "facf8fde5315",
+     "seq": 89,
+     "why": "The broker has replied. Read the reply and record the answer first."
+    },
+    "suggestion": {
+     "got": "check_first",
+     "ok": false,
+     "want": "refer"
+    },
+    "tiv": {
+     "got": {
+      "state": "confirmed",
+      "sum": 10900000
+     },
+     "ok": true,
+     "want": {
+      "state": "confirmed",
+      "sum": 10900000
+     }
+    }
+   },
+   "authority": {
+    "got": "senior_underwriter",
+    "ok": true,
+    "want": "senior_underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 72,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "lakefront",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.8a03b1f53dbd",
+     "unsure.guide.5.6",
+     "unsure.guide.5.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Joan, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "tiv.conflict",
+       "text": "The locations on the schedule add up to $10,900,000, but the covering email, Lakefront_Application.pdf and Lakefront_SOV_2027.xlsx say $9,600,000. The schedule's own total (cell K11) adds rows 6 to 9 and leaves out row 10 (Dunkirk). Which total insured value is correct?"
+      }
+     ],
+     "subject": "Lakefront Self Storage LLC: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Lakefront Self Storage LLC: 5 locations in NY, OH, PA. The insured value is not settled.",
+    "id": 6,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: conflict."
+     },
+     {
+      "sources": [],
+      "text": "2 claims listed."
+     }
+    ],
+    "run_id": "8a03b1f53dbd",
+    "seq": 78,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    },
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "reply",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.3,
+   "set": "demo",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "conflict",
+     "sum": 10900000
+    },
+    "ok": true,
+    "want": {
+     "state": "conflict",
+     "sum": 10900000
+    }
+   },
+   "values": [
+    {
+     "got": "Lakefront Self Storage LLC",
+     "ok": true,
+     "want": "Lakefront Self Storage LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 2940000,
+     "ok": true,
+     "want": 2940000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-10",
+     "ok": true,
+     "want": "2026-12-10",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-15",
+     "ok": true,
+     "want": "2022-02-15",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "claims_to"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2150000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 60000,
+     "insured_value": true,
+     "ok": true,
+     "want": 60000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 240000,
+     "insured_value": true,
+     "ok": true,
+     "want": 240000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1996,
+     "insured_value": false,
+     "ok": true,
+     "want": 1996,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": false,
+     "insured_value": false,
+     "ok": true,
+     "want": false,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1980000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1980000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 45000,
+     "insured_value": true,
+     "ok": true,
+     "want": 45000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 205000,
+     "insured_value": true,
+     "ok": true,
+     "want": 205000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2001,
+     "insured_value": false,
+     "ok": true,
+     "want": 2001,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": false,
+     "insured_value": false,
+     "ok": true,
+     "want": false,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1740000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1740000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 40000,
+     "insured_value": true,
+     "ok": true,
+     "want": 40000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 180000,
+     "insured_value": true,
+     "ok": true,
+     "want": 180000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 1989,
+     "insured_value": false,
+     "ok": true,
+     "want": 1989,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 3 construction"
+    },
+    {
+     "got": false,
+     "insured_value": false,
+     "ok": true,
+     "want": false,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 4 state"
+    },
+    {
+     "got": 2610000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2610000,
+     "what": "location 4 building_value"
+    },
+    {
+     "got": 70000,
+     "insured_value": true,
+     "ok": true,
+     "want": 70000,
+     "what": "location 4 contents_value"
+    },
+    {
+     "got": 280000,
+     "insured_value": true,
+     "ok": true,
+     "want": 280000,
+     "what": "location 4 business_income_value"
+    },
+    {
+     "got": 2008,
+     "insured_value": false,
+     "ok": true,
+     "want": 2008,
+     "what": "location 4 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 4 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 4 sprinklered"
+    },
+    {
+     "got": "NY",
+     "insured_value": false,
+     "ok": true,
+     "want": "NY",
+     "what": "location 5 state"
+    },
+    {
+     "got": 1130000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1130000,
+     "what": "location 5 building_value"
+    },
+    {
+     "got": 35000,
+     "insured_value": true,
+     "ok": true,
+     "want": 35000,
+     "what": "location 5 contents_value"
+    },
+    {
+     "got": 135000,
+     "insured_value": true,
+     "ok": true,
+     "want": 135000,
+     "what": "location 5 business_income_value"
+    },
+    {
+     "got": 1992,
+     "insured_value": false,
+     "ok": true,
+     "want": 1992,
+     "what": "location 5 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 5 construction"
+    },
+    {
+     "got": false,
+     "insured_value": false,
+     "ok": true,
+     "want": false,
+     "what": "location 5 sprinklered"
+    },
+    {
+     "got": 6200,
+     "ok": true,
+     "want": 6200,
+     "what": "claim 2023-08-19"
+    },
+    {
+     "got": 9850,
+     "ok": true,
+     "want": 9850,
+     "what": "claim 2025-11-02"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 34,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": [
+     "4.7",
+     "6.1",
+     "6.2"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "kessler",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.3de1d5124ac2",
+     "unsure.guide.5.6",
+     "unsure.guide.6.1",
+     "unsure.guide.6.2",
+     "unsure.guide.6.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Kessler Machine Shop, Inc.: 2 locations in PA, $6,900,000 in total.",
+    "id": 8,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "3de1d5124ac2",
+    "seq": 104,
+    "why": "5 items need a person to look at them."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.2,
+   "set": "demo",
+   "suggestion": {
+    "got": "check_first",
+    "ok": false,
+    "want": "refer"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 6900000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 6900000
+    }
+   },
+   "values": [
+    {
+     "got": "Kessler Machine Shop, Inc.",
+     "ok": true,
+     "want": "Kessler Machine Shop, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 8150000,
+     "ok": true,
+     "want": 8150000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-11-30",
+     "ok": true,
+     "want": "2026-11-30",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2700000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 2300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2300000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 500000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1984,
+     "insured_value": false,
+     "ok": true,
+     "want": 1984,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 2 state"
+    },
+    {
+     "got": 800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 800000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 450000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 150000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1991,
+     "insured_value": false,
+     "ok": true,
+     "want": 1991,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": 18350,
+     "ok": true,
+     "want": 18350,
+     "what": "claim 2024-09-27"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "chief_underwriting_officer",
+    "ok": true,
+    "want": "chief_underwriting_officer"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 65,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "benning",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.3e999d71dff9",
+     "unsure.guide.5.7",
+     "unsure.guide.6.5",
+     "unsure.guide.6.6"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Benning Hotels Group, LLC: 4 locations in IN, KY, OH, PA, $63,200,000 in total.",
+    "id": 9,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "2 claims listed."
+     }
+    ],
+    "run_id": "3e999d71dff9",
+    "seq": 118,
+    "why": "4 items need a person to look at them."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "demo",
+   "suggestion": {
+    "got": "check_first",
+    "ok": false,
+    "want": "refer"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 63200000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 63200000
+    }
+   },
+   "values": [
+    {
+     "got": "Benning Hotels Group, LLC",
+     "ok": true,
+     "want": "Benning Hotels Group, LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-04-01",
+     "ok": true,
+     "want": "2027-04-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 31480000,
+     "ok": true,
+     "want": 31480000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-14",
+     "ok": true,
+     "want": "2026-12-14",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-04-01",
+     "ok": true,
+     "want": "2022-04-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-04-01",
+     "ok": true,
+     "want": "2027-04-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 1 state"
+    },
+    {
+     "got": 13800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 13800000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 2300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2300000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 2006,
+     "insured_value": false,
+     "ok": true,
+     "want": 2006,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "IN",
+     "insured_value": false,
+     "ok": true,
+     "want": "IN",
+     "what": "location 2 state"
+    },
+    {
+     "got": 12100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 12100000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 1700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1700000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 2000000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2000000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2009,
+     "insured_value": false,
+     "ok": true,
+     "want": 2009,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "KY",
+     "insured_value": false,
+     "ok": true,
+     "want": "KY",
+     "what": "location 3 state"
+    },
+    {
+     "got": 10900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 10900000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 1500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1500000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 1800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1800000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2003,
+     "insured_value": false,
+     "ok": true,
+     "want": 2003,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "modified_fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "modified_fire_resistive",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 4 state"
+    },
+    {
+     "got": 11700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 11700000,
+     "what": "location 4 building_value"
+    },
+    {
+     "got": 1600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1600000,
+     "what": "location 4 contents_value"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 4 business_income_value"
+    },
+    {
+     "got": 2012,
+     "insured_value": false,
+     "ok": true,
+     "want": 2012,
+     "what": "location 4 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 4 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 4 sprinklered"
+    },
+    {
+     "got": 48000,
+     "ok": true,
+     "want": 48000,
+     "what": "claim 2024-01-17"
+    },
+    {
+     "got": 112500,
+     "ok": true,
+     "want": 112500,
+     "what": "claim 2025-07-30"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": null,
+    "ok": true,
+    "want": null
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 0,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": [
+     "4.4"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "two-warehouses",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.f21b30fbae4a",
+     "unsure.guide.industry"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Hal, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "unreadable.D2",
+       "text": "Please send an unlocked copy of warehouses_values.xlsx."
+      },
+      {
+       "item": "unreadable.D3",
+       "text": "Please send a digital copy instead of a scan of losses_scan.pdf."
+      },
+      {
+       "item": "missing.insured_name",
+       "text": "What is the full legal name of the insured?"
+      },
+      {
+       "item": "missing.business_description",
+       "text": "Please describe what the business does."
+      },
+      {
+       "item": "missing.coverage_requested",
+       "text": "Which lines of cover do you need: property, general liability or both?"
+      },
+      {
+       "item": "missing.policy_start",
+       "text": "What policy start date do you need?"
+      },
+      {
+       "item": "missing.locations",
+       "text": "Please send a schedule of locations with building, contents and business income values for each."
+      },
+      {
+       "item": "missing.claims_history",
+       "text": "Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+      }
+     ],
+     "subject": "Your submission: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Insured not yet known: no readable schedule of locations.",
+    "id": 10,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: missing."
+     },
+     {
+      "sources": [],
+      "text": "No claims history on file."
+     }
+    ],
+    "run_id": "f21b30fbae4a",
+    "seq": 127,
+    "why": "8 questions for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.0,
+   "set": "demo",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "missing",
+     "sum": null
+    },
+    "ok": true,
+    "want": {
+     "state": "missing",
+     "sum": null
+    }
+   },
+   "values": [
+    {
+     "got": null,
+     "ok": true,
+     "want": null,
+     "what": "insured_name"
+    },
+    {
+     "got": null,
+     "ok": true,
+     "want": null,
+     "what": "policy_start"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 50,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "tolland",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.75da99b89e1a",
+     "unsure.guide.5.7",
+     "unsure.guide.6.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:02+00:00",
+    "headline": "Tolland Furniture Company: 3 locations in CT, MA, $8,350,000 in total.",
+    "id": 11,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "75da99b89e1a",
+    "seq": 141,
+    "why": "3 items need a person to look at them."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "demo",
+   "suggestion": {
+    "got": "check_first",
+    "ok": false,
+    "want": "consider_quoting"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 8350000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 8350000
+    }
+   },
+   "values": [
+    {
+     "got": "Tolland Furniture Company",
+     "ok": true,
+     "want": "Tolland Furniture Company",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 12900000,
+     "ok": true,
+     "want": 12900000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-01",
+     "ok": true,
+     "want": "2026-12-01",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "CT",
+     "insured_value": false,
+     "ok": true,
+     "want": "CT",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2400000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 900000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 450000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1998,
+     "insured_value": false,
+     "ok": true,
+     "want": 1998,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "CT",
+     "insured_value": false,
+     "ok": true,
+     "want": "CT",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 1200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1200000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 200000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2004,
+     "insured_value": false,
+     "ok": true,
+     "want": 2004,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "MA",
+     "insured_value": false,
+     "ok": true,
+     "want": "MA",
+     "what": "location 3 state"
+    },
+    {
+     "got": 700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 700000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 400000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 200000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2011,
+     "insured_value": false,
+     "ok": true,
+     "want": 2011,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": 14200,
+     "ok": true,
+     "want": 14200,
+     "what": "claim 2023-06-14"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 30,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "harrow",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.81880e4353b1"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:02+00:00",
+    "headline": "Harrow Office Park LLC: 2 locations in MD, VA, $10,000,000 in total.",
+    "id": 12,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "81880e4353b1",
+    "seq": 155,
+    "why": "1 item needs a person to look at it."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "check_first",
+    "ok": false,
+    "want": "consider_quoting"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 10000000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 10000000
+    }
+   },
+   "values": [
+    {
+     "got": "Harrow Office Park LLC",
+     "ok": true,
+     "want": "Harrow Office Park LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 2115000,
+     "ok": true,
+     "want": 2115000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-22",
+     "ok": true,
+     "want": "2026-12-22",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-03-01",
+     "ok": true,
+     "want": "2022-03-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MD",
+     "insured_value": false,
+     "ok": true,
+     "want": "MD",
+     "what": "location 1 state"
+    },
+    {
+     "got": 5150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 5150000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 120000,
+     "insured_value": true,
+     "ok": true,
+     "want": 120000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 480000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1987,
+     "insured_value": false,
+     "ok": true,
+     "want": 1987,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "VA",
+     "insured_value": false,
+     "ok": true,
+     "want": "VA",
+     "what": "location 2 state"
+    },
+    {
+     "got": 3700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3700000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 100000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 450000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1994,
+     "insured_value": false,
+     "ok": true,
+     "want": 1994,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "modified_fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "modified_fire_resistive",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 57,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "fenwick",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.7a3ed4403a25"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Raymond, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "tiv.uncounted_rows",
+       "text": "Fenwick_values.xlsx lists 3 Terminal Road ($1,500,000) outside the total. Should it be insured, and what is the correct total insured value?"
+      }
+     ],
+     "subject": "Fenwick Distribution, Inc.: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:02+00:00",
+    "headline": "Fenwick Distribution, Inc.: 4 locations in NJ, PA. The insured value is not settled.",
+    "id": 13,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: uncounted rows."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "7a3ed4403a25",
+    "seq": 169,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "uncounted_rows",
+     "sum": 7400000
+    },
+    "ok": true,
+    "want": {
+     "state": [
+      "conflict",
+      "uncounted_rows"
+     ],
+     "sum": [
+      7400000,
+      8900000
+     ]
+    }
+   },
+   "values": [
+    {
+     "got": "Fenwick Distribution, Inc.",
+     "ok": true,
+     "want": "Fenwick Distribution, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-10",
+     "ok": true,
+     "want": "2027-02-10",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property"
+     ],
+     "ok": true,
+     "want": [
+      "property"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": "2026-12-03",
+     "ok": true,
+     "want": "2026-12-03",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-10",
+     "ok": true,
+     "want": "2022-02-10",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-10",
+     "ok": true,
+     "want": "2027-02-10",
+     "what": "claims_to"
+    },
+    {
+     "got": "NJ",
+     "insured_value": false,
+     "ok": true,
+     "want": "NJ",
+     "what": "location 1 state"
+    },
+    {
+     "got": 1450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1450000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 620000,
+     "insured_value": true,
+     "ok": true,
+     "want": 620000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 130000,
+     "insured_value": true,
+     "ok": true,
+     "want": 130000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1995,
+     "insured_value": false,
+     "ok": true,
+     "want": 1995,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "NJ",
+     "insured_value": false,
+     "ok": true,
+     "want": "NJ",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1200000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 540000,
+     "insured_value": true,
+     "ok": true,
+     "want": 540000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 110000,
+     "insured_value": true,
+     "ok": true,
+     "want": 110000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2002,
+     "insured_value": false,
+     "ok": true,
+     "want": 2002,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1100000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 480000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 120000,
+     "insured_value": true,
+     "ok": true,
+     "want": 120000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2007,
+     "insured_value": false,
+     "ok": true,
+     "want": 2007,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 4 state"
+    },
+    {
+     "got": 1080000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1080000,
+     "what": "location 4 building_value"
+    },
+    {
+     "got": 470000,
+     "insured_value": true,
+     "ok": true,
+     "want": 470000,
+     "what": "location 4 contents_value"
+    },
+    {
+     "got": 100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 100000,
+     "what": "location 4 business_income_value"
+    },
+    {
+     "got": 1999,
+     "insured_value": false,
+     "ok": true,
+     "want": 1999,
+     "what": "location 4 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 4 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 4 sprinklered"
+    },
+    {
+     "got": 7400,
+     "ok": true,
+     "want": 7400,
+     "what": "claim 2024-04-22"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 22,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": [
+     "4.7",
+     "6.1"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "penrose",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.39569fedcc82",
+     "unsure.guide.6.1"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:02+00:00",
+    "headline": "Penrose Fabricating Company: 1 location in OH, $8,200,000 in total.",
+    "id": 14,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "39569fedcc82",
+    "seq": 183,
+    "why": "3 items need a person to look at them."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "check_first",
+    "ok": true,
+    "want": "check_first"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 8200000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 8200000
+    }
+   },
+   "values": [
+    {
+     "got": "Penrose Fabricating Company",
+     "ok": true,
+     "want": "Penrose Fabricating Company",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-20",
+     "ok": true,
+     "want": "2027-02-20",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 9600000,
+     "ok": true,
+     "want": 9600000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-09",
+     "ok": true,
+     "want": "2026-12-09",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-20",
+     "ok": true,
+     "want": "2022-02-20",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-20",
+     "ok": true,
+     "want": "2027-02-20",
+     "what": "claims_to"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 1 state"
+    },
+    {
+     "got": 4300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 4300000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 3100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3100000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 800000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1997,
+     "insured_value": false,
+     "ok": true,
+     "want": 1997,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 35,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "norwick",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.d912ed349b48"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Lyle, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "conflict.insured_name",
+       "text": "Norwick_Application.pdf says Norwick Supply Co. LLC and Norwick_Loss_Run.pdf says Norwick Trucking, Inc.. Which is correct?"
+      }
+     ],
+     "subject": "Norwick Supply Co. LLC: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:02+00:00",
+    "headline": "Norwick Supply Co. LLC: 1 location in MA, $5,460,000 in total.",
+    "id": 15,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "7.2",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           220.5
+          ]
+         ],
+         "display": "Oct 4, 2022",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1012-D4",
+         "fact_id": 615,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "10/04/2022",
+         "reason": null,
+         "value": "2022-10-04"
+        },
+        "label": "Clause 7.2"
+       }
+      ],
+      "text": "Guide clause 7.2 applies: number of claims."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "7.3",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           502.2,
+           220.5,
+           556.2,
+           248.5
+          ]
+         ],
+         "display": "$310,000",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1012-D4",
+         "fact_id": 621,
+         "field": "claim_amount",
+         "item_no": "2",
+         "place": "p1t1!G3",
+         "quote": "$310,000",
+         "reason": null,
+         "value": 310000
+        },
+        "label": "Clause 7.3"
+       }
+      ],
+      "text": "Guide clause 7.3 applies: large claims."
+     },
+     {
+      "sources": [],
+      "text": "3 claims listed."
+     }
+    ],
+    "run_id": "d912ed349b48",
+    "seq": 197,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 5460000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 5460000
+    }
+   },
+   "values": [
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 14020000,
+     "ok": true,
+     "want": 14020000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-16",
+     "ok": true,
+     "want": "2026-12-16",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MA",
+     "insured_value": false,
+     "ok": true,
+     "want": "MA",
+     "what": "location 1 state"
+    },
+    {
+     "got": 3200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3200000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 360000,
+     "insured_value": true,
+     "ok": true,
+     "want": 360000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1979,
+     "insured_value": false,
+     "ok": true,
+     "want": 1979,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": 22500,
+     "ok": true,
+     "want": 22500,
+     "what": "claim 2022-10-04"
+    },
+    {
+     "got": 310000,
+     "ok": true,
+     "want": 310000,
+     "what": "claim 2024-03-19"
+    },
+    {
+     "got": 61000,
+     "ok": true,
+     "want": 61000,
+     "what": "claim 2025-09-08"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 46,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "ashby",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.5cf21d3496b5"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Denise, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "missing.contents_value",
+       "text": "What is the contents value for Louisville? If there are none, please say zero."
+      },
+      {
+       "item": "missing.business_income_value",
+       "text": "What is the business income value for Knoxville? If none is needed, please say zero."
+      }
+     ],
+     "subject": "Ashby Home Stores, Inc.: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:03+00:00",
+    "headline": "Ashby Home Stores, Inc.: 3 locations in KY, TN. The insured value is not settled.",
+    "id": 16,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: incomplete."
+     },
+     {
+      "sources": [],
+      "text": "1 claim listed."
+     }
+    ],
+    "run_id": "5cf21d3496b5",
+    "seq": 211,
+    "why": "2 questions for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "incomplete",
+     "sum": 6270000
+    },
+    "ok": true,
+    "want": {
+     "state": "incomplete",
+     "sum": 6270000
+    }
+   },
+   "values": [
+    {
+     "got": "Ashby Home Stores, Inc.",
+     "ok": true,
+     "want": "Ashby Home Stores, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 11300000,
+     "ok": true,
+     "want": 11300000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-11-24",
+     "ok": true,
+     "want": "2026-11-24",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-15",
+     "ok": true,
+     "want": "2022-02-15",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "claims_to"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 1650000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1650000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 780000,
+     "insured_value": true,
+     "ok": true,
+     "want": 780000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 260000,
+     "insured_value": true,
+     "ok": true,
+     "want": 260000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1992,
+     "insured_value": false,
+     "ok": true,
+     "want": 1992,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "KY",
+     "insured_value": false,
+     "ok": true,
+     "want": "KY",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1480000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": null,
+     "insured_value": true,
+     "ok": true,
+     "want": null,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 240000,
+     "insured_value": true,
+     "ok": true,
+     "want": 240000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1986,
+     "insured_value": false,
+     "ok": true,
+     "want": 1986,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1320000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1320000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 540000,
+     "insured_value": true,
+     "ok": true,
+     "want": 540000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": null,
+     "insured_value": true,
+     "ok": true,
+     "want": null,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 1998,
+     "insured_value": false,
+     "ok": true,
+     "want": 1998,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": 27500,
+     "ok": true,
+     "want": 27500,
+     "what": "claim 2023-12-21"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 43,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "calder",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.64aef8a2257d"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "consider_declining",
+    "created_at": "2027-01-05T15:00:03+00:00",
+    "headline": "Calder Print and Mail, Inc.: 3 locations in FL, TN, $9,750,000 in total.",
+    "id": 17,
+    "next_step": "consider_declining",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "3.3",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "FL",
+         "document": "Calder_SOV.xlsx",
+         "document_id": "TF-1014-D3",
+         "fact_id": 718,
+         "field": "state",
+         "item_no": "3",
+         "place": "Sheet1!D4",
+         "quote": "FL",
+         "reason": null,
+         "value": "FL"
+        },
+        "label": "Clause 3.3"
+       }
+      ],
+      "text": "Guide clause 3.3 applies: states not accepted."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "64aef8a2257d",
+    "seq": 225,
+    "why": "Outside the guide: clause 3.3 (states not accepted). Missing items are not being chased (clause 8.3)."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "consider_declining",
+    "ok": true,
+    "want": "consider_declining"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 9750000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 9750000
+    }
+   },
+   "values": [
+    {
+     "got": "Calder Print and Mail, Inc.",
+     "ok": true,
+     "want": "Calder Print and Mail, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-03-15",
+     "ok": true,
+     "want": "2027-03-15",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 13700000,
+     "ok": true,
+     "want": 13700000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-11",
+     "ok": true,
+     "want": "2026-12-11",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-03-15",
+     "ok": true,
+     "want": "2022-03-15",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-03-15",
+     "ok": true,
+     "want": "2027-03-15",
+     "what": "claims_to"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2600000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1500000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 400000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1990,
+     "insured_value": false,
+     "ok": true,
+     "want": 1990,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1500000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 900000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 250000,
+     "insured_value": true,
+     "ok": true,
+     "want": 250000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2000,
+     "insured_value": false,
+     "ok": true,
+     "want": 2000,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "FL",
+     "insured_value": false,
+     "ok": true,
+     "want": "FL",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1450000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 900000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 250000,
+     "insured_value": true,
+     "ok": true,
+     "want": 250000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2005,
+     "insured_value": false,
+     "ok": true,
+     "want": 2005,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 24,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": [
+     "5.6",
+     "5.7"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "stanhope",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.d0bccbaffc5b",
+     "unsure.guide.5.6",
+     "unsure.guide.5.7"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "check_first",
+    "created_at": "2027-01-05T15:00:03+00:00",
+    "headline": "Stanhope Offices LLC: 1 location in MA, $6,150,000 in total.",
+    "id": 18,
+    "next_step": "check_first",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "d0bccbaffc5b",
+    "seq": 239,
+    "why": "3 items need a person to look at them."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "check_first",
+    "ok": false,
+    "want": "refer"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 6150000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 6150000
+    }
+   },
+   "values": [
+    {
+     "got": "Stanhope Offices LLC",
+     "ok": true,
+     "want": "Stanhope Offices LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 1240000,
+     "ok": true,
+     "want": 1240000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-28",
+     "ok": true,
+     "want": "2026-12-28",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MA",
+     "insured_value": false,
+     "ok": true,
+     "want": "MA",
+     "what": "location 1 state"
+    },
+    {
+     "got": 5400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 5400000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 150000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 600000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1968,
+     "insured_value": false,
+     "ok": true,
+     "want": 1968,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 16,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": [
+     "4.4"
+    ]
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "wexley",
+   "open_items": {
+    "extra": [
+     "unsure.not_agent_read.17d360282fa1",
+     "unsure.guide.industry"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Denise, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "unreadable.D2",
+       "text": "Please send a new copy of Wexley_App.pdf."
+      },
+      {
+       "item": "missing.business_description",
+       "text": "Please describe what the business does."
+      },
+      {
+       "item": "missing.coverage_requested",
+       "text": "Which lines of cover do you need: property, general liability or both?"
+      },
+      {
+       "item": "missing.policy_start",
+       "text": "What policy start date do you need?"
+      }
+     ],
+     "subject": "Wexley Distribution, Inc.: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:03+00:00",
+    "headline": "Wexley Distribution, Inc.: 1 location in IN, $6,070,000 in total.",
+    "id": 19,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "17d360282fa1",
+    "seq": 252,
+    "why": "4 questions for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": null,
+     "first_step_right": null,
+     "input_tokens": 0,
+     "kind": "first_read",
+     "model_calls": 0,
+     "output_tokens": 0,
+     "status": "completed",
+     "tool_calls": 0,
+     "tool_rejections": 0
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 6070000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 6070000
+    }
+   },
+   "values": [
+    {
+     "got": "2026-12-07",
+     "ok": true,
+     "want": "2026-12-07",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": null,
+     "ok": true,
+     "want": null,
+     "what": "policy_start"
+    },
+    {
+     "got": "IN",
+     "insured_value": false,
+     "ok": true,
+     "want": "IN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 3900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3900000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1750000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1750000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 420000,
+     "insured_value": true,
+     "ok": true,
+     "want": 420000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1998,
+     "insured_value": false,
+     "ok": true,
+     "want": 1998,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  }
+ ]
+}

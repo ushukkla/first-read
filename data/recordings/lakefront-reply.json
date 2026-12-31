@@ -1,0 +1,320 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:29+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "Bd54LqRy7aqkIa01RAjDVh6Fph774Uau",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1474,
+    "ms": 36317,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "nDtXZMDYiKdlAYRuRJBqDWWogTYyRza2",
+      "input": {
+       "answers": [],
+       "not_mentioned": [
+        "5.3 Combustible insulated panels",
+        "5.6 Vacant buildings",
+        "5.7 Building work",
+        "6.1 Spray painting or spray finishing",
+        "6.2 Heat treating with oil quench",
+        "6.3 Lithium batteries in bulk",
+        "6.4 Flammable liquids",
+        "6.5 Alcohol sales",
+        "6.6 Swimming pools",
+        "6.7 Work away from the premises"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2500,
+    "ms": 42004,
+    "output_tokens": 130,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "ydwpTP3HX4rhJwIUOval7BDWDKxIV1Ne",
+      "input": {
+       "broker_message": null,
+       "headline": "Lakefront Self Storage LLC, self storage in OH and PA, $10,900,000 insured",
+       "next_step": "check_first",
+       "points": [
+        {
+         "based_on": [
+          "C1"
+         ],
+         "text": "Drive-up and climate-controlled self storage with no residential units on site."
+        },
+        {
+         "based_on": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+         ],
+         "text": "Located in Sandusky (OH), Lorain (OH), Ashtabula (OH), Erie (PA) and Dunkirk (NY)."
+        },
+        {
+         "based_on": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+         ],
+         "text": "Total insured value is $10,900,000 based on location data, though stated totals in application and covering email show $9,600,000."
+        },
+        {
+         "based_on": [
+          "revenue"
+         ],
+         "text": "Annual revenue is $2,940,000."
+        },
+        {
+         "based_on": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+         ],
+         "text": "Annual business income totals $725,000 across all locations."
+        }
+       ],
+       "why": "Insured value conflict needs resolution before quoting. The broker has replied with $10,900,000 which matches the location sum but conflicts with the $9,600,000 stated in application and email."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2058,
+    "ms": 109424,
+    "output_tokens": 377,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "mjyfSbimMaRqyl97NuD6wEYpzr4GnVq3",
+      "input": {
+       "broker_message": null,
+       "headline": "Lakefront Self Storage LLC, self storage in OH, PA and NY, insured value not settled",
+       "next_step": "check_first",
+       "points": [
+        {
+         "based_on": [
+          "C1"
+         ],
+         "text": "Drive-up and climate-controlled self storage with no residential units on site."
+        },
+        {
+         "based_on": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+         ],
+         "text": "Located in Sandusky (OH), Lorain (OH), Ashtabula (OH), Erie (PA) and Dunkirk (NY)."
+        },
+        {
+         "based_on": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+         ],
+         "text": "Total insured value is $10,900,000 based on location data, though stated totals in application and covering email show $9,600,000."
+        },
+        {
+         "based_on": [
+          "revenue"
+         ],
+         "text": "Annual revenue is $2,940,000."
+        }
+       ],
+       "why": "Insured value conflict needs resolution before quoting. The broker has replied with $10,900,000 which matches the location sum but conflicts with the $9,600,000 stated in application and email."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2550,
+    "ms": 84658,
+    "output_tokens": 326,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:1613084495214808": [
+   {
+    "content": [
+     {
+      "id": "AVxn3uTbUoexoUw7i6WwIP5Wf9v8SRnQ",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "construction"
+        },
+        {
+         "column": "G",
+         "field": "sprinklered"
+        },
+        {
+         "column": "H",
+         "field": "building_value"
+        },
+        {
+         "column": "I",
+         "field": "contents_value"
+        },
+        {
+         "column": "J",
+         "field": "business_income_value"
+        },
+        {
+         "column": "K",
+         "field": "location_total"
+        }
+       ],
+       "first_row": 6,
+       "holds": "locations",
+       "last_row": 10,
+       "table": "SOV"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "rL71CCf0SzFasRJEsAijGdD2Z3XxQpd9",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "SOV!A1",
+         "quote": "LAKEFRONT SELF STORAGE LLC",
+         "value_text": "LAKEFRONT SELF STORAGE LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "SOV!K11",
+         "quote": "$10,900,000 {=SUM(K6:K10)}",
+         "value_text": "$10,900,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "RhlkXfFStI5eCgZv2wwN0uKxk6kClVNF",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2372,
+    "ms": 118747,
+    "output_tokens": 423,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:d652f9d38f0ba20f": [
+   {
+    "content": [
+     {
+      "id": "skKN20YQW2dcgTypQyJeK0yBtUlNhq80",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": "Correct total insured value for Lakefront Self Storage",
+         "place": "p1",
+         "quote": "$10,900,000",
+         "value_text": "$10,900,000"
+        },
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": "Name of the insured business",
+         "place": "p1",
+         "quote": "Lakefront Self Storage",
+         "value_text": "Lakefront Self Storage"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "TOskjXdZf9rGz0LrOIrAMcXlre91ESKE",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1824,
+    "ms": 78197,
+    "output_tokens": 191,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

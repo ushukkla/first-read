@@ -1,0 +1,699 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:29+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "amEPLAhKgPAQljTpZV7DF34JmLrhAub3",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1830,
+    "ms": 58542,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "jnOdOhFSmLQIZtCE4INS5OOZtGqI5m9p",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.2",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Tolland Furniture sells home furniture from a showroom in Tolland, Connecticut and a store in Springfield, Massachusetts, supplied from their own warehouse in Enfield. Family owned since 1978, delivery by their own two trucks."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Business description Retail sale of home furniture, with own warehouse and local delivery"
+          }
+         ],
+         "reason": "Tolland Furniture sells home furniture from showrooms and has its own warehouse with local delivery.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "4.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "supplied from their own warehouse in Enfield"
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "with own warehouse and local delivery"
+          }
+         ],
+         "reason": "The business operates a warehouse to supply its showrooms and stores.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "5.2",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Building work planned None"
+          }
+         ],
+         "reason": "The application does not specify the building value, which is required to determine if it exceeds the $2.5M threshold.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Number of locations 3"
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Retail sale of home furniture, with own warehouse and local delivery"
+          }
+         ],
+         "reason": "The application shows 3 locations are all actively operated with no indication of vacant spaces.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Building work planned None"
+          }
+         ],
+         "reason": "The application explicitly states no building work is planned.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Refinishing or painting None. Goods arrive finished"
+          }
+         ],
+         "reason": "The application states no refinishing or painting is performed, and goods arrive finished.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [],
+         "reason": "The submission does not mention any heat treating operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [],
+         "reason": "The submission does not mention the use or storage of lithium batteries.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [],
+         "reason": "The submission does not mention the storage of flammable liquids in quantities exceeding 120 gallons.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [],
+         "reason": "The business sells furniture, not alcohol, and the submission does not mention alcohol sales.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [],
+         "reason": "The submission does not mention any swimming pools at the business locations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Work at customers' premises Delivery only. No installation"
+          }
+         ],
+         "reason": "The application states delivery only, with no installation at customers' premises.",
+         "result": "does_not_apply"
+        }
+       ],
+       "not_mentioned": [
+        "5.1",
+        "5.3",
+        "5.4",
+        "5.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "4.10",
+        "4.11",
+        "4.12",
+        "4.13",
+        "4.14",
+        "4.15"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2856,
+    "ms": 202167,
+    "output_tokens": 931,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "uFiMpt3WEa2br8hhTUQ2f53l5HRuJUIM",
+      "input": {
+       "broker_message": null,
+       "headline": "Tolland Furniture Company, CT/MA, $8,350,000 insured",
+       "next_step": "consider_quoting",
+       "points": [
+        {
+         "based_on": [
+          "[business]",
+          "[L1]",
+          "[L2]",
+          "[L3]"
+         ],
+         "text": "Furniture retail with warehouse and local delivery in CT and MA."
+        },
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]"
+         ],
+         "text": "Three properties covered: showroom in Tolland ($2.4M building), warehouse in Enfield ($1.9M building), and store in Springfield ($0.7M building)."
+        },
+        {
+         "based_on": [
+          "[sum]"
+         ],
+         "text": "Total insured value of $8,350,000 settled from three locations."
+        },
+        {
+         "based_on": [
+          "[C1]"
+         ],
+         "text": "One prior water backup claim in Springfield in 2023, $14,200 closed."
+        }
+       ],
+       "why": "The business is fully compliant with the guide clauses, and the insured value of $8,350,000 is at or under $10,000,000. No open questions remain."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1746,
+    "ms": 137085,
+    "output_tokens": 316,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:32fbc890b78fa2a2": [
+   {
+    "content": [
+     {
+      "id": "g165Q1dnDgaGgGM9L49pFN1DgdfDXKQq",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Insured Tolland Furniture Company",
+         "value_text": "Tolland Furniture Company"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_issued",
+         "note": null,
+         "place": "p1",
+         "quote": "Report issued 12/01/2026",
+         "value_text": "12/01/2026"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_from",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/01/2022 to 02/01/2027",
+         "value_text": "02/01/2022"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_to",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/01/2022 to 02/01/2027",
+         "value_text": "02/01/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Number of claims: 1",
+         "value_text": "1"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total incurred: $14,200",
+         "value_text": "$14,200"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "5hFDX3Cj4hLzsBdrOy3TQijLT5eU7MIh",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "E",
+         "field": "claim_amount"
+        },
+        {
+         "column": "F",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 1,
+       "holds": "claims",
+       "last_row": 2,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "CDORqj0aYWI6tQUR54UzIYy9fwBA7MJW",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1995,
+    "ms": 101393,
+    "output_tokens": 583,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "ll7bP8bubghsEwnGkuRhTzVmY7HLMufs",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 2,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "Z4Q6ZnRjDT7QpCjXAW1H9fU9C4bYAkdZ",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2909,
+    "ms": 98072,
+    "output_tokens": 178,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:788966879927a0c7": [
+   {
+    "content": [
+     {
+      "id": "CQgtKlbCVNOp6hdch6TgLWQ0RVmhwQ92",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "occupancy"
+        },
+        {
+         "column": "F",
+         "field": "year_built"
+        },
+        {
+         "column": "G",
+         "field": "building_value"
+        },
+        {
+         "column": "H",
+         "field": "contents_value"
+        },
+        {
+         "column": "I",
+         "field": "business_income_value"
+        },
+        {
+         "column": "J",
+         "field": "location_total"
+        },
+        {
+         "column": "K",
+         "field": "construction"
+        },
+        {
+         "column": "L",
+         "field": "sprinklered"
+        }
+       ],
+       "first_row": 4,
+       "holds": "locations",
+       "last_row": 6,
+       "table": "Locations"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "HGXTl22oTG33yG2yFuxpHW39FPfBQLgZ",
+      "input": {
+       "facts": [
+        {
+         "basis": "inferred",
+         "field": "insured_name",
+         "note": "Title of schedule",
+         "place": "Locations!A1",
+         "quote": "Tolland Furniture Company: schedule of locations and values",
+         "value_text": "Tolland Furniture Company"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": "Total of location totals",
+         "place": "Locations!J7",
+         "quote": "$8,350,000 {=SUM(J4:J6)}",
+         "value_text": "$8,350,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "HUmFEYC4erY4MGuzS0JC0AZdjcttxyCt",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2125,
+    "ms": 83608,
+    "output_tokens": 436,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:9001d4637a119c8f": [
+   {
+    "content": [
+     {
+      "id": "BTPgdH1XTbBf1RPmr5RFRN7KPtjAAEoh",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Tolland Furniture Company",
+         "value_text": "Tolland Furniture Company"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Tolland Furniture sells home furniture from a showroom in Tolland, Connecticut and a store in Springfield, Massachusetts, supplied from their own warehouse in Enfield. Family owned since 1978, delivery by their own two trucks.",
+         "value_text": "sells home furniture from a showroom in Tolland, Connecticut and a store in Springfield, Massachusetts, supplied from their own warehouse in Enfield"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "February 1 start, property and GL.",
+         "value_text": "property and GL"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "February 1 start",
+         "value_text": "February 1"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured value $8.35 million",
+         "value_text": "$8.35 million"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "One small water claim in five years",
+         "value_text": "1"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "GEXzNdbt8aMTnGiuAILt0I7EvAtCD8wn",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1852,
+    "ms": 134031,
+    "output_tokens": 418,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "I need to fix the rejected facts. Let me analyze why:\n\n1. policy_start: 'February 1' was rejected because it has no year. Looking at the document, it says \"February 1 start\" but there's no year mentioned. I should leave this out if there's no year given.\n\n2. claims_count: '1' was rejected because it's not in the quote as a whole word or number. The quote is \"One small water claim in five years\". The value_text should be \"One\" (the exact word), not just \"1\".\n\nLet me resubmit with the correct approach:\n- policy_start: Leave it out since there's no year\n- claims_count: Use \"One\" as the value_text, with basis \"stated\"\n\nActually, looking more carefully at the instructions: \"Leave it out if no year is given\" for policy_start. And for claims_count, the value_text should be the exact words from the quote that represent the value. So \"One\" is correct.\n\nLet me send just the corrected claims_count and leave out policy_start since there's no year.",
+      "type": "text"
+     },
+     {
+      "id": "3WcO2ekKTunG7nwFVgvlP7W65CmSOCir",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "One small water claim in five years",
+         "value_text": "One"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "iObw9fJKRo13H1bOCziuHX7PIFK1i5Q9",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2473,
+    "ms": 146642,
+    "output_tokens": 353,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:f85b331c443a64ce": [
+   {
+    "content": [
+     {
+      "id": "TVSJFeZ29fT0JucFZH7l3QFnDySBzYE5",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Named insured Tolland Furniture Company",
+         "value_text": "Tolland Furniture Company"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Business description Retail sale of home furniture, with own warehouse and local delivery",
+         "value_text": "Retail sale of home furniture, with own warehouse and local delivery"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Lines of cover Property; General liability",
+         "value_text": "Property; General liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "Proposed policy start 02/01/2027",
+         "value_text": "02/01/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "annual_revenue",
+         "note": null,
+         "place": "p1",
+         "quote": "Annual revenue $12,900,000",
+         "value_text": "$12,900,000"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured value $8,350,000",
+         "value_text": "$8,350,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "EbBlSe3ohJQwGu4RrfeXTgCCegsh77fm",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1921,
+    "ms": 62544,
+    "output_tokens": 413,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

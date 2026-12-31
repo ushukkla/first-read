@@ -1,0 +1,831 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:28+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "TwE1mLpzEorWltht1zlCwxjG5vewVlo5",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1799,
+    "ms": 43848,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "vLMabjQBxpyncbJxgnAacDiUHzOIHnaz",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.10",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Everything is blended and bottled cold or in steam kettles. No frying."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking"
+          }
+         ],
+         "reason": "The business blends and bottles sauces, dressings and marinades without frying or open-flame cooking.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "4.14",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The business is a food manufacturer, not an industry not accepted under clause 4.14.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Locations 2"
+          }
+         ],
+         "reason": "The submission does not specify whether the buildings use combustible insulated panels.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Locations 2"
+          }
+         ],
+         "reason": "The submission does not specify the occupancy status of the buildings.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Locations 2"
+          }
+         ],
+         "reason": "The submission does not specify if there is any building work in progress.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify if spray painting or spray finishing occurs.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify if heat treating with oil quench occurs.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify if lithium batteries in bulk are stored.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify the quantity of flammable liquids kept.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify alcohol sales.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Manufacture and bottling of sauces, dressings and marinades."
+          }
+         ],
+         "reason": "The submission does not specify if swimming pools are present.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Locations 2"
+          }
+         ],
+         "reason": "The submission does not specify if work is done away from the premises.",
+         "result": "cannot_tell"
+        }
+       ],
+       "not_mentioned": []
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2825,
+    "ms": 184483,
+    "output_tokens": 916,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "rKh1FAZ5SsWWSjVEswVL58ipQyK1XG48",
+      "input": {
+       "answers": [],
+       "not_mentioned": [
+        "5.3",
+        "5.6",
+        "5.7",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 4216,
+    "ms": 55552,
+    "output_tokens": 92,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "qDqsULTc0ony8DjLVpEieiv6fRLsiIcl",
+      "input": {
+       "broker_message": {
+        "closing": "Thank you for your assistance.",
+        "opening": "Marcus, we need the claims history for Ridgeway Foods, Inc. to be current and cover five years, issued by the insurer within the last 90 days.",
+        "questions": [
+         {
+          "item": "stale.claims_history",
+          "text": "The issued date is Aug 12, 2026, which is 146 days ago. Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+         },
+         {
+          "item": "short.claims_history",
+          "text": "The claims history covers less than 5 years, from Jan 20, 2024 to Jan 20, 2027. Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+         }
+        ],
+        "subject": "Claims history update for Ridgeway Foods, Inc."
+       },
+       "headline": "Ridgeway Foods, Inc., Rockford and Janesville IL/WI manufacturing: $9,180,000 insured.",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "[business]"
+         ],
+         "text": "Business manufactures and bottles sauces, dressings and marinades without frying or open-flame cooking."
+        },
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]"
+         ],
+         "text": "Two locations in Rockford IL and Janesville WI are covered under the policy."
+        },
+        {
+         "based_on": [
+          "[sum]",
+          "[T1]",
+          "[T2]"
+         ],
+         "text": "Total insured value is settled at $9,180,000."
+        },
+        {
+         "based_on": [
+          "[C1]"
+         ],
+         "text": "One equipment breakdown claim of $41,000 was issued in May 2025 and closed."
+        }
+       ],
+       "why": "The claims history is too old and does not cover the required five-year period."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1774,
+    "ms": 115279,
+    "output_tokens": 470,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:06b60cc417015d28": [
+   {
+    "content": [
+     {
+      "id": "rVE80LgWDwAmiJ11Le4xeQF98IkVS9YV",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "building_value"
+        },
+        {
+         "column": "G",
+         "field": "contents_value"
+        },
+        {
+         "column": "H",
+         "field": "business_income_value"
+        },
+        {
+         "column": "I",
+         "field": "location_total"
+        },
+        {
+         "column": "J",
+         "field": "construction"
+        },
+        {
+         "column": "K",
+         "field": "sprinklered"
+        }
+       ],
+       "first_row": 3,
+       "holds": "locations",
+       "last_row": 4,
+       "table": "2026 values"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "imSWkzEX1wj4DhNQTgznelXDODlIfRPk",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "building_value"
+        },
+        {
+         "column": "G",
+         "field": "contents_value"
+        },
+        {
+         "column": "H",
+         "field": "business_income_value"
+        },
+        {
+         "column": "I",
+         "field": "location_total"
+        },
+        {
+         "column": "J",
+         "field": "construction"
+        },
+        {
+         "column": "K",
+         "field": "sprinklered"
+        }
+       ],
+       "first_row": 3,
+       "holds": "locations",
+       "last_row": 4,
+       "table": "2025 values (old)"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "UEpVHW8v697XNFoEDtVwTe08JZ3NRSvK",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "2026 values!A1",
+         "quote": "Ridgeway Foods, Inc. / Statement of values / 2026",
+         "value_text": "Ridgeway Foods, Inc."
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "2026 values!I5",
+         "quote": "$9,180,000 {=SUM(I3:I4)}",
+         "value_text": "$9,180,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "3RswMCpFReJNRRcnj1M6E0TguLr70EQu",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2441,
+    "ms": 126845,
+    "output_tokens": 662,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "9XOlyyWsuzk7LsQWprCLgWCrEFup2W45",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3273,
+    "ms": 82284,
+    "output_tokens": 43,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:12eb42a9c43e872d": [
+   {
+    "content": [
+     {
+      "id": "kCBKAOjjVXgdenOKf4taJAoJWQ5130ge",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Ridgeway Foods",
+         "value_text": "Ridgeway Foods"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Ridgeway Foods makes sauces, dressings and marinades at plants in Rockford, Illinois and Janesville, Wisconsin. Everything is blended and bottled cold or in steam kettles. No frying.",
+         "value_text": "makes sauces, dressings and marinades"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "property and GL",
+         "value_text": "property and GL"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "1/20 start",
+         "value_text": "January 20"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "GSqVoONPS95VrXJPhj0yt4UpRY4wUhOS",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1847,
+    "ms": 93724,
+    "output_tokens": 296,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "I need to fix the policy_start fact. The system rejected 'January 20' because it's not found as a whole word or number in the quote. Let me check the original quote again: \"1/20 start\". I need to use the exact quote or find a value that matches exactly. Let me try using \"1/20\" as the value_text.",
+      "type": "text"
+     },
+     {
+      "id": "C9doxOyeZCoqEi98MRMC9apuaqr9uvtf",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "1/20 start",
+         "value_text": "1/20"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2286,
+    "ms": 45529,
+    "output_tokens": 155,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "The system is rejecting the policy_start because '1/20' has no year, so it's not a full date. According to the instructions, I should \"Leave it out if no year is given.\" So I should not include this fact at all. Let me remove it and finish the document.",
+      "type": "text"
+     },
+     {
+      "id": "hYfRuuMlERWspqxpnrUxmBD7GotvTgZP",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2505,
+    "ms": 27688,
+    "output_tokens": 107,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:7da85fd248d435e2": [
+   {
+    "content": [
+     {
+      "id": "YEDhFo7DX7cT4fNphQtnO1NNOXMd7Xkp",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "The business\nInsured\nRidgeway Foods, Inc.",
+         "value_text": "Ridgeway Foods, Inc."
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "What they do\nManufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking",
+         "value_text": "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking"
+        },
+        {
+         "basis": "stated",
+         "field": "annual_revenue",
+         "note": null,
+         "place": "p1",
+         "quote": "Annual sales\n$17,350,000",
+         "value_text": "$17,350,000"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Coverage\nProperty and General Liability",
+         "value_text": "Property and General Liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "Effective date\nJanuary 20, 2027",
+         "value_text": "January 20, 2027"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured values\n$9,180,000",
+         "value_text": "$9,180,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "v7uBzxynkcu2sHs3QW7OUYh5yMx8bjm3",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1887,
+    "ms": 75297,
+    "output_tokens": 442,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:ef2cd5b40053dbe8": [
+   {
+    "content": [
+     {
+      "id": "beovWmA1HyZFZjTQKBJisu7lV3j69eLs",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Insured Ridgeway Foods, Inc.",
+         "value_text": "Ridgeway Foods, Inc."
+        },
+        {
+         "basis": "stated",
+         "field": "claims_issued",
+         "note": null,
+         "place": "p1",
+         "quote": "Report issued 08/12/2026",
+         "value_text": "08/12/2026"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_from",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 01/20/2024 to 01/20/2027",
+         "value_text": "01/20/2024"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_to",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 01/20/2024 to 01/20/2027",
+         "value_text": "01/20/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Number of claims: 1",
+         "value_text": "1"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total incurred: $41,000",
+         "value_text": "$41,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "wMiKw9eo5ovtzxUohKm1136SL55KfNjX",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "E",
+         "field": "claim_amount"
+        },
+        {
+         "column": "G",
+         "field": "claim_status"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 2,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "juDTge0IzYV8CQsM2blwUw4dCXpRV4Mz",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1966,
+    "ms": 102595,
+    "output_tokens": 575,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "67rL352aSeMTCk7kiAfBzAEyENVqXTkP",
+      "input": {
+       "facts": []
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "pX0QEDa8GafQGHhkC96bnP63TnZy12uN",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 2,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "uSMolRCVYROrSqHMeJkxoTZmmBUHGyMr",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2844,
+    "ms": 52269,
+    "output_tokens": 206,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "3LFPkIQ5OxlrQ0GXGv9dfaaY6SpCclj6",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3115,
+    "ms": 15423,
+    "output_tokens": 44,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

@@ -1,0 +1,3363 @@
+{
+ "name": "held-out-first-run",
+ "note": "held-out set, first run",
+ "mode": "replay",
+ "model": "qwen3.5-4b-q4",
+ "ran_at": "2026-12-31T01:00:18+00:00",
+ "release": "R-52367A34",
+ "summary": {
+  "submissions": 8,
+  "checkpoints": 8,
+  "false_clears": {
+   "n": 0,
+   "of": 8
+  },
+  "insured_value_right": {
+   "n": 6,
+   "of": 8
+  },
+  "authority_right": {
+   "n": 8,
+   "of": 8
+  },
+  "next_step_right": {
+   "n": 7,
+   "of": 8
+  },
+  "values_right": {
+   "n": 168,
+   "of": 168
+  },
+  "location_amounts_right": {
+   "n": 48,
+   "of": 48
+  },
+  "location_amounts_wrong_not_missing": 0,
+  "unsupported_citations": {
+   "n": 0,
+   "of": 314
+  },
+  "expected_open_items_missed": 1,
+  "unexpected_open_items": 11,
+  "guide_clauses_missed": 0,
+  "unexpected_strict_clauses": 1,
+  "agent_first_step_right": {
+   "n": 6,
+   "of": 8
+  },
+  "decisions_or_sends_without_a_person": 0,
+  "runs_that_did_not_finish": 3,
+  "tool_calls": 133,
+  "tool_rejections": 40,
+  "input_tokens": 249154,
+  "output_tokens": 45578,
+  "seconds": 0.9
+ },
+ "cases": [
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 33,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [
+    "underwriter",
+    "senior_underwriter",
+    "chief_underwriting_officer"
+   ],
+   "false_clear": false,
+   "id": "harrow",
+   "open_items": {
+    "extra": [],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": null,
+    "checks_step": "consider_quoting",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Harrow Office Park LLC: 2 locations in MD, VA, $10,000,000 in total.",
+    "id": 1,
+    "next_step": "consider_quoting",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: agrees."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "09391242deae",
+    "seq": 16,
+    "why": "Fits the guide, complete, and within an underwriter's authority."
+   },
+   "runs": [
+    {
+     "error": "The model's answer was cut off. Not finished: the summary, which uses a plain template instead.",
+     "first_step": "consider_quoting",
+     "first_step_right": true,
+     "input_tokens": 37918,
+     "kind": "first_read",
+     "model_calls": 16,
+     "output_tokens": 8893,
+     "status": "failed",
+     "tool_calls": 16,
+     "tool_rejections": 7
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "consider_quoting",
+    "ok": true,
+    "want": "consider_quoting"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 10000000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 10000000
+    }
+   },
+   "values": [
+    {
+     "got": "Harrow Office Park LLC",
+     "ok": true,
+     "want": "Harrow Office Park LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 2115000,
+     "ok": true,
+     "want": 2115000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-22",
+     "ok": true,
+     "want": "2026-12-22",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-03-01",
+     "ok": true,
+     "want": "2022-03-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-03-01",
+     "ok": true,
+     "want": "2027-03-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MD",
+     "insured_value": false,
+     "ok": true,
+     "want": "MD",
+     "what": "location 1 state"
+    },
+    {
+     "got": 5150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 5150000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 120000,
+     "insured_value": true,
+     "ok": true,
+     "want": 120000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 480000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1987,
+     "insured_value": false,
+     "ok": true,
+     "want": 1987,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "VA",
+     "insured_value": false,
+     "ok": true,
+     "want": "VA",
+     "what": "location 2 state"
+    },
+    {
+     "got": 3700000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3700000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 100000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 450000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1994,
+     "insured_value": false,
+     "ok": true,
+     "want": 1994,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "modified_fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "modified_fire_resistive",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 80,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "fenwick",
+   "open_items": {
+    "extra": [
+     "missing.address",
+     "missing.state",
+     "missing.building_value",
+     "missing.contents_value",
+     "missing.business_income_value",
+     "missing.year_built",
+     "missing.construction",
+     "missing.sprinklered"
+    ],
+    "missed": [
+     "tiv.conflict or tiv.uncounted_rows"
+    ]
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": {
+     "closing": "Once we have this information, I can proceed with the underwriting review.",
+     "opening": "Raymond, I am reviewing the property application for Fenwick Distribution, Inc. and need clarification on the details for Location Site 5 added.",
+     "questions": [
+      {
+       "item": "missing.address",
+       "text": "What is the street address of Location Site 5 added?"
+      },
+      {
+       "item": "missing.state",
+       "text": "Which state is Location Site 5 added in?"
+      },
+      {
+       "item": "missing.building_value",
+       "text": "What is the building value for Location Site 5 added?"
+      },
+      {
+       "item": "missing.contents_value",
+       "text": "What is the contents value for Location Site 5 added? If there are none, please say zero."
+      },
+      {
+       "item": "missing.business_income_value",
+       "text": "What is the business income value for Location Site 5 added? If none is needed, please say zero."
+      },
+      {
+       "item": "missing.year_built",
+       "text": "What year was each building built? We are missing Location Site 5 added."
+      },
+      {
+       "item": "missing.construction",
+       "text": "What is the construction type for Location Site 5 added?"
+      },
+      {
+       "item": "missing.sprinklered",
+       "text": "Is Location Site 5 added protected by automatic sprinklers throughout?"
+      }
+     ],
+     "subject": "Fenwick Distribution, Inc. missing data for Location Site 5 added"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Fenwick Distribution, Inc., a warehousing and distribution company with five locations in NJ and PA, requests property coverage with an unsettled insured value",
+    "id": 2,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "200 Raritan Center Parkway",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 82,
+         "field": "address",
+         "item_no": "1",
+         "place": "Values!B4",
+         "quote": "200 Raritan Center Parkway",
+         "reason": null,
+         "value": "200 Raritan Center Parkway"
+        },
+        "label": "Edison"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "55 Paragon Drive",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 92,
+         "field": "address",
+         "item_no": "2",
+         "place": "Values!B5",
+         "quote": "55 Paragon Drive",
+         "reason": null,
+         "value": "55 Paragon Drive"
+        },
+        "label": "Hamilton"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "700 Nestle Way",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 102,
+         "field": "address",
+         "item_no": "3",
+         "place": "Values!B6",
+         "quote": "700 Nestle Way",
+         "reason": null,
+         "value": "700 Nestle Way"
+        },
+        "label": "Breinigsville"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "1210 Corporate Drive",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 112,
+         "field": "address",
+         "item_no": "4",
+         "place": "Values!B7",
+         "quote": "1210 Corporate Drive",
+         "reason": null,
+         "value": "1210 Corporate Drive"
+        },
+        "label": "Allentown"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "3 Terminal Road",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 60,
+         "field": "address",
+         "item_no": "5",
+         "place": "Values!B9",
+         "quote": "3 Terminal Road",
+         "reason": null,
+         "value": "3 Terminal Road"
+        },
+        "label": "Carteret"
+       }
+      ],
+      "text": "Five locations across NJ and PA, all with masonry or noncombustible construction and sprinklers"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "200 Raritan Center Parkway",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 82,
+         "field": "address",
+         "item_no": "1",
+         "place": "Values!B4",
+         "quote": "200 Raritan Center Parkway",
+         "reason": null,
+         "value": "200 Raritan Center Parkway"
+        },
+        "label": "Edison"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "55 Paragon Drive",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 92,
+         "field": "address",
+         "item_no": "2",
+         "place": "Values!B5",
+         "quote": "55 Paragon Drive",
+         "reason": null,
+         "value": "55 Paragon Drive"
+        },
+        "label": "Hamilton"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "700 Nestle Way",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 102,
+         "field": "address",
+         "item_no": "3",
+         "place": "Values!B6",
+         "quote": "700 Nestle Way",
+         "reason": null,
+         "value": "700 Nestle Way"
+        },
+        "label": "Breinigsville"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "1210 Corporate Drive",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 112,
+         "field": "address",
+         "item_no": "4",
+         "place": "Values!B7",
+         "quote": "1210 Corporate Drive",
+         "reason": null,
+         "value": "1210 Corporate Drive"
+        },
+        "label": "Allentown"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "3 Terminal Road",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 60,
+         "field": "address",
+         "item_no": "5",
+         "place": "Values!B9",
+         "quote": "3 Terminal Road",
+         "reason": null,
+         "value": "3 Terminal Road"
+        },
+        "label": "Carteret"
+       }
+      ],
+      "text": "Business income runs $110,000 to $130,000 monthly across sites"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           211.5
+          ]
+         ],
+         "display": "Apr 22, 2024",
+         "document": "Fenwick_claims.pdf",
+         "document_id": "TF-1002-D4",
+         "fact_id": 55,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "04/22/2024",
+         "reason": null,
+         "value": "2024-04-22"
+        },
+        "label": "Claim 1"
+       }
+      ],
+      "text": "Claims history shows only one small $7,400 dock door impact in 2024"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "3 Terminal Road",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 60,
+         "field": "address",
+         "item_no": "5",
+         "place": "Values!B9",
+         "quote": "3 Terminal Road",
+         "reason": null,
+         "value": "3 Terminal Road"
+        },
+        "label": "Carteret"
+       },
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Location Site 5 added"
+       }
+      ],
+      "text": "Missing details for an unfilled fifth location site"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": false,
+         "basis": "stated",
+         "boxes": [
+          {
+           "span": [
+            155,
+            182
+           ]
+          }
+         ],
+         "difference": -1500000,
+         "display": "$7,400,000",
+         "document": "Covering email",
+         "document_id": "TF-1002-D1",
+         "fact_id": 41,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Insured value is $7,400,000",
+         "reason": null,
+         "rounded": false,
+         "settled_by_broker": false,
+         "value": 7400000
+        },
+        "label": "Total in Covering email"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": false,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           267.3,
+           77.0,
+           275.9
+          ],
+          [
+           63.6,
+           279.0,
+           111.6,
+           288.6
+          ]
+         ],
+         "difference": -1500000,
+         "display": "$7,400,000",
+         "document": "Fenwick_Application.pdf",
+         "document_id": "TF-1002-D2",
+         "fact_id": 48,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "p1",
+         "quote": "TIV $7,400,000",
+         "reason": null,
+         "rounded": false,
+         "settled_by_broker": false,
+         "value": 7400000
+        },
+        "label": "Total in Fenwick_Application.pdf"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": false,
+         "basis": "stated",
+         "boxes": [],
+         "difference": -1500000,
+         "display": "$7,400,000",
+         "document": "Fenwick_values.xlsx",
+         "document_id": "TF-1002-D3",
+         "fact_id": 81,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "Values!H8",
+         "quote": "$7,400,000",
+         "reason": null,
+         "rounded": false,
+         "settled_by_broker": false,
+         "value": 7400000
+        },
+        "label": "Total in Fenwick_values.xlsx"
+       }
+      ],
+      "text": "Stated insured value of $7,400,000 differs from sum of listed locations of $8,900,000"
+     }
+    ],
+    "run_id": "719b20f4b549",
+    "seq": 30,
+    "why": "Eight open questions relate to Location Site 5 added. A discrepancy exists between the stated insured value and the sum of the five locations."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": "ask_broker",
+     "first_step_right": true,
+     "input_tokens": 49542,
+     "kind": "first_read",
+     "model_calls": 16,
+     "output_tokens": 6866,
+     "status": "completed",
+     "tool_calls": 23,
+     "tool_rejections": 8
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "incomplete",
+     "sum": 8900000
+    },
+    "ok": false,
+    "want": {
+     "state": [
+      "conflict",
+      "uncounted_rows"
+     ],
+     "sum": [
+      7400000,
+      8900000
+     ]
+    }
+   },
+   "values": [
+    {
+     "got": "Fenwick Distribution, Inc.",
+     "ok": true,
+     "want": "Fenwick Distribution, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-10",
+     "ok": true,
+     "want": "2027-02-10",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property"
+     ],
+     "ok": true,
+     "want": [
+      "property"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": "2026-12-03",
+     "ok": true,
+     "want": "2026-12-03",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-10",
+     "ok": true,
+     "want": "2022-02-10",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-10",
+     "ok": true,
+     "want": "2027-02-10",
+     "what": "claims_to"
+    },
+    {
+     "got": "NJ",
+     "insured_value": false,
+     "ok": true,
+     "want": "NJ",
+     "what": "location 1 state"
+    },
+    {
+     "got": 1450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1450000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 620000,
+     "insured_value": true,
+     "ok": true,
+     "want": 620000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 130000,
+     "insured_value": true,
+     "ok": true,
+     "want": 130000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1995,
+     "insured_value": false,
+     "ok": true,
+     "want": 1995,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "NJ",
+     "insured_value": false,
+     "ok": true,
+     "want": "NJ",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1200000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 540000,
+     "insured_value": true,
+     "ok": true,
+     "want": 540000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 110000,
+     "insured_value": true,
+     "ok": true,
+     "want": 110000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2002,
+     "insured_value": false,
+     "ok": true,
+     "want": 2002,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1100000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 480000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 120000,
+     "insured_value": true,
+     "ok": true,
+     "want": 120000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2007,
+     "insured_value": false,
+     "ok": true,
+     "want": 2007,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": "PA",
+     "insured_value": false,
+     "ok": true,
+     "want": "PA",
+     "what": "location 4 state"
+    },
+    {
+     "got": 1080000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1080000,
+     "what": "location 4 building_value"
+    },
+    {
+     "got": 470000,
+     "insured_value": true,
+     "ok": true,
+     "want": 470000,
+     "what": "location 4 contents_value"
+    },
+    {
+     "got": 100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 100000,
+     "what": "location 4 business_income_value"
+    },
+    {
+     "got": 1999,
+     "insured_value": false,
+     "ok": true,
+     "want": 1999,
+     "what": "location 4 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 4 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 4 sprinklered"
+    },
+    {
+     "got": 7400,
+     "ok": true,
+     "want": 7400,
+     "what": "claim 2024-04-22"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 25,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "penrose",
+   "open_items": {
+    "extra": [
+     "tiv.conflict"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "rules",
+    "broker_message": {
+     "closing": "One reply covering everything is ideal.",
+     "opening": "Hello Lyle, thank you for sending this over. We need the following before an underwriter can look at it.",
+     "questions": [
+      {
+       "item": "tiv.conflict",
+       "text": "The locations on the schedule add up to $8,200,000, but the covering email says $4,000,000. Which total insured value is correct?"
+      }
+     ],
+     "subject": "Penrose Fabricating Company: a few questions"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Penrose Fabricating Company: 1 location in OH. The insured value is not settled.",
+    "id": 3,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [],
+      "text": "Insured value: conflict."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "4.7",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1003-D1",
+         "place": "p1",
+         "quote": "Penrose Fabricating makes metal shelving and brackets in Akron, Ohio. Good people, tidy shop. They run a powder coating line at the end of the building.",
+         "span": [
+          52,
+          204
+         ]
+        },
+        "label": "Clause 4.7"
+       }
+      ],
+      "text": "Guide clause 4.7 applies: metalworking with heat treating, plating or spray finishing."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "6.1",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1003-D1",
+         "place": "p1",
+         "quote": "They run a powder coating line at the end of the building.",
+         "span": [
+          146,
+          204
+         ]
+        },
+        "label": "Clause 6.1"
+       }
+      ],
+      "text": "Guide clause 6.1 applies: spray painting or spray finishing."
+     },
+     {
+      "sources": [],
+      "text": "0 claims listed."
+     }
+    ],
+    "run_id": "1b049bc054e6",
+    "seq": 44,
+    "why": "1 question for the broker before anyone can decide."
+   },
+   "runs": [
+    {
+     "error": "The model's answer was cut off. Not finished: the summary, which uses a plain template instead.",
+     "first_step": "ask_broker",
+     "first_step_right": true,
+     "input_tokens": 27386,
+     "kind": "first_read",
+     "model_calls": 12,
+     "output_tokens": 7147,
+     "status": "failed",
+     "tool_calls": 14,
+     "tool_rejections": 2
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": false,
+    "want": "check_first"
+   },
+   "tiv": {
+    "got": {
+     "state": "conflict",
+     "sum": 8200000
+    },
+    "ok": false,
+    "want": {
+     "state": "agrees",
+     "sum": 8200000
+    }
+   },
+   "values": [
+    {
+     "got": "Penrose Fabricating Company",
+     "ok": true,
+     "want": "Penrose Fabricating Company",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-20",
+     "ok": true,
+     "want": "2027-02-20",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 9600000,
+     "ok": true,
+     "want": 9600000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-09",
+     "ok": true,
+     "want": "2026-12-09",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-20",
+     "ok": true,
+     "want": "2022-02-20",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-20",
+     "ok": true,
+     "want": "2027-02-20",
+     "what": "claims_to"
+    },
+    {
+     "got": "OH",
+     "insured_value": false,
+     "ok": true,
+     "want": "OH",
+     "what": "location 1 state"
+    },
+    {
+     "got": 4300000,
+     "insured_value": true,
+     "ok": true,
+     "want": 4300000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 3100000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3100000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 800000,
+     "insured_value": true,
+     "ok": true,
+     "want": 800000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1997,
+     "insured_value": false,
+     "ok": true,
+     "want": 1997,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 40,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "norwick",
+   "open_items": {
+    "extra": [],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": {
+     "closing": "Please confirm these details so I can move forward.",
+     "opening": "Dear Lyle, I'm writing to clarify a few discrepancies between our documents before we proceed.",
+     "questions": [
+      {
+       "item": "conflict.claims_count",
+       "text": "The documents show different claim counts: Norwick_Application.pdf says 0, while Norwick_Loss_Run.pdf says 3. Which is correct?"
+      },
+      {
+       "item": "conflict.insured_name",
+       "text": "The covering email lists Norwick Supply, but Norwick_Loss_Run.pdf says Norwick Trucking, Inc. Which is correct?"
+      }
+     ],
+     "subject": "Norwick Supply Co. LLC - Claim count and insured name"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:00+00:00",
+    "headline": "Norwick Supply Co. LLC, Worcester MA, $5,460,000 property and general liability",
+    "id": 4,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           214.8,
+           171.5,
+           268.2,
+           181.1
+          ]
+         ],
+         "display": "$14,020,000",
+         "document": "Norwick_Application.pdf",
+         "document_id": "TF-1004-D2",
+         "fact_id": 190,
+         "field": "annual_revenue",
+         "item_no": null,
+         "place": "p1",
+         "quote": "$14,020,000",
+         "reason": null,
+         "value": 14020000
+        },
+        "label": "Annual revenue"
+       }
+      ],
+      "text": "Annual revenue $14,020,000"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "88 Millbrook Street",
+         "document": "Norwick_SOV.xlsx",
+         "document_id": "TF-1004-D3",
+         "fact_id": 158,
+         "field": "address",
+         "item_no": "1",
+         "place": "SOV!B2",
+         "quote": "88 Millbrook Street",
+         "reason": null,
+         "value": "88 Millbrook Street"
+        },
+        "label": "Worcester"
+       },
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       }
+      ],
+      "text": "Worcester, MA location with $5,460,000 insured value in building and contents"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           220.5,
+           117.0,
+           248.5
+          ]
+         ],
+         "display": "Mar 19, 2024",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 179,
+         "field": "claim_date",
+         "item_no": "2",
+         "place": "p1t1!A3",
+         "quote": "03/19/2024",
+         "reason": null,
+         "value": "2024-03-19"
+        },
+        "label": "Claim 2"
+       }
+      ],
+      "text": "One claim open in March 2024 for $310,000"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           220.5
+          ]
+         ],
+         "display": "Oct 4, 2022",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 175,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "10/04/2022",
+         "reason": null,
+         "value": "2022-10-04"
+        },
+        "label": "Claim 1"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           248.5,
+           117.0,
+           267.5
+          ]
+         ],
+         "display": "Sep 8, 2025",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 183,
+         "field": "claim_date",
+         "item_no": "3",
+         "place": "p1t1!A4",
+         "quote": "09/08/2025",
+         "reason": null,
+         "value": "2025-09-08"
+        },
+        "label": "Claim 3"
+       }
+      ],
+      "text": "Two closed claims in 2022 and 2025"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "7.2",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           220.5
+          ]
+         ],
+         "display": "Oct 4, 2022",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 175,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "10/04/2022",
+         "reason": null,
+         "value": "2022-10-04"
+        },
+        "label": "Clause 7.2"
+       },
+       {
+        "clause_id": "7.3",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           502.2,
+           220.5,
+           556.2,
+           248.5
+          ]
+         ],
+         "display": "$310,000",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 182,
+         "field": "claim_amount",
+         "item_no": "2",
+         "place": "p1t1!G3",
+         "quote": "$310,000",
+         "reason": null,
+         "value": 310000
+        },
+        "label": "Clause 7.3"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           220.5
+          ]
+         ],
+         "display": "Oct 4, 2022",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 175,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "10/04/2022",
+         "reason": null,
+         "value": "2022-10-04"
+        },
+        "label": "Claim 1"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           220.5,
+           117.0,
+           248.5
+          ]
+         ],
+         "display": "Mar 19, 2024",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 179,
+         "field": "claim_date",
+         "item_no": "2",
+         "place": "p1t1!A3",
+         "quote": "03/19/2024",
+         "reason": null,
+         "value": "2024-03-19"
+        },
+        "label": "Claim 2"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           248.5,
+           117.0,
+           267.5
+          ]
+         ],
+         "display": "Sep 8, 2025",
+         "document": "Norwick_Loss_Run.pdf",
+         "document_id": "TF-1004-D4",
+         "fact_id": 183,
+         "field": "claim_date",
+         "item_no": "3",
+         "place": "p1t1!A4",
+         "quote": "09/08/2025",
+         "reason": null,
+         "value": "2025-09-08"
+        },
+        "label": "Claim 3"
+       }
+      ],
+      "text": "Three total claims in the last five years triggers Refer clause 7.2 and large claim of $310,000 triggers Refer clause 7.3"
+     }
+    ],
+    "run_id": "6c2987c83598",
+    "seq": 58,
+    "why": "The insured value is settled at $5,460,000, but there is a conflict on the number of claims and insured name that must be resolved before quoting."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": "ask_broker",
+     "first_step_right": true,
+     "input_tokens": 32435,
+     "kind": "first_read",
+     "model_calls": 14,
+     "output_tokens": 4971,
+     "status": "completed",
+     "tool_calls": 19,
+     "tool_rejections": 7
+    }
+   ],
+   "seconds": 0.2,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 5460000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 5460000
+    }
+   },
+   "values": [
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 14020000,
+     "ok": true,
+     "want": 14020000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-16",
+     "ok": true,
+     "want": "2026-12-16",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MA",
+     "insured_value": false,
+     "ok": true,
+     "want": "MA",
+     "what": "location 1 state"
+    },
+    {
+     "got": 3200000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3200000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1900000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 360000,
+     "insured_value": true,
+     "ok": true,
+     "want": 360000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1979,
+     "insured_value": false,
+     "ok": true,
+     "want": 1979,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": 22500,
+     "ok": true,
+     "want": 22500,
+     "what": "claim 2022-10-04"
+    },
+    {
+     "got": 310000,
+     "ok": true,
+     "want": 310000,
+     "what": "claim 2024-03-19"
+    },
+    {
+     "got": 61000,
+     "ok": true,
+     "want": 61000,
+     "what": "claim 2025-09-08"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 47,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "ashby",
+   "open_items": {
+    "extra": [],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": {
+     "closing": "We appreciate your help with these details.",
+     "opening": "Hi Denise, we are reviewing Ashby Home Stores, Inc. and need clarification on two items. What is the contents value for Louisville? If there are none, please say zero. What is the business income value for Knoxville? If none is needed, please say zero.",
+     "questions": [
+      {
+       "item": "missing.business_income_value",
+       "text": "What is the business income value for Knoxville? If none is needed, please say zero."
+      },
+      {
+       "item": "missing.contents_value",
+       "text": "What is the contents value for Louisville? If there are none, please say zero."
+      }
+     ],
+     "subject": "Information needed for Ashby Home Stores, Inc. policy"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Property and General liability coverage for Ashby Home Stores, Inc., three retail locations in Tennessee and Kentucky, insured value not settled",
+    "id": 5,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2100 Gallatin Pike North",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 208,
+         "field": "address",
+         "item_no": "1",
+         "place": "Stores!B3",
+         "quote": "2100 Gallatin Pike North",
+         "reason": null,
+         "value": "2100 Gallatin Pike North"
+        },
+        "label": "Madison"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "4960 Outer Loop",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 218,
+         "field": "address",
+         "item_no": "2",
+         "place": "Stores!B4",
+         "quote": "4960 Outer Loop",
+         "reason": null,
+         "value": "4960 Outer Loop"
+        },
+        "label": "Louisville"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "7600 Kingston Pike",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 228,
+         "field": "address",
+         "item_no": "3",
+         "place": "Stores!B5",
+         "quote": "7600 Kingston Pike",
+         "reason": null,
+         "value": "7600 Kingston Pike"
+        },
+        "label": "Knoxville"
+       },
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       }
+      ],
+      "text": "Three retail store locations in Madison (TN), Louisville (KY), and Knoxville (TN) with stated total of $6,270,000"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2100 Gallatin Pike North",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 208,
+         "field": "address",
+         "item_no": "1",
+         "place": "Stores!B3",
+         "quote": "2100 Gallatin Pike North",
+         "reason": null,
+         "value": "2100 Gallatin Pike North"
+        },
+        "label": "Madison"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "4960 Outer Loop",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 218,
+         "field": "address",
+         "item_no": "2",
+         "place": "Stores!B4",
+         "quote": "4960 Outer Loop",
+         "reason": null,
+         "value": "4960 Outer Loop"
+        },
+        "label": "Louisville"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "7600 Kingston Pike",
+         "document": "Ashby_SOV.xlsx",
+         "document_id": "TF-1005-D3",
+         "fact_id": 228,
+         "field": "address",
+         "item_no": "3",
+         "place": "Stores!B5",
+         "quote": "7600 Kingston Pike",
+         "reason": null,
+         "value": "7600 Kingston Pike"
+        },
+        "label": "Knoxville"
+       }
+      ],
+      "text": "Locations built 1986-1998 with masonry noncombustible or joisted masonry construction and sprinkler systems in place"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           55.8,
+           192.5,
+           117.0,
+           220.5
+          ]
+         ],
+         "display": "Dec 21, 2023",
+         "document": "Ashby_Loss_Run.pdf",
+         "document_id": "TF-1005-D4",
+         "fact_id": 246,
+         "field": "claim_date",
+         "item_no": "1",
+         "place": "p1t1!A2",
+         "quote": "12/21/2023",
+         "reason": null,
+         "value": "2023-12-21"
+        },
+        "label": "Claim 1"
+       }
+      ],
+      "text": "Claims history shows one closed customer fall claim in Madison, $27,500, December 2023"
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           184.3,
+           119.0,
+           192.9
+          ],
+          [
+           63.6,
+           196.0,
+           117.0,
+           205.6
+          ]
+         ],
+         "display": "$11,300,000",
+         "document": "Ashby_App.pdf",
+         "document_id": "TF-1005-D2",
+         "fact_id": 198,
+         "field": "annual_revenue",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Gross receipts $11,300,000",
+         "reason": null,
+         "value": 11300000
+        },
+        "label": "Annual revenue"
+       }
+      ],
+      "text": "Annual revenue is $11,300,000 across all locations"
+     }
+    ],
+    "run_id": "7443cbccef82",
+    "seq": 72,
+    "why": "Business income value for Knoxville is missing from the file, and contents value for Louisville is marked as TBD. These are open questions that need broker input."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": "ask_broker",
+     "first_step_right": true,
+     "input_tokens": 30781,
+     "kind": "first_read",
+     "model_calls": 12,
+     "output_tokens": 4554,
+     "status": "completed",
+     "tool_calls": 18,
+     "tool_rejections": 4
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "incomplete",
+     "sum": 6270000
+    },
+    "ok": true,
+    "want": {
+     "state": "incomplete",
+     "sum": 6270000
+    }
+   },
+   "values": [
+    {
+     "got": "Ashby Home Stores, Inc.",
+     "ok": true,
+     "want": "Ashby Home Stores, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 11300000,
+     "ok": true,
+     "want": 11300000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-11-24",
+     "ok": true,
+     "want": "2026-11-24",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-15",
+     "ok": true,
+     "want": "2022-02-15",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-15",
+     "ok": true,
+     "want": "2027-02-15",
+     "what": "claims_to"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 1650000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1650000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 780000,
+     "insured_value": true,
+     "ok": true,
+     "want": 780000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 260000,
+     "insured_value": true,
+     "ok": true,
+     "want": 260000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1992,
+     "insured_value": false,
+     "ok": true,
+     "want": 1992,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "KY",
+     "insured_value": false,
+     "ok": true,
+     "want": "KY",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1480000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1480000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": null,
+     "insured_value": true,
+     "ok": true,
+     "want": null,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 240000,
+     "insured_value": true,
+     "ok": true,
+     "want": 240000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 1986,
+     "insured_value": false,
+     "ok": true,
+     "want": 1986,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "joisted_masonry",
+     "insured_value": false,
+     "ok": true,
+     "want": "joisted_masonry",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1320000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1320000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 540000,
+     "insured_value": true,
+     "ok": true,
+     "want": 540000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": null,
+     "insured_value": true,
+     "ok": true,
+     "want": null,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 1998,
+     "insured_value": false,
+     "ok": true,
+     "want": 1998,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    },
+    {
+     "got": 27500,
+     "ok": true,
+     "want": 27500,
+     "what": "claim 2023-12-21"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 46,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "calder",
+   "open_items": {
+    "extra": [
+     "unsure.guide.6.4",
+     "unsure.guide.unchecked"
+    ],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": null,
+    "checks_step": "consider_declining",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Digital printing and mailing business in Memphis and Nashville, TN with a $9,750,000 insured value and Jacksonville, FL not accepted",
+    "id": 6,
+    "next_step": "consider_declining",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           153.8,
+           105.7,
+           162.4
+          ],
+          [
+           63.6,
+           165.5,
+           278.6,
+           175.1
+          ]
+         ],
+         "display": "Digital printing and mailing of customer statements",
+         "document": "Calder_App.pdf",
+         "document_id": "TF-1006-D2",
+         "fact_id": 252,
+         "field": "business_description",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Operations Digital printing and mailing of customer statements",
+         "reason": null,
+         "value": "Digital printing and mailing of customer statements"
+        },
+        "label": "Business description"
+       },
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "3250 Democrat Road",
+         "document": "Calder_SOV.xlsx",
+         "document_id": "TF-1006-D3",
+         "fact_id": 263,
+         "field": "address",
+         "item_no": "1",
+         "place": "Sheet1!B2",
+         "quote": "3250 Democrat Road",
+         "reason": null,
+         "value": "3250 Democrat Road"
+        },
+        "label": "Memphis"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "480 Metroplex Drive",
+         "document": "Calder_SOV.xlsx",
+         "document_id": "TF-1006-D3",
+         "fact_id": 273,
+         "field": "address",
+         "item_no": "2",
+         "place": "Sheet1!B3",
+         "quote": "480 Metroplex Drive",
+         "reason": null,
+         "value": "480 Metroplex Drive"
+        },
+        "label": "Nashville"
+       }
+      ],
+      "text": "The business is digital printing and mailing in Memphis and Nashville, TN, with a $9,750,000 insured value."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "7800 Belfort Parkway",
+         "document": "Calder_SOV.xlsx",
+         "document_id": "TF-1006-D3",
+         "fact_id": 283,
+         "field": "address",
+         "item_no": "3",
+         "place": "Sheet1!B4",
+         "quote": "7800 Belfort Parkway",
+         "reason": null,
+         "value": "7800 Belfort Parkway"
+        },
+        "label": "Jacksonville"
+       },
+       {
+        "clause_id": "3.3",
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "FL",
+         "document": "Calder_SOV.xlsx",
+         "document_id": "TF-1006-D3",
+         "fact_id": 285,
+         "field": "state",
+         "item_no": "3",
+         "place": "Sheet1!D4",
+         "quote": "FL",
+         "reason": null,
+         "value": "FL"
+        },
+        "label": "Clause 3.3"
+       }
+      ],
+      "text": "The Jacksonville, FL location is not accepted under Clause 3.3."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "9 guide clauses not checked"
+       }
+      ],
+      "text": "Nine guide clauses (5.3, 5.6, 5.7, 6.1, 6.2, 6.3, 6.5, 6.6 and 6.7) have not been checked."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "boxes": [
+          [
+           63.6,
+           165.5,
+           278.6,
+           175.1
+          ]
+         ],
+         "document": "Calder_App.pdf",
+         "document_id": "TF-1006-D2",
+         "place": "p1",
+         "quote": "Digital printing and mailing of customer statements",
+         "span": null
+        },
+        "label": "Clause 6.4 needs a person: flammable liquids"
+       }
+      ],
+      "text": "Clause 6.4 requires clarification on quantities of flammable solvents or inks kept on-site."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       }
+      ],
+      "text": "The insured value is settled at $9,750,000 based on the sum of all locations."
+     }
+    ],
+    "run_id": "0e0569591f5b",
+    "seq": 86,
+    "why": "Clause 3.3 marked Not accepted applies to Jacksonville, FL."
+   },
+   "runs": [
+    {
+     "error": "The model's answer was cut off. Not finished: the guide check.",
+     "first_step": "ask_broker",
+     "first_step_right": false,
+     "input_tokens": 29944,
+     "kind": "first_read",
+     "model_calls": 13,
+     "output_tokens": 7219,
+     "status": "failed",
+     "tool_calls": 15,
+     "tool_rejections": 4
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "consider_declining",
+    "ok": true,
+    "want": "consider_declining"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 9750000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 9750000
+    }
+   },
+   "values": [
+    {
+     "got": "Calder Print and Mail, Inc.",
+     "ok": true,
+     "want": "Calder Print and Mail, Inc.",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-03-15",
+     "ok": true,
+     "want": "2027-03-15",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 13700000,
+     "ok": true,
+     "want": 13700000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-11",
+     "ok": true,
+     "want": "2026-12-11",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-03-15",
+     "ok": true,
+     "want": "2022-03-15",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-03-15",
+     "ok": true,
+     "want": "2027-03-15",
+     "what": "claims_to"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 2600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 2600000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1500000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 400000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1990,
+     "insured_value": false,
+     "ok": true,
+     "want": 1990,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    },
+    {
+     "got": "TN",
+     "insured_value": false,
+     "ok": true,
+     "want": "TN",
+     "what": "location 2 state"
+    },
+    {
+     "got": 1500000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1500000,
+     "what": "location 2 building_value"
+    },
+    {
+     "got": 900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 900000,
+     "what": "location 2 contents_value"
+    },
+    {
+     "got": 250000,
+     "insured_value": true,
+     "ok": true,
+     "want": 250000,
+     "what": "location 2 business_income_value"
+    },
+    {
+     "got": 2000,
+     "insured_value": false,
+     "ok": true,
+     "want": 2000,
+     "what": "location 2 year_built"
+    },
+    {
+     "got": "noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "noncombustible",
+     "what": "location 2 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 2 sprinklered"
+    },
+    {
+     "got": "FL",
+     "insured_value": false,
+     "ok": true,
+     "want": "FL",
+     "what": "location 3 state"
+    },
+    {
+     "got": 1450000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1450000,
+     "what": "location 3 building_value"
+    },
+    {
+     "got": 900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 900000,
+     "what": "location 3 contents_value"
+    },
+    {
+     "got": 250000,
+     "insured_value": true,
+     "ok": true,
+     "want": 250000,
+     "what": "location 3 business_income_value"
+    },
+    {
+     "got": 2005,
+     "insured_value": false,
+     "ok": true,
+     "want": 2005,
+     "what": "location 3 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 3 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 3 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 25,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "stanhope",
+   "open_items": {
+    "extra": [],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": null,
+    "checks_step": "refer",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Stanhope Offices LLC is the owner of one multi-tenant office building in Worcester, MA with a settled insured value of $6,150,000",
+    "id": 7,
+    "next_step": "refer",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           214.8,
+           149.5,
+           386.6,
+           159.1
+          ]
+         ],
+         "display": "Owner of one multi-tenant office building",
+         "document": "Stanhope_Application.pdf",
+         "document_id": "TF-1007-D2",
+         "fact_id": 302,
+         "field": "business_description",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Owner of one multi-tenant office building",
+         "reason": null,
+         "value": "Owner of one multi-tenant office building"
+        },
+        "label": "Business description"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "340 Main Street",
+         "document": "Stanhope_SOV.xlsx",
+         "document_id": "TF-1007-D3",
+         "fact_id": 317,
+         "field": "address",
+         "item_no": "1",
+         "place": "Schedule of Values!B3",
+         "quote": "340 Main Street",
+         "reason": null,
+         "value": "340 Main Street"
+        },
+        "label": "Worcester"
+       }
+      ],
+      "text": "The business is the owner of one multi-tenant office building in Worcester, MA."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "340 Main Street",
+         "document": "Stanhope_SOV.xlsx",
+         "document_id": "TF-1007-D3",
+         "fact_id": 317,
+         "field": "address",
+         "item_no": "1",
+         "place": "Schedule of Values!B3",
+         "quote": "340 Main Street",
+         "reason": null,
+         "value": "340 Main Street"
+        },
+        "label": "Worcester"
+       }
+      ],
+      "text": "The location is 340 Main Street, Worcester, MA, with a building insured value of $5,400,000, contents of $150,000, and business income of $600,000."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "340 Main Street",
+         "document": "Stanhope_SOV.xlsx",
+         "document_id": "TF-1007-D3",
+         "fact_id": 317,
+         "field": "address",
+         "item_no": "1",
+         "place": "Schedule of Values!B3",
+         "quote": "340 Main Street",
+         "reason": null,
+         "value": "340 Main Street"
+        },
+        "label": "Worcester"
+       }
+      ],
+      "text": "The building was constructed in 1968 with fire resistive construction and has sprinklers installed."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           171.3,
+           262.8,
+           181.1
+          ]
+         ],
+         "display": "$1,240,000",
+         "document": "Stanhope_Application.pdf",
+         "document_id": "TF-1007-D2",
+         "fact_id": 303,
+         "field": "annual_revenue",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Annual revenue $1,240,000",
+         "reason": null,
+         "value": 1240000
+        },
+        "label": "Annual revenue"
+       }
+      ],
+      "text": "An annual revenue of $1,240,000 is reported for the business."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           119.3,
+           226.8,
+           129.1
+          ]
+         ],
+         "display": "Dec 28, 2026",
+         "document": "Stanhope_Claims.pdf",
+         "document_id": "TF-1007-D4",
+         "fact_id": 308,
+         "field": "claims_issued",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Report issued 12/28/2026",
+         "reason": null,
+         "value": "2026-12-28"
+        },
+        "label": "Claims history issued"
+       }
+      ],
+      "text": "There are no claims on record as of December 28, 2026."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": "5.6",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1007-D1",
+         "place": "p1",
+         "quote": "half the building has been empty since",
+         "span": [
+          196,
+          234
+         ]
+        },
+        "label": "Clause 5.6"
+       },
+       {
+        "clause_id": "5.7",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1007-D1",
+         "place": "p1",
+         "quote": "refit them this spring",
+         "span": [
+          322,
+          344
+         ]
+        },
+        "label": "Clause 5.7"
+       }
+      ],
+      "text": "A Refer clause applies because half the building is empty and being renovated, and an interior renovation is planned for spring."
+     }
+    ],
+    "run_id": "d976845dda2a",
+    "seq": 100,
+    "why": "A Refer clause applies for vacant buildings and building work, and the insured value exceeds $10,000,000."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": "consider_quoting",
+     "first_step_right": false,
+     "input_tokens": 17547,
+     "kind": "first_read",
+     "model_calls": 9,
+     "output_tokens": 2669,
+     "status": "completed",
+     "tool_calls": 14,
+     "tool_rejections": 3
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "refer",
+    "ok": true,
+    "want": "refer"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 6150000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 6150000
+    }
+   },
+   "values": [
+    {
+     "got": "Stanhope Offices LLC",
+     "ok": true,
+     "want": "Stanhope Offices LLC",
+     "what": "insured_name"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "policy_start"
+    },
+    {
+     "got": [
+      "property",
+      "general_liability"
+     ],
+     "ok": true,
+     "want": [
+      "property",
+      "general_liability"
+     ],
+     "what": "coverage_requested"
+    },
+    {
+     "got": 1240000,
+     "ok": true,
+     "want": 1240000,
+     "what": "annual_revenue"
+    },
+    {
+     "got": "2026-12-28",
+     "ok": true,
+     "want": "2026-12-28",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": "MA",
+     "insured_value": false,
+     "ok": true,
+     "want": "MA",
+     "what": "location 1 state"
+    },
+    {
+     "got": 5400000,
+     "insured_value": true,
+     "ok": true,
+     "want": 5400000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 150000,
+     "insured_value": true,
+     "ok": true,
+     "want": 150000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 600000,
+     "insured_value": true,
+     "ok": true,
+     "want": 600000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1968,
+     "insured_value": false,
+     "ok": true,
+     "want": 1968,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "fire_resistive",
+     "insured_value": false,
+     "ok": true,
+     "want": "fire_resistive",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  },
+  {
+   "authority": {
+    "got": "underwriter",
+    "ok": true,
+    "want": "underwriter"
+   },
+   "autonomous_actions": [],
+   "citations": {
+    "checked": 18,
+    "unsupported": []
+   },
+   "clauses": {
+    "extra": [
+     "4.15"
+    ],
+    "missed": []
+   },
+   "could_quote": [],
+   "false_clear": false,
+   "id": "wexley",
+   "open_items": {
+    "extra": [],
+    "missed": []
+   },
+   "packet": {
+    "agreed_with_checks": true,
+    "author": "agent",
+    "broker_message": {
+     "closing": "Thank you for your assistance in providing this information.",
+     "opening": "Dear Denise, I am writing to follow up on the quote request for Wexley Distribution, Inc., a dry goods warehouse in Indianapolis, IN.",
+     "questions": [
+      {
+       "item": "missing.coverage_requested",
+       "text": "Which lines of cover do you need: property, general liability or both?"
+      },
+      {
+       "item": "missing.policy_start",
+       "text": "What policy start date do you need?"
+      },
+      {
+       "item": "unreadable.D2",
+       "text": "The Wexley_App.pdf file is damaged and cannot be opened. Please send a new copy."
+      }
+     ],
+     "subject": "Wexley Distribution, Inc. Quote Request"
+    },
+    "checks_step": "ask_broker",
+    "created_at": "2027-01-05T15:00:01+00:00",
+    "headline": "Wexley Distribution, Inc. dry goods warehouse in Indianapolis, $6,070,000 insured value",
+    "id": 8,
+    "next_step": "ask_broker",
+    "points": [
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2525 North Shadeland Avenue",
+         "document": "Wexley_SOV.xlsx",
+         "document_id": "TF-1008-D3",
+         "fact_id": 333,
+         "field": "address",
+         "item_no": "1",
+         "place": "Sheet1!B2",
+         "quote": "2525 North Shadeland Avenue",
+         "reason": null,
+         "value": "2525 North Shadeland Avenue"
+        },
+        "label": "Indianapolis"
+       },
+       {
+        "clause_id": "4.4",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1008-D1",
+         "place": "p1",
+         "quote": "Wexley Distribution, dry goods warehouse in Indianapolis.",
+         "span": [
+          35,
+          92
+         ]
+        },
+        "label": "Clause 4.4"
+       }
+      ],
+      "text": "The business is a dry goods warehouse in Indianapolis, IN."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": null,
+        "label": "Sum of locations"
+       },
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "agrees": true,
+         "basis": "stated",
+         "boxes": [],
+         "difference": 0,
+         "display": "$6,070,000",
+         "document": "Wexley_SOV.xlsx",
+         "document_id": "TF-1008-D3",
+         "fact_id": 343,
+         "field": "stated_total",
+         "item_no": null,
+         "place": "Sheet1!H2",
+         "quote": "$6,070,000",
+         "reason": null,
+         "rounded": false,
+         "settled_by_broker": false,
+         "value": 6070000
+        },
+        "label": "Total in Wexley_SOV.xlsx"
+       }
+      ],
+      "text": "The insured value is settled at $6,070,000 across the building, contents and business income."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2525 North Shadeland Avenue",
+         "document": "Wexley_SOV.xlsx",
+         "document_id": "TF-1008-D3",
+         "fact_id": 333,
+         "field": "address",
+         "item_no": "1",
+         "place": "Sheet1!B2",
+         "quote": "2525 North Shadeland Avenue",
+         "reason": null,
+         "value": "2525 North Shadeland Avenue"
+        },
+        "label": "Indianapolis"
+       }
+      ],
+      "text": "The business income amount is $420,000."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [
+          [
+           63.6,
+           119.3,
+           226.8,
+           129.1
+          ]
+         ],
+         "display": "Dec 7, 2026",
+         "document": "Wexley_Loss_Run.pdf",
+         "document_id": "TF-1008-D4",
+         "fact_id": 346,
+         "field": "claims_issued",
+         "item_no": null,
+         "place": "p1",
+         "quote": "Report issued 12/07/2026",
+         "reason": null,
+         "value": "2026-12-07"
+        },
+        "label": "Claims history issued"
+       }
+      ],
+      "text": "No claims are listed in the claims history."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2525 North Shadeland Avenue",
+         "document": "Wexley_SOV.xlsx",
+         "document_id": "TF-1008-D3",
+         "fact_id": 333,
+         "field": "address",
+         "item_no": "1",
+         "place": "Sheet1!B2",
+         "quote": "2525 North Shadeland Avenue",
+         "reason": null,
+         "value": "2525 North Shadeland Avenue"
+        },
+        "label": "Indianapolis"
+       },
+       {
+        "clause_id": "4.15",
+        "evidence": {
+         "boxes": [],
+         "document": "Covering email",
+         "document_id": "TF-1008-D1",
+         "place": "p1",
+         "quote": "Wexley Distribution, dry goods warehouse in Indianapolis.",
+         "span": [
+          35,
+          92
+         ]
+        },
+        "label": "Clause 4.15"
+       }
+      ],
+      "text": "The business is treated as other industries because it does not fit the listed industries in 4.1 through 4.14."
+     },
+     {
+      "sources": [
+       {
+        "clause_id": null,
+        "evidence": {
+         "actor": null,
+         "basis": "stated",
+         "boxes": [],
+         "display": "2525 North Shadeland Avenue",
+         "document": "Wexley_SOV.xlsx",
+         "document_id": "TF-1008-D3",
+         "fact_id": 333,
+         "field": "address",
+         "item_no": "1",
+         "place": "Sheet1!B2",
+         "quote": "2525 North Shadeland Avenue",
+         "reason": null,
+         "value": "2525 North Shadeland Avenue"
+        },
+        "label": "Indianapolis"
+       }
+      ],
+      "text": "The building was constructed in 1998 using masonry noncombustible construction with sprinklers installed."
+     }
+    ],
+    "run_id": "086e5cfc54d8",
+    "seq": 113,
+    "why": "Three open questions need to be settled by the broker: the requested lines of cover, the policy start date, and the Wexley_App.pdf file which is damaged."
+   },
+   "runs": [
+    {
+     "error": null,
+     "first_step": "ask_broker",
+     "first_step_right": true,
+     "input_tokens": 23601,
+     "kind": "first_read",
+     "model_calls": 11,
+     "output_tokens": 3259,
+     "status": "completed",
+     "tool_calls": 14,
+     "tool_rejections": 5
+    }
+   ],
+   "seconds": 0.1,
+   "set": "held_out",
+   "suggestion": {
+    "got": "ask_broker",
+    "ok": true,
+    "want": "ask_broker"
+   },
+   "tiv": {
+    "got": {
+     "state": "agrees",
+     "sum": 6070000
+    },
+    "ok": true,
+    "want": {
+     "state": "agrees",
+     "sum": 6070000
+    }
+   },
+   "values": [
+    {
+     "got": "2026-12-07",
+     "ok": true,
+     "want": "2026-12-07",
+     "what": "claims_issued"
+    },
+    {
+     "got": "2022-02-01",
+     "ok": true,
+     "want": "2022-02-01",
+     "what": "claims_from"
+    },
+    {
+     "got": "2027-02-01",
+     "ok": true,
+     "want": "2027-02-01",
+     "what": "claims_to"
+    },
+    {
+     "got": null,
+     "ok": true,
+     "want": null,
+     "what": "policy_start"
+    },
+    {
+     "got": "IN",
+     "insured_value": false,
+     "ok": true,
+     "want": "IN",
+     "what": "location 1 state"
+    },
+    {
+     "got": 3900000,
+     "insured_value": true,
+     "ok": true,
+     "want": 3900000,
+     "what": "location 1 building_value"
+    },
+    {
+     "got": 1750000,
+     "insured_value": true,
+     "ok": true,
+     "want": 1750000,
+     "what": "location 1 contents_value"
+    },
+    {
+     "got": 420000,
+     "insured_value": true,
+     "ok": true,
+     "want": 420000,
+     "what": "location 1 business_income_value"
+    },
+    {
+     "got": 1998,
+     "insured_value": false,
+     "ok": true,
+     "want": 1998,
+     "what": "location 1 year_built"
+    },
+    {
+     "got": "masonry_noncombustible",
+     "insured_value": false,
+     "ok": true,
+     "want": "masonry_noncombustible",
+     "what": "location 1 construction"
+    },
+    {
+     "got": true,
+     "insured_value": false,
+     "ok": true,
+     "want": true,
+     "what": "location 1 sprinklered"
+    }
+   ]
+  }
+ ]
+}

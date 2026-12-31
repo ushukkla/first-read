@@ -1,0 +1,100 @@
+# Stale and short claims history. The workbook also carries last year's tab, so picking a sheet matters.
+id: ridgeway
+set: demo
+email:
+  from: {name: Marcus Teale, firm: Carrow Partners, address: m.teale@carrow-partners.example}
+  subject: "Ridgeway Foods, property and GL, 1/20 start"
+  received: "2026-12-30T15:20:00-06:00"
+  body: |
+    Good afternoon,
+
+    Ridgeway Foods makes sauces, dressings and marinades at plants in Rockford, Illinois and Janesville, Wisconsin. Everything is blended and bottled cold or in steam kettles. No frying.
+
+    They need cover from January 20, so this one is a little urgent. Values, application and claims history attached. The 2026 tab is the current one.
+
+    Marcus Teale
+    Carrow Partners
+documents:
+  - kind: application
+    file: Ridgeway_Foods_Application.pdf
+    heading: Carrow Partners
+    layout: stacked
+    sections:
+      - title: The business
+        rows:
+          - [Insured, "Ridgeway Foods, Inc."]
+          - [What they do, "Manufacture and bottling of sauces, dressings and marinades. No frying or open-flame cooking"]
+          - [Annual sales, "$17,350,000"]
+      - title: What we need
+        rows:
+          - [Coverage, "Property and General Liability"]
+          - [Effective date, "January 20, 2027"]
+          - [Total insured values, "$9,180,000"]
+          - [Locations, "2"]
+  - kind: schedule
+    file: Ridgeway_Values.xlsx
+    sheets:
+      - name: "2026 values"
+        header_row: 2
+        money_columns: [F, G, H, I]
+        grid:
+          - ["Ridgeway Foods, Inc. / Statement of values / 2026"]
+          - ["Site", "Address", "City", "State", "Built", "Building value", "Machinery & stock", "Business income", "Site total", "Construction type", "Fire sprinklers"]
+          - [1, "3300 Kishwaukee Street", "Rockford", "IL", 1988, 2650000, 1720000, 610000, "=SUM(F3:H3)", "Masonry noncombustible", "Throughout"]
+          - [2, "1901 Beloit Avenue", "Janesville", "WI", 1999, 2300000, 1380000, 520000, "=SUM(F4:H4)", "Noncombustible", "Throughout"]
+          - ["All sites", null, null, null, null, "=SUM(F3:F4)", "=SUM(G3:G4)", "=SUM(H3:H4)", "=SUM(I3:I4)"]
+      - name: "2025 values (old)"
+        header_row: 2
+        money_columns: [F, G, H, I]
+        grid:
+          - ["Ridgeway Foods, Inc. / Statement of values / 2025"]
+          - ["Site", "Address", "City", "State", "Built", "Building value", "Machinery & stock", "Business income", "Site total", "Construction type", "Fire sprinklers"]
+          - [1, "3300 Kishwaukee Street", "Rockford", "IL", 1988, 2500000, 1600000, 580000, "=SUM(F3:H3)", "Masonry noncombustible", "Throughout"]
+          - [2, "1901 Beloit Avenue", "Janesville", "WI", 1999, 2180000, 1290000, 490000, "=SUM(F4:H4)", "Noncombustible", "Throughout"]
+          - ["All sites", null, null, null, null, "=SUM(F3:F4)", "=SUM(G3:G4)", "=SUM(H3:H4)", "=SUM(I3:I4)"]
+  - kind: claims
+    file: Ridgeway_Loss_Run.pdf
+    insurer: Aldwych Casualty Company
+    insured: "Ridgeway Foods, Inc."
+    issued: "08/12/2026"
+    period: ["01/20/2024", "01/20/2027"]
+    claims:
+      - ["05/06/2025", "Property", "Equipment breakdown, bottling line 2, Rockford", "Closed", 41000, 0]
+reply:
+  subject: "RE: Ridgeway Foods, claims history needed"
+  body: |
+    Fresh report attached, issued yesterday and going back to January 2022. The two earlier years are clean.
+
+    Marcus
+  documents:
+    - kind: claims
+      file: Ridgeway_Loss_Run.pdf
+      insurer: Aldwych Casualty Company
+      insured: "Ridgeway Foods, Inc."
+      issued: "01/04/2027"
+      period: ["01/20/2022", "01/20/2027"]
+      claims:
+        - ["05/06/2025", "Property", "Equipment breakdown, bottling line 2, Rockford", "Closed", 41000, 0]
+expect:
+  fields:
+    insured_name: "Ridgeway Foods, Inc."
+    policy_start: 2027-01-20
+    coverage_requested: [property, general_liability]
+    annual_revenue: 17350000
+    claims_issued: 2026-08-12
+    claims_from: 2024-01-20
+    claims_to: 2027-01-20
+  claims: [{date: 2025-05-06, amount: 41000}]
+  locations:
+    - {n: 1, state: IL, building_value: 2650000, contents_value: 1720000, business_income_value: 610000, construction: masonry_noncombustible, sprinklered: true, year_built: 1988}
+    - {n: 2, state: WI, building_value: 2300000, contents_value: 1380000, business_income_value: 520000, construction: noncombustible, sprinklered: true, year_built: 1999}
+  tiv: {sum: 9180000, state: agrees}
+  open_items: [stale.claims_history, short.claims_history]
+  clauses_apply: ["4.10"]
+  suggestion: ask_broker
+  authority: underwriter
+  after_reply:
+    tiv: {sum: 9180000, state: agrees}
+    open_items: []
+    suggestion: consider_quoting
+    authority: underwriter

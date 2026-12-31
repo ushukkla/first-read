@@ -1,0 +1,373 @@
+# Source text for the SYNTHETIC appetite guide.
+# `python -m data.generate guide` turns this into the PDF the product reads.
+# The product never reads this file: it parses the PDF, the way it would parse the client's real one.
+title: Property and General Liability Appetite Guide
+version: "1.3"
+effective: 2026-12-01
+notice: >-
+  SYNTHETIC DOCUMENT. Written for a product demonstration. It is not Tarnfield's guide,
+  not underwriting advice, and has not been reviewed by a regulator.
+
+sections:
+  - number: 1
+    title: How to use this guide
+    clauses:
+      - id: "1.1"
+        title: What this guide covers
+        outcome: Procedure
+        text: >-
+          Property and general liability insurance for mid-sized US businesses, submitted by
+          independent brokers. Every clause leads to one of three outcomes: Accepted, Refer or
+          Not accepted.
+      - id: "1.2"
+        title: Accepted business
+        outcome: Procedure
+        text: >-
+          Business marked Accepted may be quoted by an underwriter within their authority once the
+          information in section 8 is complete.
+      - id: "1.3"
+        title: Guide exceptions
+        outcome: Procedure
+        text: >-
+          Anything marked Refer is a guide exception. Guide exceptions are always referred to a
+          person with higher authority. Nobody may quote an exception on a file unless another
+          underwriter has referred it to them.
+      - id: "1.4"
+        title: Business marked Not accepted
+        outcome: Procedure
+        text: >-
+          An underwriter may decline business marked Not accepted. Quoting it would be a guide
+          exception and must be referred.
+      - id: "1.5"
+        title: More than one clause
+        outcome: Procedure
+        text: >-
+          Where more than one clause applies to a submission, the strictest outcome applies to the
+          whole submission.
+      - id: "1.6"
+        title: People decide
+        outcome: Procedure
+        text: >-
+          A named underwriter makes every decision to quote, decline or refer, and records why.
+          Software may prepare a file. It may not decide.
+
+  - number: 2
+    title: Authority
+    clauses:
+      - id: "2.1"
+        title: Underwriters
+        outcome: Procedure
+        text: >-
+          May quote up to and including $10,000,000 total insured value.
+      - id: "2.2"
+        title: Senior underwriters
+        outcome: Procedure
+        text: >-
+          May quote up to and including $50,000,000 total insured value.
+      - id: "2.3"
+        title: Chief Underwriting Officer
+        outcome: Procedure
+        text: >-
+          Decides any submission above $50,000,000 total insured value.
+      - id: "2.4"
+        title: Which figure sets authority
+        outcome: Procedure
+        text: >-
+          Authority is set by the total insured value of all locations together. While any insured
+          value is in dispute, the highest figure in the file sets the authority.
+
+  - number: 3
+    title: States
+    clauses:
+      - id: "3.1"
+        title: Accepted states
+        outcome: Accepted
+        text: >-
+          Connecticut (CT), Delaware (DE), Illinois (IL), Indiana (IN), Iowa (IA), Kentucky (KY),
+          Maine (ME), Maryland (MD), Massachusetts (MA), Michigan (MI), Minnesota (MN),
+          Missouri (MO), New Hampshire (NH), New Jersey (NJ), New York (NY), Ohio (OH),
+          Pennsylvania (PA), Rhode Island (RI), Tennessee (TN), Vermont (VT), Virginia (VA),
+          West Virginia (WV) and Wisconsin (WI).
+      - id: "3.2"
+        title: States to refer
+        outcome: Refer
+        text: >-
+          Any location in Alabama (AL), Arkansas (AR), Colorado (CO), Georgia (GA), Kansas (KS),
+          Mississippi (MS), Nebraska (NE), North Carolina (NC), Oklahoma (OK),
+          South Carolina (SC) or Texas (TX), because of wind and hail exposure.
+      - id: "3.3"
+        title: States not accepted
+        outcome: Not accepted
+        text: >-
+          Any location in a state or territory not listed in 3.1 or 3.2. This includes Alaska,
+          California, Florida, Hawaii and Louisiana.
+
+  - number: 4
+    title: Industries
+    clauses:
+      - id: "4.1"
+        title: Offices and professional services
+        outcome: Accepted
+        text: >-
+          Office buildings and office-based businesses, whether owned or leased.
+      - id: "4.2"
+        title: Retail stores
+        outcome: Accepted
+        text: >-
+          Stores selling general merchandise, furniture and home goods, with or without their own
+          warehouse. Delivery of goods sold is included.
+      - id: "4.3"
+        title: Commercial printing
+        outcome: Accepted
+        text: >-
+          Offset, digital and flexographic printing with water-based or UV-cured inks. Clause 6.4
+          applies where flammable solvents or inks are kept in quantity.
+      - id: "4.4"
+        title: Warehousing and distribution of dry goods
+        outcome: Accepted
+        text: >-
+          Storage and distribution of packaged, non-perishable goods at ambient temperature.
+      - id: "4.5"
+        title: Self storage
+        outcome: Accepted
+        text: >-
+          Drive-up and climate-controlled self storage with no residential units on site.
+      - id: "4.6"
+        title: Machine shops and light metalworking
+        outcome: Accepted
+        text: >-
+          Cutting, milling, turning, drilling and assembly of metal parts. Shops that also heat
+          treat, plate or spray finish fall under 4.7 instead.
+      - id: "4.7"
+        title: Metalworking with heat treating, plating or spray finishing
+        outcome: Refer
+        text: >-
+          Any machine shop or metalworking business that heat treats, plates, powder coats or spray
+          paints parts on its own premises, at any scale, including a recently added line.
+      - id: "4.8"
+        title: Hotels
+        outcome: Accepted
+        text: >-
+          Interior-corridor hotels of up to six stories with automatic sprinklers throughout.
+      - id: "4.9"
+        title: Other hotels and motels
+        outcome: Refer
+        text: >-
+          Hotels above six stories, hotels or motels with exterior corridors, and any hotel without
+          automatic sprinklers throughout.
+      - id: "4.10"
+        title: Food manufacturing without frying
+        outcome: Accepted
+        text: >-
+          Baking, blending, sauces, bottling and packaging of food and drink.
+      - id: "4.11"
+        title: Food manufacturing with frying or open-flame cooking
+        outcome: Refer
+        text: >-
+          Any food manufacturer that deep fries, or cooks over open flame, as part of production.
+      - id: "4.12"
+        title: Cold storage with ammonia or combustible panels
+        outcome: Not accepted
+        text: >-
+          Refrigerated or frozen warehousing that uses ammonia as a refrigerant, or whose walls or
+          roof are insulated panels with a combustible core.
+      - id: "4.13"
+        title: Other cold storage
+        outcome: Refer
+        text: >-
+          Refrigerated or frozen warehousing that does not meet 4.12.
+      - id: "4.14"
+        title: Industries not accepted
+        outcome: Not accepted
+        text: >-
+          Bars and nightclubs; sawmills and woodworking shops; chemical manufacturing; plastics and
+          foam manufacturing; recycling and waste handling; fireworks and ammunition; cannabis;
+          vehicle dismantling.
+      - id: "4.15"
+        title: Industries not listed
+        outcome: Refer
+        text: >-
+          Any business that does not fit another clause in this section.
+
+  - number: 5
+    title: Buildings
+    clauses:
+      - id: "5.1"
+        title: Accepted construction
+        outcome: Accepted
+        text: >-
+          Joisted masonry, noncombustible, masonry noncombustible, modified fire resistive and fire
+          resistive construction. Frame construction is accepted up to the limit in 5.2.
+      - id: "5.2"
+        title: Larger frame buildings
+        outcome: Refer
+        text: >-
+          Any frame building with a building value above $2,500,000.
+      - id: "5.3"
+        title: Combustible insulated panels
+        outcome: Not accepted
+        text: >-
+          Any building with wall or roof panels that have an expanded polystyrene (EPS) or
+          polyurethane core.
+      - id: "5.4"
+        title: Larger buildings without sprinklers
+        outcome: Refer
+        text: >-
+          Any building with a building value above $5,000,000 that is not protected by automatic
+          sprinklers throughout.
+      - id: "5.5"
+        title: Older buildings
+        outcome: Refer
+        text: >-
+          Any building built before 1960.
+      - id: "5.6"
+        title: Vacant buildings
+        outcome: Refer
+        text: >-
+          Any building that is more than 30 percent vacant, or is due to become vacant during the
+          policy period.
+      - id: "5.7"
+        title: Building work
+        outcome: Refer
+        text: >-
+          Any building under construction, or with structural renovation under way or planned during
+          the policy period.
+
+  - number: 6
+    title: Operations to look for
+    intro: >-
+      Brokers often mention these in a covering note and leave them off the application. Read every
+      document before clearing this section.
+    clauses:
+      - id: "6.1"
+        title: Spray painting or spray finishing
+        outcome: Refer
+        text: >-
+          Spray painting, spray finishing or powder coating inside any building, by the insured or
+          by a tenant, whether or not a booth is used.
+      - id: "6.2"
+        title: Heat treating with oil quench
+        outcome: Refer
+        text: >-
+          Heat treating of metal where parts are quenched in oil.
+      - id: "6.3"
+        title: Lithium batteries in bulk
+        outcome: Refer
+        text: >-
+          Bulk storage, refurbishing or charging of lithium batteries. Batteries inside the
+          insured's own hand tools, phones and forklifts do not count.
+      - id: "6.4"
+        title: Flammable liquids
+        outcome: Refer
+        text: >-
+          More than 120 gallons of flammable solvent, ink, fuel or finishing material kept inside
+          any building.
+      - id: "6.5"
+        title: Alcohol sales
+        outcome: Refer
+        text: >-
+          Alcohol above 25 percent of receipts at any location.
+      - id: "6.6"
+        title: Swimming pools
+        outcome: Refer
+        text: >-
+          Pools with a diving board or slide, or open to people who are not guests or tenants.
+          Other pools are accepted.
+      - id: "6.7"
+        title: Work away from the premises
+        outcome: Refer
+        text: >-
+          Installation, repair or contracting work at customers' premises above 10 percent of annual
+          revenue. Delivery alone does not count.
+
+  - number: 7
+    title: Claims history
+    clauses:
+      - id: "7.1"
+        title: What is needed
+        outcome: Procedure
+        text: >-
+          Claims history covering five years, issued by the insurer within the last 90 days.
+      - id: "7.2"
+        title: Number of claims
+        outcome: Refer
+        text: >-
+          Three or more claims in the last five years.
+      - id: "7.3"
+        title: Large claims
+        outcome: Refer
+        text: >-
+          Any single claim above $250,000, counting both paid and reserved amounts.
+
+  - number: 8
+    title: Information needed before a decision
+    intro: >-
+      ASSUMPTION. Tarnfield has no set list of essentials. This list is proposed for the
+      demonstration and needs approval from Underwriting Operations before real use.
+    clauses:
+      - id: "8.1"
+        title: The essentials
+        outcome: Procedure
+        text: >-
+          Insured name, business description, cover requested and policy start date. For every
+          location: address and state, building value, contents value, business income value, year
+          built, construction and sprinkler protection. A stated total insured value to check
+          against. Claims history that meets 7.1. Annual revenue where general liability is
+          requested.
+      - id: "8.2"
+        title: Missing or conflicting information
+        outcome: Procedure
+        text: >-
+          Ask the broker. Do not estimate a missing value and do not choose between two figures. An
+          extra question is better than a wrong insured value.
+      - id: "8.3"
+        title: Do not chase what we do not want
+        outcome: Procedure
+        text: >-
+          Where a submission meets a clause marked Not accepted, send it to an underwriter without
+          asking the broker for missing items.
+      - id: "8.4"
+        title: Messages to brokers
+        outcome: Procedure
+        text: >-
+          A person reviews and approves every message before it is sent.
+
+  - number: 9
+    title: Insured values
+    clauses:
+      - id: "9.1"
+        title: Values for every location
+        outcome: Procedure
+        text: >-
+          Total insured value is building plus contents plus business income for every location. A
+          zero must be stated. A blank is a missing value, not a zero.
+      - id: "9.2"
+        title: Totals must agree
+        outcome: Procedure
+        text: >-
+          Any total stated in the application, schedule or covering note must equal the sum of the
+          locations. Where it does not, ask the broker which figure is correct.
+      - id: "9.3"
+        title: Units and rounding
+        outcome: Procedure
+        text: >-
+          Check whether a schedule is in dollars or thousands of dollars. A rounded figure in a
+          covering note agrees if it matches to the precision given.
+
+  - number: 10
+    title: Changes to this guide
+    clauses:
+      - id: "10.1"
+        title: Approval
+        outcome: Procedure
+        text: >-
+          ASSUMPTION. Underwriting Operations proposes a change. The Chief Underwriting Officer and
+          Compliance both approve it. Every version is numbered, and every file records the version
+          it was read against.
+      - id: "10.2"
+        title: Version history
+        outcome: Procedure
+        text: >-
+          1.1 (March 2026) added self storage. 1.2 (August 2026) moved North Carolina from Accepted
+          to Refer. 1.3 (December 2026) added lithium batteries and clarified recently added spray
+          finishing lines.

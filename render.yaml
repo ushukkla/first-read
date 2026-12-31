@@ -1,0 +1,18 @@
+# Render blueprint. Nothing is deployed until you create a service from it yourself.
+services:
+  - type: web
+    name: first-read
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/session
+    disk:
+      name: first-read-data
+      mountPath: /app/var
+      sizeGB: 1
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false            # entered in Render's dashboard, never committed
+      - key: FIRSTREAD_MODEL
+        value: claude-sonnet-5-6
+      - key: FIRSTREAD_DAILY_RUN_LIMIT
+        value: "60"

@@ -1,0 +1,67 @@
+# Outside the guide, and incomplete. The point: do not chase documents for business we do not want.
+id: orrin
+set: demo
+email:
+  from: {name: Grace Lindqvist, firm: Halden Brokerage, address: grace.lindqvist@halden-brokerage.example}
+  subject: "Orrin Cold Storage, property, two Michigan locations"
+  received: "2026-12-30T08:47:00-06:00"
+  body: |
+    Hello,
+
+    Orrin Cold Storage has two refrigerated warehouses in western Michigan and needs a new property carrier from February 1. Frozen produce, mostly for grocery chains.
+
+    Both sites run on an anhydrous ammonia system that is serviced every quarter, and the walls are insulated metal panels with an EPS core. Management is very hands on.
+
+    Claims history to follow, the current carrier is slow.
+
+    Best,
+    Grace Lindqvist
+    Halden Brokerage
+documents:
+  - kind: application
+    file: Orrin_Application.pdf
+    heading: Halden Brokerage
+    sections:
+      - title: Applicant
+        rows:
+          - [Named insured, "Orrin Cold Storage LLC"]
+          - [Mailing address, "4100 Clay Avenue SW, Grand Rapids, MI 49548"]
+          - [Years in business, "18"]
+          - [Business description, "Refrigerated and frozen warehousing for food wholesalers and grocery chains"]
+      - title: Cover requested
+        rows:
+          - [Lines of cover, "Property"]
+          - [Proposed policy start, "02/01/2027"]
+          - [Total insured value, "$14,250,000"]
+          - [Number of locations, "2"]
+      - title: Operations
+        rows:
+          - [Refrigeration, "Ammonia, 8,500 lb charge at Grand Rapids and 6,200 lb at Kalamazoo"]
+          - [Building work planned, "None"]
+  - kind: schedule
+    file: Orrin_Locations.xlsx
+    sheets:
+      - name: Locations
+        header_row: 3
+        money_columns: [E, F, G, H]
+        grid:
+          - ["Orrin Cold Storage LLC: locations and values"]
+          - []
+          - ["#", "Address", "City", "ST", "Bldg", "Contents / Stock", "BI", "Total Values", "Yr Built", "Const.", "Sprinklers"]
+          - [1, "4100 Clay Avenue SW", "Grand Rapids", "MI", 5400000, 1900000, 850000, "=SUM(E4:G4)", 2001, "Noncombustible", "Yes"]
+          - [2, "2715 Miller Road", "Kalamazoo", "MI", 4100000, 1400000, 600000, "=SUM(E5:G5)", 1996, "Noncombustible", "Yes"]
+          - ["Total", null, null, null, "=SUM(E4:E5)", "=SUM(F4:F5)", "=SUM(G4:G5)", "=SUM(H4:H5)"]
+expect:
+  fields:
+    insured_name: "Orrin Cold Storage LLC"
+    policy_start: 2027-02-01
+    coverage_requested: [property]
+  claims: []
+  locations:
+    - {n: 1, state: MI, building_value: 5400000, contents_value: 1900000, business_income_value: 850000, construction: noncombustible, sprinklered: true, year_built: 2001}
+    - {n: 2, state: MI, building_value: 4100000, contents_value: 1400000, business_income_value: 600000, construction: noncombustible, sprinklered: true, year_built: 1996}
+  tiv: {sum: 14250000, state: agrees}
+  open_items: [missing.claims_history]
+  clauses_apply: ["4.12", "5.3"]
+  suggestion: consider_declining
+  authority: senior_underwriter

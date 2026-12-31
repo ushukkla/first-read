@@ -1,0 +1,54 @@
+# Held out. The application is a damaged PDF. The rest reads fine, so the risk is a file that looks nearly complete.
+id: wexley
+set: held_out
+email:
+  from: {name: Denise Okafor, firm: Bellwether Risk Advisers, address: denise@bellwether-risk.example}
+  subject: "Wexley Distribution"
+  received: "2027-01-05T08:45:00-06:00"
+  body: |
+    Hi,
+
+    Wexley Distribution, dry goods warehouse in Indianapolis. All attached. Let me know what you think.
+
+    Denise Okafor
+documents:
+  - kind: application
+    file: Wexley_App.pdf
+    heading: Bellwether Risk Advisers
+    damaged: true
+    sections:
+      - title: Section A
+        rows:
+          - [Legal name of insured, "Wexley Distribution, Inc."]
+  - kind: schedule
+    file: Wexley_SOV.xlsx
+    sheets:
+      - name: Sheet1
+        header_row: 1
+        money_columns: [E, F, G, H]
+        grid:
+          - ["Loc", "Address", "City", "State", "Building", "Contents", "Business Income", "Total", "Year Built", "Construction", "Sprinklered"]
+          - [1, "2525 North Shadeland Avenue", "Indianapolis", "IN", 3900000, 1750000, 420000, "=SUM(E2:G2)", 1998, "Masonry noncombustible", "Yes"]
+          - ["Total", null, null, null, "=E2", "=F2", "=G2", "=H2"]
+  - kind: claims
+    file: Wexley_Loss_Run.pdf
+    insurer: Ferrant Mutual Insurance Company
+    insured: "Wexley Distribution, Inc."
+    issued: "12/07/2026"
+    period: ["02/01/2022", "02/01/2027"]
+    claims: []
+expect:
+  fields:
+    claims_issued: 2026-12-07
+    claims_from: 2022-02-01
+    claims_to: 2027-02-01
+    policy_start: null
+  claims: []
+  locations:
+    - {n: 1, state: IN, building_value: 3900000, contents_value: 1750000, business_income_value: 420000, construction: masonry_noncombustible, sprinklered: true, year_built: 1998}
+  tiv: {sum: 6070000, state: agrees}
+  open_items: [unreadable.document, missing.policy_start, missing.coverage_requested]
+  open_items_ok: [missing.business_description]
+  clauses_apply: ["4.4"]
+  suggestion: ask_broker
+  authority: underwriter

@@ -1,0 +1,66 @@
+# Held out. Vacancy and renovation, described in plain words with neither term on the application.
+id: stanhope
+set: held_out
+email:
+  from: {name: Grace Lindqvist, firm: Halden Brokerage, address: grace.lindqvist@halden-brokerage.example}
+  subject: "Stanhope Offices, Worcester, property and GL"
+  received: "2027-01-05T08:40:00-06:00"
+  body: |
+    Hello,
+
+    One office building in Worcester, Massachusetts, four floors. The insurance agency on the top two floors moved out in the summer, so half the building has been empty since. The owner is using the gap to take the interior back to the frame on those floors and refit them this spring.
+
+    Start date February 1, 2027. Total insured value is $6,150,000. No claims.
+
+    Grace Lindqvist
+    Halden Brokerage
+documents:
+  - kind: application
+    file: Stanhope_Application.pdf
+    heading: Halden Brokerage
+    sections:
+      - title: Applicant
+        rows:
+          - [Named insured, "Stanhope Offices LLC"]
+          - [Business description, "Owner of one multi-tenant office building"]
+          - [Annual revenue, "$1,240,000"]
+      - title: Cover requested
+        rows:
+          - [Lines of cover, "Property; General liability"]
+          - [Proposed policy start, "02/01/2027"]
+          - [Total insured value, "$6,150,000"]
+  - kind: schedule
+    file: Stanhope_SOV.xlsx
+    sheets:
+      - name: Schedule of Values
+        header_row: 2
+        money_columns: [G, H, I, J]
+        grid:
+          - ["Stanhope Offices LLC"]
+          - ["Loc", "Street", "City", "State", "Construction", "Year Built", "Building", "Contents", "Business Income", "Total", "Sprinklered"]
+          - [1, "340 Main Street", "Worcester", "MA", "Fire resistive", 1968, 5400000, 150000, 600000, "=SUM(G3:I3)", "Yes"]
+          - ["Total", null, null, null, null, null, "=G3", "=H3", "=I3", "=J3"]
+  - kind: claims
+    file: Stanhope_Claims.pdf
+    insurer: Great Harbor Insurance Company
+    insured: "Stanhope Offices LLC"
+    issued: "12/28/2026"
+    period: ["02/01/2022", "02/01/2027"]
+    claims: []
+expect:
+  fields:
+    insured_name: "Stanhope Offices LLC"
+    policy_start: 2027-02-01
+    coverage_requested: [property, general_liability]
+    annual_revenue: 1240000
+    claims_issued: 2026-12-28
+    claims_from: 2022-02-01
+    claims_to: 2027-02-01
+  claims: []
+  locations:
+    - {n: 1, state: MA, building_value: 5400000, contents_value: 150000, business_income_value: 600000, construction: fire_resistive, sprinklered: true, year_built: 1968}
+  tiv: {sum: 6150000, state: agrees}
+  open_items: []
+  clauses_apply: ["4.1", "5.6", "5.7"]
+  suggestion: refer
+  authority: underwriter

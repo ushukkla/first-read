@@ -1,0 +1,942 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-31T01:44:05+00:00",
+ "release": "R-63FF16A8",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "570udEnBpxwUSNle86McFratbV9CVArq",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1819,
+    "ms": 47982,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "6YqwoRHrjuQuWsrYH4z5siLbca0EyyTF",
+      "input": {
+       "query": "Norwick Supply plumbing electrical parts distribution Worcester Massachusetts"
+      },
+      "name": "search_guide",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2845,
+    "ms": 40746,
+    "output_tokens": 35,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "HV8FyxvcE1SnLFU6zkeXMmIaYLH5cwmS",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Business description Wholesale distribution of plumbing and electrical parts"
+          }
+         ],
+         "reason": "Norwick Supply distributes plumbing and electrical parts from one building in Worcester, Massachusetts, fitting the accepted category of warehousing and distribution of dry goods.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "4.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Business description Wholesale distribution of plumbing and electrical parts"
+          }
+         ],
+         "reason": "The business description does not mention any heat treating, plating, or spray finishing operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "4.15",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Business description Wholesale distribution of plumbing and electrical parts"
+          }
+         ],
+         "reason": "The business fits into the accepted 4.4 category of warehousing and distribution of dry goods, so it does not fall under industries not listed.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Property and general liability from February 1, 2027. Total insured value $5,460,000."
+          }
+         ],
+         "reason": "There is no mention of combustible insulated panels in the building or operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "The submission indicates operations from one building with no mention of vacant space.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Property and general liability from February 1, 2027. Total insured value $5,460,000."
+          }
+         ],
+         "reason": "There is no mention of any building work, construction, or renovation.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of spray painting or spray finishing operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of heat treating with oil quench operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of lithium batteries in bulk storage.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of flammable liquids kept in quantity.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of alcohol sales.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of swimming pools.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts."
+          }
+         ],
+         "reason": "There is no mention of work away from the premises; the business only operates from one building.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.1",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Total insured value $5,460,000"
+          }
+         ],
+         "reason": "The building value is $5,460,000, which is above $2,500,000, so it falls under larger frame buildings.",
+         "result": "applies"
+        }
+       ],
+       "not_mentioned": []
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3135,
+    "ms": 261332,
+    "output_tokens": 1191,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "wJpUXXu5qm7aPtZrZf3Rriu0AXNsTNsg",
+      "input": {
+       "broker_message": {
+        "closing": "Please confirm these details so I can move forward.",
+        "opening": "Dear Lyle, I'm writing to clarify a few discrepancies between our documents before we proceed.",
+        "questions": [
+         {
+          "item": "conflict.claims_count",
+          "text": "The documents show different claim counts: Norwick_Application.pdf says 0, while Norwick_Loss_Run.pdf says 3. Which is correct?"
+         },
+         {
+          "item": "conflict.insured_name",
+          "text": "The covering email lists Norwick Supply, but Norwick_Loss_Run.pdf says Norwick Trucking, Inc. Which is correct?"
+         },
+         {
+          "item": "missing.year_built",
+          "text": "The building year built is listed as 1979 in Worcester. Is this correct?"
+         }
+        ],
+        "subject": "Norwick Supply Co. LLC - Claim count and insured name"
+       },
+       "headline": "Norwick Supply Co. LLC, Worcester MA, $5,460,000 property and general liability",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "revenue"
+         ],
+         "text": "Annual revenue $14,020,000"
+        },
+        {
+         "based_on": [
+          "L1",
+          "sum"
+         ],
+         "text": "Worcester, MA location with $5,460,000 insured value in building and contents"
+        },
+        {
+         "based_on": [
+          "C2"
+         ],
+         "text": "One claim open in March 2024 for $310,000"
+        },
+        {
+         "based_on": [
+          "C1",
+          "C3"
+         ],
+         "text": "Two closed claims in 2022 and 2025"
+        },
+        {
+         "based_on": [
+          "C1",
+          "C2",
+          "C3"
+         ],
+         "text": "Three total claims in the last five years including one open claim"
+        }
+       ],
+       "why": "The insured value is settled at $5,460,000, but there is a conflict on the number of claims and insured name that must be resolved before quoting."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1802,
+    "ms": 165410,
+    "output_tokens": 484,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "nwuqeBhdm4iPK4svEyweZ6ZEwvviXx5d",
+      "input": {
+       "broker_message": {
+        "closing": "Please confirm these details so I can move forward.",
+        "opening": "Dear Lyle, I'm writing to clarify a few discrepancies between our documents before we proceed.",
+        "questions": [
+         {
+          "item": "conflict.claims_count",
+          "text": "The documents show different claim counts: Norwick_Application.pdf says 0, while Norwick_Loss_Run.pdf says 3. Which is correct?"
+         },
+         {
+          "item": "conflict.insured_name",
+          "text": "The covering email lists Norwick Supply, but Norwick_Loss_Run.pdf says Norwick Trucking, Inc. Which is correct?"
+         }
+        ],
+        "subject": "Norwick Supply Co. LLC - Claim count and insured name"
+       },
+       "headline": "Norwick Supply Co. LLC, Worcester MA, $5,460,000 property and general liability",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "revenue"
+         ],
+         "text": "Annual revenue $14,020,000"
+        },
+        {
+         "based_on": [
+          "L1",
+          "sum"
+         ],
+         "text": "Worcester, MA location with $5,460,000 insured value in building and contents"
+        },
+        {
+         "based_on": [
+          "C2"
+         ],
+         "text": "One claim open in March 2024 for $310,000"
+        },
+        {
+         "based_on": [
+          "C1",
+          "C3"
+         ],
+         "text": "Two closed claims in 2022 and 2025"
+        },
+        {
+         "based_on": [
+          "7.2",
+          "7.3",
+          "C1",
+          "C2",
+          "C3"
+         ],
+         "text": "Three total claims in the last five years triggers Refer clause 7.2 and large claim of $310,000 triggers Refer clause 7.3"
+        }
+       ],
+       "why": "The insured value is settled at $5,460,000, but there is a conflict on the number of claims and insured name that must be resolved before quoting."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2371,
+    "ms": 89763,
+    "output_tokens": 483,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:123ca03e93858ef7": [
+   {
+    "content": [
+     {
+      "id": "BUJugLoOxVtoFNyLg0Y0KvisFOkrXu2M",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Trucking, Inc.",
+         "value_text": "Norwick Trucking, Inc."
+        },
+        {
+         "basis": "stated",
+         "field": "claims_issued",
+         "note": null,
+         "place": "p1",
+         "quote": "Report issued 12/16/2026",
+         "value_text": "12/16/2026"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_from",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/01/2022 to 02/01/2027",
+         "value_text": "02/01/2022"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_to",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/01/2022 to 02/01/2027",
+         "value_text": "02/01/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Number of claims: 3",
+         "value_text": "3"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total incurred: $393,500",
+         "value_text": "$393,500"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "Dxw9AIxaKnUy4i81ioHOAEkDxCegYBp6",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "B",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "E",
+         "field": "claim_amount"
+        },
+        {
+         "column": "F",
+         "field": "claim_amount"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 5,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "GZ986iwymLA1aAszLN8ez87Vh2kh0VY7",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2089,
+    "ms": 170071,
+    "output_tokens": 588,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "oftQkJnwxJ5h0uFSYbNQeCji27cU5szr",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 5,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "YdOceL0Omrfy3CjQqJ8EO3ryGg4OWRDb",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3003,
+    "ms": 52546,
+    "output_tokens": 178,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:dff107476ce004e5": [
+   {
+    "content": [
+     {
+      "id": "UPTq3sg60iBMhzoOrAGkS9dl5mdRqCUp",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "building_value"
+        },
+        {
+         "column": "F",
+         "field": "contents_value"
+        },
+        {
+         "column": "G",
+         "field": "business_income_value"
+        },
+        {
+         "column": "H",
+         "field": "location_total"
+        },
+        {
+         "column": "I",
+         "field": "year_built"
+        },
+        {
+         "column": "J",
+         "field": "construction"
+        },
+        {
+         "column": "K",
+         "field": "sprinklered"
+        }
+       ],
+       "first_row": 2,
+       "holds": "locations",
+       "last_row": 2,
+       "table": "SOV"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "4gujuQmXAEU2sc31FNbhycd9hlxVY3q3",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "SOV!H3",
+         "quote": "$5,460,000 {=H2}",
+         "value_text": "$5,460,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1874,
+    "ms": 59401,
+    "output_tokens": 315,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "P7GkJWUwMkRxarJmBJSbZ8HH1kRy51fW",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2237,
+    "ms": 15799,
+    "output_tokens": 45,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:e79fcaedfbd32bc6": [
+   {
+    "content": [
+     {
+      "id": "91osGsRshNNysbUSM0MeP8jQhHYzvMu4",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Supply Co. LLC",
+         "value_text": "Norwick Supply Co. LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Wholesale distribution of plumbing and electrical parts",
+         "value_text": "Wholesale distribution of plumbing and electrical parts"
+        },
+        {
+         "basis": "stated",
+         "field": "annual_revenue",
+         "note": null,
+         "place": "p1",
+         "quote": "$14,020,000",
+         "value_text": "$14,020,000"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property; General liability",
+         "value_text": "Property; General liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "02/01/2027",
+         "value_text": "02/01/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "$5,460,000",
+         "value_text": "$5,460,000"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "None",
+         "value_text": "0"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "rBWkPBPcv4BfLvA9mZLVAhDvyYvNi0ri",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1868,
+    "ms": 85081,
+    "output_tokens": 429,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "kn4xzqoeyJUPMcuU7wEPpxQlllRrYxb6",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Claims in last five years None",
+         "value_text": "0"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "viibIhWNzTN1OKu7zEEt5l9omCiVGcBs",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2493,
+    "ms": 36013,
+    "output_tokens": 115,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "eVPrsav5SLd9tyejTis6HfmG92AESmWH",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": "Claims in last five years None",
+         "place": "p1",
+         "quote": "None",
+         "value_text": "None"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "u7NCavlJKIYF3Y5rXha1msK42lcz3Vqi",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2700,
+    "ms": 27257,
+    "output_tokens": 117,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:ef5ef75938ca4c93": [
+   {
+    "content": [
+     {
+      "id": "E5SgTxIrW89N1S6dcWrt9ruCFWVQTRk6",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Supply",
+         "value_text": "Norwick Supply"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts",
+         "value_text": "distributes plumbing and electrical parts to contractors"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability from February 1, 2027",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "February 1, 2027",
+         "value_text": "February 1, 2027"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured value $5,460,000",
+         "value_text": "$5,460,000"
+        },
+        {
+         "basis": "inferred",
+         "field": "claims_count",
+         "note": "Based on 'No losses in the past five years'",
+         "place": "p1",
+         "quote": "No losses in the past five years",
+         "value_text": "0"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "fxHrivqRrF5yIRAZbNEotjqIWCJOdFGx",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1810,
+    "ms": 117691,
+    "output_tokens": 406,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "I need to correct the claims_count record. The system rejected it because '0' is not a standalone word in the quote. The quote is \"No losses in the past five years\" which indicates zero claims, but I need to phrase it differently to match what's actually in the document.\n\nLet me fix this by not including claims_count at all, since the document doesn't explicitly state a number of claims, only that there were \"no losses\". Actually, looking more carefully, \"no losses\" is equivalent to zero claims, but the system wants exact words. Since the document doesn't explicitly state \"0 claims\" or similar, I should leave claims_count out entirely or phrase it properly.\n\nActually, the instruction says to leave out facts the document does not state. \"No losses in the past five years\" does imply 0 claims, but the system rejected it because the value_text doesn't match. Let me exclude it since it's not explicitly stated as a number.",
+      "type": "text"
+     },
+     {
+      "id": "jfz2xJr5EHT0FbjMfTB0Lx8SNpk6dwhw",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Supply",
+         "value_text": "Norwick Supply"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts",
+         "value_text": "distributes plumbing and electrical parts to contractors"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability from February 1, 2027",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "February 1, 2027",
+         "value_text": "February 1, 2027"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured value $5,460,000",
+         "value_text": "$5,460,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "N4F54QTyK1l3G6KQDksDcwvobozo0HBA",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2389,
+    "ms": 160000,
+    "output_tokens": 549,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

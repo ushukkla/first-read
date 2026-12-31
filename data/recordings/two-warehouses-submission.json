@@ -1,0 +1,572 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:29+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "x5tHPoSfLGlo70l40pmmwsi0lmVeXRQq",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1368,
+    "ms": 38882,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "HCxyCA6BPZemEAbaNhqMBcG1DfPgyU7u",
+      "input": {
+       "query": "dry goods warehouses Indiana"
+      },
+      "name": "search_guide",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2394,
+    "ms": 33019,
+    "output_tokens": 30,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "GpBdbVBWPhaQV0EYcuR1c0gd4wc9WDNC",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The insured operates two warehouses in Indiana for dry goods storage and distribution.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "4.15",
+         "evidence": [],
+         "reason": "The business does not fit into a specific industry clause.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not specify the type of insulation used in the warehouses.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not specify the occupancy status of the warehouses.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention any building work or renovations.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention spray painting or spray finishing activities.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention heat treating with oil quenching.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention lithium batteries in bulk.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention flammable liquids.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention alcohol sales.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention swimming pools.",
+         "result": "cannot_tell"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention work away from the premises.",
+         "result": "cannot_tell"
+        }
+       ],
+       "not_mentioned": []
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2608,
+    "ms": 162426,
+    "output_tokens": 841,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "KoJVFnglZi7PxvbXXSudVOSjmmp15yWv",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The insured operates two warehouses in Indiana for dry goods storage and distribution.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "4.15",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The business is a dry goods warehouse, which is covered by 4.4.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention combustible insulated panels.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention vacant buildings.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention building work.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention spray painting or spray finishing.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention heat treating with oil quench.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention lithium batteries in bulk.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention flammable liquids.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention alcohol sales.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention swimming pools.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Two warehouses for you, both in Indiana, dry goods only."
+          }
+         ],
+         "reason": "The submission does not mention work away from the premises.",
+         "result": "does_not_apply"
+        }
+       ],
+       "not_mentioned": []
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3977,
+    "ms": 203996,
+    "output_tokens": 865,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "FHololKuTxGbbMNHOAJ8pPkEzXn3xnga",
+      "input": {
+       "broker_message": {
+        "closing": "We will review once we have this information.",
+        "opening": "Hi Hal, we are writing to request information on the dry goods warehousing business in Indiana.",
+        "questions": [
+         {
+          "item": "[missing.insured_name]",
+          "text": "What is the full legal name of the insured?"
+         },
+         {
+          "item": "[missing.business_description]",
+          "text": "Please describe what the business does."
+         },
+         {
+          "item": "[missing.coverage_requested]",
+          "text": "Which lines of cover do you need: property, general liability or both?"
+         },
+         {
+          "item": "[missing.policy_start]",
+          "text": "What policy start date do you need?"
+         },
+         {
+          "item": "[missing.locations]",
+          "text": "Please send a schedule of locations with building, contents and business income values for each."
+         },
+         {
+          "item": "[unreadable.D2]",
+          "text": "Please send an unlocked copy of warehouses_values.xlsx."
+         },
+         {
+          "item": "[unreadable.D3]",
+          "text": "Please send a digital copy instead of a scan of losses_scan.pdf."
+         },
+         {
+          "item": "[missing.claims_history]",
+          "text": "Please send a claims history covering 5 years, issued by the insurer within the last 90 days."
+         }
+        ],
+        "subject": "Request for Missing Information - Dry Goods Warehousing"
+       },
+       "headline": "Business is dry goods warehousing and distribution in Indiana; insured value and coverage requested are missing.",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "4.4"
+         ],
+         "text": "The insured operates two warehouses in Indiana for dry goods storage and distribution."
+        },
+        {
+         "based_on": [
+          "[missing.insured_name]",
+          "[missing.business_description]"
+         ],
+         "text": "The insured name and business description are missing from the submitted files."
+        },
+        {
+         "based_on": [
+          "[missing.coverage_requested]"
+         ],
+         "text": "The coverage requested is missing from the submitted files."
+        },
+        {
+         "based_on": [
+          "[missing.locations]",
+          "[missing.policy_start]"
+         ],
+         "text": "No locations, values or policy start date are provided."
+        },
+        {
+         "based_on": [
+          "[unreadable.D2]",
+          "[unreadable.D3]",
+          "[missing.claims_history]"
+         ],
+         "text": "Claims history and losses data could not be read from the submitted files."
+        }
+       ],
+       "why": "Clauses do not apply. All figures and information needed to underwrite the risk are missing or unreadable."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1576,
+    "ms": 146812,
+    "output_tokens": 548,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:d062642a0860e26e": [
+   {
+    "content": [
+     {
+      "id": "kaU2YXl2N8qNegltjJr8UfSiZD9sBY4G",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Two warehouses for you, both in Indiana, dry goods only.",
+         "value_text": "Two warehouses, both in Indiana, dry goods only"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "hGbSf1Khx7w5AanpI8lZODovw4Ii00X6",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1788,
+    "ms": 116110,
+    "output_tokens": 130,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "UCVp93hPTdalyel3cOWZtIBRS9tlL9gp",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Two warehouses for you, both in Indiana, dry goods only.",
+         "value_text": "Two warehouses, both in Indiana, dry goods only"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "5XniXgHvk9hgUVnzqRXmLxa4D5uKVMIV",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2015,
+    "ms": 32535,
+    "output_tokens": 130,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "ViO0mUAg4GiwTBilbew5rJtCrVaLbQdH",
+      "input": {
+       "facts": []
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "ouFcHhCF2jQ8pSsoiqpRFSMQ7kDg6iJq",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2246,
+    "ms": 23267,
+    "output_tokens": 71,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "BnhUGKuaokZRdtX19qhYyZWXvGyJCiU0",
+      "input": {
+       "document_type": "other",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2367,
+    "ms": 10820,
+    "output_tokens": 43,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

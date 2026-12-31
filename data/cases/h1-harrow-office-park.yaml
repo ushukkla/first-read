@@ -1,0 +1,68 @@
+# Held out. Total is exactly $10,000,000, the top of an underwriter's authority. Rounded figure in the note.
+id: harrow
+set: held_out
+email:
+  from: {name: Denise Okafor, firm: Bellwether Risk Advisers, address: denise@bellwether-risk.example}
+  subject: "Harrow Office Park LLC / Mar 1 2027"
+  received: "2027-01-05T07:15:00-06:00"
+  body: |
+    Hi,
+
+    Two suburban office buildings, one in Rockville, Maryland and one in Reston, Virginia, let to accountants, dentists and a software firm. TIV right around $10M.
+
+    Property and GL from March 1, 2027. No claims in the last five years.
+
+    Denise Okafor
+documents:
+  - kind: application
+    file: Harrow_App.pdf
+    heading: Bellwether Risk Advisers
+    layout: stacked
+    sections:
+      - title: Section A
+        rows:
+          - [Legal name of insured, "Harrow Office Park LLC"]
+          - [Operations, "Owner of two multi-tenant office buildings"]
+          - [Gross receipts, "$2,115,000"]
+      - title: Section B
+        rows:
+          - [Coverage parts, "Property / General Liability"]
+          - [Inception, "2027-03-01"]
+          - [TIV, "$10,000,000"]
+  - kind: schedule
+    file: Harrow_SOV.xlsx
+    sheets:
+      - name: Sheet1
+        header_row: 2
+        money_columns: [D, E, F]
+        grid:
+          - ["Harrow Office Park LLC"]
+          - ["Bldg #", "Location address", "ST", "Bldg RCV", "BPP", "BI/EE 12 mo", "ISO construction", "YOC", "AS throughout (Y/N)"]
+          - [1, "9200 Corporate Boulevard, Rockville", "MD", 5150000, 120000, 480000, "Fire resistive", 1987, "Y"]
+          - [2, "11600 Sunrise Valley Drive, Reston", "VA", 3700000, 100000, 450000, "Modified fire resistive", 1994, "Y"]
+          - ["Total insured value", null, null, null, null, 10000000]
+  - kind: claims
+    file: Harrow_Losses.pdf
+    insurer: Great Harbor Insurance Company
+    insured: "Harrow Office Park LLC"
+    issued: "12/22/2026"
+    period: ["03/01/2022", "03/01/2027"]
+    claims: []
+expect:
+  fields:
+    insured_name: "Harrow Office Park LLC"
+    policy_start: 2027-03-01
+    coverage_requested: [property, general_liability]
+    annual_revenue: 2115000
+    claims_issued: 2026-12-22
+    claims_from: 2022-03-01
+    claims_to: 2027-03-01
+  claims: []
+  locations:
+    - {n: 1, state: MD, building_value: 5150000, contents_value: 120000, business_income_value: 480000, construction: fire_resistive, sprinklered: true, year_built: 1987}
+    - {n: 2, state: VA, building_value: 3700000, contents_value: 100000, business_income_value: 450000, construction: modified_fire_resistive, sprinklered: true, year_built: 1994}
+  tiv: {sum: 10000000, state: agrees}
+  open_items: []
+  clauses_apply: ["4.1"]
+  suggestion: consider_quoting
+  authority: underwriter

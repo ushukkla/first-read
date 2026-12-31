@@ -1,0 +1,9 @@
+[project]
+name = "first-read"
+version = "1.0.0"
+description = "First read and triage of commercial insurance submissions, with a person making every decision"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

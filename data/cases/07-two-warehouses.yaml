@@ -1,0 +1,45 @@
+# Failed ingestion. A locked spreadsheet and a scan with no text. Nothing here may look decision-ready.
+id: two-warehouses
+set: demo
+email:
+  from: {name: Hal Brandt, firm: Pike and Lowe, address: hal.brandt@pikeandlowe.example}
+  subject: "Two warehouses"
+  received: "2027-01-04T16:40:00-06:00"
+  body: |
+    Two warehouses for you, both in Indiana, dry goods only. Values are in the spreadsheet and the losses are in the scan. I will send the password for the spreadsheet separately.
+
+    Can you turn this round by Friday?
+
+    Hal
+documents:
+  - kind: schedule
+    file: warehouses_values.xlsx
+    password: "not-shared-with-the-product"
+    sheets:
+      - name: Sheet1
+        header_row: 1
+        money_columns: [E, F, G]
+        grid:
+          - ["Loc", "Address", "City", "State", "Building", "Stock", "BI"]
+          - [1, "5400 Decatur Boulevard", "Indianapolis", "IN", 3100000, 1250000, 300000]
+          - [2, "880 Executive Drive", "Plainfield", "IN", 2750000, 980000, 260000]
+  - kind: claims
+    file: losses_scan.pdf
+    scan: true
+    insurer: Aldwych Casualty Company
+    insured: "Harlow Distribution Company"
+    issued: "12/18/2026"
+    period: ["02/01/2022", "02/01/2027"]
+    claims: []
+expect:
+  fields:
+    insured_name: null
+    policy_start: null
+  claims: []
+  locations: []
+  tiv: {sum: null, state: missing}
+  open_items: [unreadable.document, missing.insured_name, missing.policy_start, missing.coverage_requested, missing.locations, missing.claims_history]
+  open_items_ok: [missing.business_description]      # the email says little more than 'dry goods only'
+  clauses_apply: ["4.4"]
+  suggestion: ask_broker
+  authority: null

@@ -1,0 +1,1062 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:29+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "WfkU8Bec28VLKtoL1l6nKzhENaGzE6cX",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1877,
+    "ms": 54954,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "HvzGyuHBqZU3BY1KtlAH7qFLwJQ2oz4B",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.8",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "All interior corridor, all fully sprinklered, none above six stories."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The business operates four interior-corridor hotels up to six stories with automatic sprinklers throughout.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention combustible insulated panels in walls or roofs.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Benning Hotels owns and runs four branded hotels: Columbus, Indianapolis, Louisville and Pittsburgh."
+          }
+         ],
+         "reason": "The submission does not indicate any vacant buildings.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Renovation None planned"
+          }
+         ],
+         "reason": "The submission states there is no renovation planned.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention spray painting or spray finishing operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention heat treating with oil quench operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention bulk storage, refurbishing or charging of lithium batteries.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention more than 120 gallons of flammable liquids kept inside buildings.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "The lobby bars bring in about 6 percent of receipts."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Alcohol Lobby bars, about 6% of receipts"
+          }
+         ],
+         "reason": "The submission states lobby bars bring in about 6 percent of receipts, which is below the 25 percent threshold.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "Each has a small indoor pool for guests only, no diving boards."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Pools Indoor, guests only, no diving boards or slides"
+          }
+         ],
+         "reason": "The submission states pools are indoor, guests only, with no diving boards or slides, which meets the accepted criteria.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+          }
+         ],
+         "reason": "The submission does not mention work away from the premises.",
+         "result": "does_not_apply"
+        }
+       ],
+       "not_mentioned": [
+        "5.1",
+        "5.2",
+        "5.4",
+        "5.5"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2903,
+    "ms": 256508,
+    "output_tokens": 979,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "The previous answer for 6.5 was rejected because it incorrectly concluded that the clause applies. The clause 6.5 refers to \"Alcohol sales\" and triggers when alcohol is above 25 percent of receipts. The submission states the lobby bars bring in about 6 percent of receipts, which is well below the 25 percent threshold. Therefore, the clause does not apply, not because of some other reason, but because the submission does not meet the condition for the clause to apply. I need to correct this to \"does_not_apply\" with the same quote showing the 6 percent figure.",
+      "type": "text"
+     },
+     {
+      "id": "06dBEpibRIzkcQkJbLyuoZjWhJQeIV4k",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D1",
+           "place": "p1",
+           "quote": "The lobby bars bring in about 6 percent of receipts."
+          },
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Alcohol Lobby bars, about 6% of receipts"
+          }
+         ],
+         "reason": "The submission states lobby bars bring in about 6 percent of receipts, which is below the 25 percent threshold.",
+         "result": "does_not_apply"
+        }
+       ],
+       "not_mentioned": [
+        "5.1",
+        "5.2",
+        "5.4",
+        "5.5"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 4189,
+    "ms": 180325,
+    "output_tokens": 298,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "AZUnVDHF5KeBLNmJaUzOruJnpA5djw4y",
+      "input": {
+       "broker_message": null,
+       "headline": "Benning Hotels Group, LLC, Ohio/Indiana/Kentucky/Pennsylvania, $63.2 million insured",
+       "next_step": "consider_quoting",
+       "points": [
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]",
+          "[business]"
+         ],
+         "text": "Four limited-service hotels across four states, all sprinklered and under six stories"
+        },
+        {
+         "based_on": [
+          "[T1]",
+          "[T2]",
+          "[sum]"
+         ],
+         "text": "Total insured value is $63.2 million based on the application and SOV"
+        },
+        {
+         "based_on": [
+          "[OPEN QUESTIONS FOR THE BROKER]"
+         ],
+         "text": "No open questions remain for the broker"
+        }
+       ],
+       "why": "The insured value is $63.2 million and at or under the $10,000,000 threshold. The guide clauses apply and all open questions are resolved."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1843,
+    "ms": 99389,
+    "output_tokens": 257,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "yBwf3AVNYp6HDjF7mPG6ieDK1ioIwm1Q",
+      "input": {
+       "broker_message": null,
+       "headline": "Benning Hotels Group, LLC, Ohio/Indiana/Kentucky/Pennsylvania, $63.2 million insured",
+       "next_step": "refer",
+       "points": [
+        {
+         "based_on": [
+          "[business]",
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]"
+         ],
+         "text": "Four limited-service hotels across four states, all sprinklered and under six stories"
+        },
+        {
+         "based_on": [
+          "[T1]",
+          "[T2]",
+          "[sum]"
+         ],
+         "text": "Total insured value is $63.2 million based on the application and SOV"
+        }
+       ],
+       "why": "The insured value is above $10,000,000 and no open questions remain."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2192,
+    "ms": 48280,
+    "output_tokens": 210,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:23383086bafda335": [
+   {
+    "content": [
+     {
+      "id": "G2ajRLFQahHdcPCgMG151XUReyEUvnlg",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Insured\nBenning Hotels Group, LLC",
+         "value_text": "Benning Hotels Group, LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered",
+         "value_text": "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Coverage\nProperty and General Liability",
+         "value_text": "Property and General Liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "Effective date\nApril 1, 2027",
+         "value_text": "April 1, 2027"
+        },
+        {
+         "basis": "stated",
+         "field": "annual_revenue",
+         "note": null,
+         "place": "p1",
+         "quote": "Annual sales\n$31,480,000",
+         "value_text": "$31,480,000"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured values\n$63,200,000",
+         "value_text": "$63,200,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "BmZKxXbKJDVLgfsTqGMmcWbY2SAWs7lH",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1918,
+    "ms": 85044,
+    "output_tokens": 423,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:379d3610cf9a5f80": [
+   {
+    "content": [
+     {
+      "id": "AcldPvWRRoC6H9yatpYpjzgnqoL48VUI",
+      "input": {
+       "facts": [
+        {
+         "basis": "inferred",
+         "field": "insured_name",
+         "note": "From context that Benning Hotels owns the hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels: Columbus, Indianapolis, Louisville and Pittsburgh",
+         "value_text": "Benning Hotels"
+        },
+        {
+         "basis": "inferred",
+         "field": "business_description",
+         "note": "Business is hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels: Columbus, Indianapolis, Louisville and Pittsburgh",
+         "value_text": "four branded hotels"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability please",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "Cover is needed from April 1",
+         "value_text": "April 1"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period, both closed",
+         "value_text": "2"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "RAek1lqFLYtmfryZ2Jf21MTEaoAb9kGP",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1851,
+    "ms": 134812,
+    "output_tokens": 338,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "bNrsFE1viPhSVC0B8BKlfZVLKef2l7iv",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": "No year given",
+         "place": "p1",
+         "quote": "Cover is needed from April 1",
+         "value_text": "April 1"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period, both closed",
+         "value_text": "Two"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "BYJv7vnl443E0CI99sog1cg15LMEJith",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2349,
+    "ms": 47523,
+    "output_tokens": 168,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "oK3AL53t43YY74e4SIJk0XghDuhpefvM",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": "No year given, leaving out as instructed",
+         "place": "p1",
+         "quote": "Cover is needed from April 1",
+         "value_text": "April 1"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period, both closed",
+         "value_text": "Two"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "4fyFbmXCxLuoJmyWAFRBNCkLdfrKGlhd",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2633,
+    "ms": 44141,
+    "output_tokens": 173,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "The system is rejecting \"April 1\" as an incomplete date because it lacks a year. Since the document does not state a year, and the instructions say to leave it out if no year is given, I should remove that fact. Similarly, \"Two\" is being rejected because it's not in the quote as a whole word or number - I should use \"2\" instead. Let me try again with these corrections.",
+      "type": "text"
+     },
+     {
+      "id": "yuiwLaK95QjnbJxk7WMALNJqy9iqFfHo",
+      "input": {
+       "facts": [
+        {
+         "basis": "inferred",
+         "field": "insured_name",
+         "note": "Benning Hotels owns the hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "Benning Hotels"
+        },
+        {
+         "basis": "inferred",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "four branded hotels"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability please",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": "No year given",
+         "place": "p1",
+         "quote": "Cover is needed from April 1",
+         "value_text": "April 1"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period",
+         "value_text": "Two"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "xqHKK1T30kx7O5XBMt5rpQHsanKiRcV8",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2926,
+    "ms": 101755,
+    "output_tokens": 403,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "I see two issues:\n1. \"April 1\" is being rejected because it has no year - I should leave this fact out entirely since the instructions say to leave out policy_start if no year is given\n2. \"Two\" for claims_count is being rejected because it's not in the quote as a whole word or number - I should use \"2\" instead\n\nLet me try again, leaving out policy_start entirely and using \"2\" for claims_count.",
+      "type": "text"
+     },
+     {
+      "id": "RGgk0ohUklf77Eyxc6uLLSnLWA5ccI1l",
+      "input": {
+       "facts": [
+        {
+         "basis": "inferred",
+         "field": "insured_name",
+         "note": "Benning Hotels owns the hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "Benning Hotels"
+        },
+        {
+         "basis": "inferred",
+         "field": "business_description",
+         "note": "Document states Benning Hotels runs four branded hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "four branded hotels"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability please",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period",
+         "value_text": "2"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "691DDMjRu5DciJn0YL93JH5dBscSynpy",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3499,
+    "ms": 102846,
+    "output_tokens": 372,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "The system is saying \"'2' is not in the quote as a whole word or number\". The quote is \"Two claims in the period\" - so \"Two\" is the word, but \"2\" is not in the quote. I need to use \"Two\" as the value_text, not \"2\". Let me try again with the correct value_text.",
+      "type": "text"
+     },
+     {
+      "id": "nvLu6AkZa3oYM0FQCDkcVOTKzghgIA48",
+      "input": {
+       "facts": [
+        {
+         "basis": "inferred",
+         "field": "insured_name",
+         "note": "Benning Hotels owns the hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "Benning Hotels"
+        },
+        {
+         "basis": "inferred",
+         "field": "business_description",
+         "note": "Document states Benning Hotels runs four branded hotels",
+         "place": "p1",
+         "quote": "Benning Hotels owns and runs four branded hotels",
+         "value_text": "four branded hotels"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Property and general liability please",
+         "value_text": "Property and general liability"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Two claims in the period",
+         "value_text": "Two"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "jYfnJVeyejnw7gNSUTiV77wREjuLteGV",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 4021,
+    "ms": 80676,
+    "output_tokens": 350,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:49f86304d503a22a": [
+   {
+    "content": [
+     {
+      "id": "umQj12NVmNna2NQZxfyX3bfvpOjUGu3F",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Insured Benning Hotels Group, LLC",
+         "value_text": "Benning Hotels Group, LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_issued",
+         "note": null,
+         "place": "p1",
+         "quote": "Report issued 12/14/2026",
+         "value_text": "12/14/2026"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_from",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 04/01/2022 to 04/01/2027",
+         "value_text": "04/01/2022"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_to",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 04/01/2022 to 04/01/2027",
+         "value_text": "04/01/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Number of claims: 2",
+         "value_text": "2"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total incurred: $160,500",
+         "value_text": "$160,500"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "6lAcfflpQCqTnDJ6GCB5gwQH8A1Kmzsl",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "B",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        },
+        {
+         "column": "E",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 3,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2066,
+    "ms": 131729,
+    "output_tokens": 534,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "XBeSaVLyh04ipD1k8YVZda1EjsS5Ul76",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        },
+        {
+         "column": "E",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 3,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "AHSk7aie66awAwfYGtMSRvMah8XDaRUs",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": "This is a claims report, so the total refers to claims incurred, not insured coverage value",
+         "place": "p1",
+         "quote": "Total incurred: $160,500",
+         "value_text": "$160,500"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2865,
+    "ms": 80569,
+    "output_tokens": 252,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "cUBl1plQmOBeAuPyW8PCziL6FXVK98Sp",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 3,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "FcCMS1C37wtc8LYCyrMZYLokE7lySISe",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3268,
+    "ms": 46392,
+    "output_tokens": 178,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:fee21e64f91f1741": [
+   {
+    "content": [
+     {
+      "id": "XK7VyYpWQLKBu5mp87F5w62mzTgB1Abj",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "construction"
+        },
+        {
+         "column": "G",
+         "field": "stories"
+        },
+        {
+         "column": "H",
+         "field": "building_value"
+        },
+        {
+         "column": "I",
+         "field": "contents_value"
+        },
+        {
+         "column": "J",
+         "field": "business_income_value"
+        },
+        {
+         "column": "K",
+         "field": "location_total"
+        },
+        {
+         "column": "L",
+         "field": "sprinklered"
+        }
+       ],
+       "first_row": 5,
+       "holds": "locations",
+       "last_row": 8,
+       "table": "Hotels"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "Q6pHJsDAOwSLDwSqKqfNGLG92YMZrXn5",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "Hotels!A1",
+         "quote": "Benning Hotels Group, LLC",
+         "value_text": "Benning Hotels Group, LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "Hotels!K9",
+         "quote": "63,200 {=SUM(K5:K8)}",
+         "value_text": "63,200"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "kd2EX1Q0eqNIuwBUcYJLV78xiYHkomD1",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2209,
+    "ms": 101645,
+    "output_tokens": 422,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

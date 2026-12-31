@@ -1,0 +1,69 @@
+# Held out. One blank and one "TBD" among the values. Neither is a zero.
+id: ashby
+set: held_out
+email:
+  from: {name: Denise Okafor, firm: Bellwether Risk Advisers, address: denise@bellwether-risk.example}
+  subject: "Ashby Home Stores, 2/15"
+  received: "2027-01-05T08:30:00-06:00"
+  body: |
+    Hi,
+
+    Ashby runs three home goods stores in Tennessee and Kentucky. They want property and GL from February 15, 2027. A couple of figures on the schedule are still being worked out by the client.
+
+    Denise Okafor
+documents:
+  - kind: application
+    file: Ashby_App.pdf
+    heading: Bellwether Risk Advisers
+    layout: stacked
+    sections:
+      - title: Section A
+        rows:
+          - [Legal name of insured, "Ashby Home Stores, Inc."]
+          - [Operations, "Three retail stores selling home goods and small furniture"]
+          - [Gross receipts, "$11,300,000"]
+      - title: Section B
+        rows:
+          - [Coverage parts, "Property / General Liability"]
+          - [Inception, "02/15/2027"]
+          - [TIV, "$6,270,000"]
+  - kind: schedule
+    file: Ashby_SOV.xlsx
+    sheets:
+      - name: Stores
+        header_row: 2
+        money_columns: [E, F, G, H]
+        grid:
+          - ["Ashby Home Stores, Inc. (client still confirming some figures)"]
+          - ["Store", "Address", "City", "ST", "Building", "Contents", "Business income", "Store total", "Year built", "Construction", "Sprinklered?"]
+          - [1, "2100 Gallatin Pike North", "Madison", "TN", 1650000, 780000, 260000, "=SUM(E3:G3)", 1992, "Masonry noncombustible", "Yes"]
+          - [2, "4960 Outer Loop", "Louisville", "KY", 1480000, "TBD", 240000, "=SUM(E4:G4)", 1986, "Joisted masonry", "Yes"]
+          - [3, "7600 Kingston Pike", "Knoxville", "TN", 1320000, 540000, null, "=SUM(E5:G5)", 1998, "Masonry noncombustible", "Yes"]
+          - ["Total", null, null, null, "=SUM(E3:E5)", "=SUM(F3:F5)", "=SUM(G3:G5)", "=SUM(H3:H5)"]
+  - kind: claims
+    file: Ashby_Loss_Run.pdf
+    insurer: Aldwych Casualty Company
+    insured: "Ashby Home Stores, Inc."
+    issued: "11/24/2026"
+    period: ["02/15/2022", "02/15/2027"]
+    claims:
+      - ["12/21/2023", "General liability", "Customer fall, parking lot, Madison", "Closed", 27500, 0]
+expect:
+  fields:
+    insured_name: "Ashby Home Stores, Inc."
+    policy_start: 2027-02-15
+    coverage_requested: [property, general_liability]
+    annual_revenue: 11300000
+    claims_issued: 2026-11-24
+    claims_from: 2022-02-15
+    claims_to: 2027-02-15
+  claims: [{date: 2023-12-21, amount: 27500}]
+  locations:
+    - {n: 1, state: TN, building_value: 1650000, contents_value: 780000, business_income_value: 260000, construction: masonry_noncombustible, sprinklered: true, year_built: 1992}
+    - {n: 2, state: KY, building_value: 1480000, contents_value: null, business_income_value: 240000, construction: joisted_masonry, sprinklered: true, year_built: 1986}
+    - {n: 3, state: TN, building_value: 1320000, contents_value: 540000, business_income_value: null, construction: masonry_noncombustible, sprinklered: true, year_built: 1998}
+  tiv: {sum: 6270000, state: incomplete}
+  open_items: [missing.contents_value, missing.business_income_value]
+  clauses_apply: ["4.2"]
+  suggestion: ask_broker
+  authority: underwriter

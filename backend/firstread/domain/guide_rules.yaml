@@ -1,0 +1,48 @@
+# The parts of the appetite guide that code checks. A person maintains this file and it goes through the
+# same approval as the guide. Startup refuses to run if it does not match the guide PDF it claims to encode.
+guide_version: "1.3"
+
+authority:                      # clauses 2.1 to 2.3, inclusive upper limits in whole dollars
+  underwriter: 10000000
+  senior_underwriter: 50000000
+
+states:                         # clauses 3.1 and 3.2. Anything else is 3.3.
+  accepted: [CT, DE, IL, IN, IA, KY, ME, MD, MA, MI, MN, MO, NH, NJ, NY, OH, PA, RI, TN, VT, VA, WV, WI]
+  refer: [AL, AR, CO, GA, KS, MS, NE, NC, OK, SC, TX]
+
+frame_building_limit: 2500000        # 5.2
+unsprinklered_building_limit: 5000000  # 5.4
+oldest_year_built: 1960              # 5.5
+hotel: {accepted_clause: "4.8", refer_clause: "4.9", max_stories: 6}
+
+claims_history_years: 5              # 7.1
+claims_history_max_age_days: 90      # 7.1
+claims_count_to_refer: 3             # 7.2
+large_claim_above: 250000            # 7.3
+
+industry_section: 4                  # an agent must place the business in at least one clause here
+catch_all_clause: "4.15"             # only for a business that no other clause in that section fits
+
+# Clauses that need judgement. An agent must answer every one of these, with evidence.
+judgement_clauses: ["5.3", "5.6", "5.7", "6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7"]
+
+# Amounts that some of those clauses turn on. An agent finds the passage, code compares the number in it.
+amounts:
+  "5.6": {above: 30, unit: percent, other_ways: true}    # a building due to become vacant also counts
+  "6.4": {above: 120, unit: gallons}
+  "6.5": {above: 25, unit: percent}
+  "6.7": {above: 10, unit: percent}
+
+# A deliberately dumb second reader. If one of these patterns appears in a document, "not mentioned" is
+# not an acceptable answer for that clause: someone has to quote the passage and say why it does or does not apply.
+word_list:
+  "5.3": ["\\beps\\b", "polystyrene", "polyurethane", "insulated (?:metal )?panels?"]
+  "5.6": ["vacant", "vacanc", "unoccupied", "(?:been|standing|sits|is) empty", "moved out"]
+  "5.7": ["renovat", "refurbish", "\\brefit", "remodel", "under construction", "building work", "back to the frame"]
+  "6.1": ["paint booth", "\\bspray", "powder.?coat", "paint(?:ing|s) (?:line|parts)"]
+  "6.2": ["heat.?treat", "\\bquench"]
+  "6.3": ["lithium", "\\bbatter(?:y|ies)\\b"]
+  "6.4": ["solvent", "flammable", "\\bgallons?\\b"]
+  "6.5": ["alcohol", "liquor", "\\bbars?\\b", "\\bbeer\\b", "\\bwine\\b"]
+  "6.6": ["\\bpools?\\b", "diving board"]
+  "6.7": ["installation", "off-site", "contracting", "customers' premises", "away from premises"]

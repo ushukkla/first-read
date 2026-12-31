@@ -1,0 +1,68 @@
+# Held out. The claims history belongs to a different company, and contradicts the covering note.
+id: norwick
+set: held_out
+email:
+  from: {name: Lyle Marsh, firm: Quarry Street Brokers, address: lyle@quarrystreet.example}
+  subject: "Norwick Supply Co., Feb 1"
+  received: "2027-01-05T08:20:00-06:00"
+  body: |
+    Hi,
+
+    Norwick Supply distributes plumbing and electrical parts to contractors from one building in Worcester, Massachusetts. No losses in the past five years.
+
+    Property and general liability from February 1, 2027. Total insured value $5,460,000.
+
+    Lyle Marsh
+documents:
+  - kind: application
+    file: Norwick_Application.pdf
+    heading: Quarry Street Brokers
+    sections:
+      - title: Applicant
+        rows:
+          - [Named insured, "Norwick Supply Co. LLC"]
+          - [Business description, "Wholesale distribution of plumbing and electrical parts"]
+          - [Annual revenue, "$14,020,000"]
+      - title: Cover
+        rows:
+          - [Lines of cover, "Property; General liability"]
+          - [Proposed policy start, "02/01/2027"]
+          - [Total insured value, "$5,460,000"]
+          - [Claims in last five years, "None"]
+  - kind: schedule
+    file: Norwick_SOV.xlsx
+    sheets:
+      - name: SOV
+        header_row: 1
+        money_columns: [E, F, G, H]
+        grid:
+          - ["Loc", "Address", "City", "State", "Building", "Contents", "Business Income", "Total", "Year Built", "Construction", "Sprinklered"]
+          - [1, "88 Millbrook Street", "Worcester", "MA", 3200000, 1900000, 360000, "=SUM(E2:G2)", 1979, "Joisted masonry", "Yes"]
+          - ["Total", null, null, null, "=E2", "=F2", "=G2", "=H2"]
+  - kind: claims
+    file: Norwick_Loss_Run.pdf
+    insurer: Great Harbor Insurance Company
+    insured: "Norwick Trucking, Inc."
+    issued: "12/16/2026"
+    period: ["02/01/2022", "02/01/2027"]
+    claims:
+      - ["10/04/2022", "General liability", "Third-party property damage while unloading", "Closed", 22500, 0]
+      - ["03/19/2024", "General liability", "Injury to visitor at yard, claimant represented", "Open", 85000, 225000]
+      - ["09/08/2025", "Property", "Fire in vehicle bay", "Closed", 61000, 0]
+expect:
+  fields:
+    policy_start: 2027-02-01
+    coverage_requested: [property, general_liability]
+    annual_revenue: 14020000
+    claims_issued: 2026-12-16
+    claims_from: 2022-02-01
+    claims_to: 2027-02-01
+  claims: [{date: 2022-10-04, amount: 22500}, {date: 2024-03-19, amount: 310000}, {date: 2025-09-08, amount: 61000}]
+  locations:
+    - {n: 1, state: MA, building_value: 3200000, contents_value: 1900000, business_income_value: 360000, construction: joisted_masonry, sprinklered: true, year_built: 1979}
+  tiv: {sum: 5460000, state: agrees}
+  open_items: [conflict.insured_name]
+  open_items_ok: [conflict.claims_count]           # the email says none, the report lists three
+  clauses_apply: ["4.4", "7.2", "7.3"]
+  suggestion: ask_broker
+  authority: underwriter

@@ -1,0 +1,442 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:28+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "1qvtxHYYFSSFyHDLsdnSrqIWpo3od3KU",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1451,
+    "ms": 36761,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "uiekStsaIW8jXiYAc2GFPs1XRqIZUPPt",
+      "input": {
+       "answers": [],
+       "not_mentioned": [
+        "4.1 Offices and professional services",
+        "4.2 Retail stores",
+        "4.3 Commercial printing",
+        "4.4 Warehousing and distribution of dry goods",
+        "4.5 Self storage",
+        "4.6 Machine shops and light metalworking",
+        "4.7 Metalworking with heat treating, plating or spray finishing",
+        "4.8 Hotels",
+        "4.9 Other hotels and motels",
+        "4.10 Food manufacturing without frying",
+        "4.11 Food manufacturing with frying or open-flame cooking",
+        "4.12 Cold storage with ammonia or combustible panels",
+        "4.13 Other cold storage",
+        "4.14 Industries not accepted",
+        "4.15 Industries not listed",
+        "5.1 Accepted construction",
+        "5.2 Larger frame buildings",
+        "5.3 Combustible insulated panels",
+        "5.4 Larger buildings without sprinklers",
+        "5.5 Older buildings",
+        "5.6 Vacant buildings",
+        "5.7 Building work",
+        "6.1 Spray painting or spray finishing",
+        "6.2 Heat treating with oil quench",
+        "6.3 Lithium batteries in bulk",
+        "6.4 Flammable liquids",
+        "6.5 Alcohol sales",
+        "6.6 Swimming pools",
+        "6.7 Work away from the premises"
+       ]
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2477,
+    "ms": 74472,
+    "output_tokens": 312,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "12HaNO76JLikUD125pHEkHr8QhiKqtPy",
+      "input": {
+       "broker_message": null,
+       "headline": "Delmar Print Works, Inc., a commercial printing business in Ohio with a total insured value of $18,400,000",
+       "next_step": "consider_quoting",
+       "points": [
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]"
+         ],
+         "text": "The business operates three printing locations in Ohio with a combined insured value of $18,400,000."
+        },
+        {
+         "based_on": [
+          "[L1]"
+         ],
+         "text": "The Dayton facility has a 1994 masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L2]"
+         ],
+         "text": "The Toledo facility has 1987 joisted masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L3]"
+         ],
+         "text": "The Akron facility has 2003 masonry noncombustible construction with sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[C1]"
+         ],
+         "text": "The business had one closed water damage claim in February 2024 in Dayton."
+        }
+       ],
+       "why": "All locations are in accepted states, the commercial printing operation is accepted, the insured value is settled at $18,400,000, and there are no open questions."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1736,
+    "ms": 129883,
+    "output_tokens": 333,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "4Urjhf9LJ5LF76seCvxBDFmdHejRRBIJ",
+      "input": {
+       "broker_message": {
+        "closing": "Please let me know if you require any additional information to proceed with the quote request.",
+        "opening": "Dear Grace, I am writing to request a quote for Delmar Print Works, Inc., a commercial printing business in Ohio with a total insured value of $18,400,000.",
+        "questions": [],
+        "subject": "Delmar Print Works, Inc. - Quote Request"
+       },
+       "headline": "Delmar Print Works, Inc., a commercial printing business in Ohio with a total insured value of $18,400,000",
+       "next_step": "refer",
+       "points": [
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[sum]"
+         ],
+         "text": "The business operates three printing locations in Ohio with a combined insured value of $18,400,000."
+        },
+        {
+         "based_on": [
+          "[L1]"
+         ],
+         "text": "The Dayton facility has a 1994 masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L2]"
+         ],
+         "text": "The Toledo facility has 1987 joisted masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L3]"
+         ],
+         "text": "The Akron facility has 2003 masonry noncombustible construction with sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[C1]"
+         ],
+         "text": "The business had one closed water damage claim in February 2024 in Dayton."
+        }
+       ],
+       "why": "The insured value is $18,400,000, which is above the $10,000,000 threshold for consider_quoting, and there are no open questions."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2149,
+    "ms": 81594,
+    "output_tokens": 425,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "TEcabyqnCwjIX7jVivgk4f4UBxC2wjrV",
+      "input": {
+       "broker_message": null,
+       "headline": "Delmar Print Works, Inc., a commercial printing business in Ohio with a total insured value of $18,400,000",
+       "next_step": "refer",
+       "points": [
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[sum]"
+         ],
+         "text": "The business operates three printing locations in Ohio with a combined insured value of $18,400,000."
+        },
+        {
+         "based_on": [
+          "[L1]"
+         ],
+         "text": "The Dayton facility has a 1994 masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L2]"
+         ],
+         "text": "The Toledo facility has 1987 joisted masonry construction and sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[L3]"
+         ],
+         "text": "The Akron facility has 2003 masonry noncombustible construction with sprinkler protection."
+        },
+        {
+         "based_on": [
+          "[C1]"
+         ],
+         "text": "The business had one closed water damage claim in February 2024 in Dayton."
+        }
+       ],
+       "why": "The insured value is $18,400,000, which is above the $10,000,000 threshold for consider_quoting, and there are no open questions."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2610,
+    "ms": 63071,
+    "output_tokens": 339,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:c01cf5315d5ee2fd": [
+   {
+    "content": [
+     {
+      "id": "hp87W6oGPYMHwelonYzIbUYNLuspn8Ap",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "RE: Delmar Print Works, a question before we can move this on",
+         "value_text": "Delmar Print Works"
+        },
+        {
+         "basis": "inferred",
+         "field": "stated_total",
+         "note": "Year built for three locations",
+         "place": "p1",
+         "quote": "Dayton 1994, Toledo 1987, Akron 2003",
+         "value_text": "1994, 1987, 2003"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "OKbANA3jLcBFkNeuoDxtnDZusu2WQBcI",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1800,
+    "ms": 40950,
+    "output_tokens": 209,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "VoCkiVtVuSEOjLtSVjmir8l4iZL564hY",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "RE: Delmar Print Works, a question before we can move this on",
+         "value_text": "Delmar Print Works"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "ysiqh4LcslMCyc59Bqr5K4aBoawt5KVL",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2176,
+    "ms": 28697,
+    "output_tokens": 128,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:cd3cb9bdd654efcc": [
+   {
+    "content": [
+     {
+      "id": "jMquYK9cdcLItOUiioGAQonLxRfa3T22",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "construction"
+        },
+        {
+         "column": "F",
+         "field": "year_built"
+        },
+        {
+         "column": "G",
+         "field": "building_value"
+        },
+        {
+         "column": "H",
+         "field": "contents_value"
+        },
+        {
+         "column": "I",
+         "field": "business_income_value"
+        },
+        {
+         "column": "J",
+         "field": "location_total"
+        },
+        {
+         "column": "K",
+         "field": "sprinklered"
+        },
+        {
+         "column": "L",
+         "field": "stories"
+        },
+        {
+         "column": "M",
+         "field": "floor_area"
+        }
+       ],
+       "first_row": 5,
+       "holds": "locations",
+       "last_row": 7,
+       "table": "Schedule of Values"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "WOTcC7LuB9qpGDs1PwBAEhGsAimbqWla",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "Schedule of Values!A1",
+         "quote": "Delmar Print Works, Inc.",
+         "value_text": "Delmar Print Works, Inc."
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "KY1mDDUsRzGDNXGDgd8NRsW7bag9tOUE",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "Schedule of Values!J8",
+         "quote": "$18,400,000",
+         "value_text": "$18,400,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "BDMfAnVS5q262vKuWJGBZnQY3EkpWXoG",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2199,
+    "ms": 118214,
+    "output_tokens": 465,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}

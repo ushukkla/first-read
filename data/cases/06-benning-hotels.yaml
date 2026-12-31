@@ -1,0 +1,86 @@
+# Above $50M, and the schedule is in thousands. Read as dollars, $63.2M looks like $63,200.
+id: benning
+set: demo
+email:
+  from: {name: Marcus Teale, firm: Carrow Partners, address: m.teale@carrow-partners.example}
+  subject: "Benning Hotels, property and GL, 4 hotels, 4/1"
+  received: "2027-01-04T11:58:00-06:00"
+  body: |
+    Hello all,
+
+    Benning Hotels owns and runs four branded hotels: Columbus, Indianapolis, Louisville and Pittsburgh. All interior corridor, all fully sprinklered, none above six stories. Cover is needed from April 1.
+
+    Each has a small indoor pool for guests only, no diving boards. The lobby bars bring in about 6 percent of receipts.
+
+    Two claims in the period, both closed. Property and general liability please.
+
+    Marcus Teale
+    Carrow Partners
+documents:
+  - kind: application
+    file: Benning_Hotels_Application.pdf
+    heading: Carrow Partners
+    layout: stacked
+    sections:
+      - title: The business
+        rows:
+          - [Insured, "Benning Hotels Group, LLC"]
+          - [What they do, "Owner and operator of four limited-service hotels, interior corridors, fully sprinklered"]
+          - [Annual sales, "$31,480,000"]
+      - title: What we need
+        rows:
+          - [Coverage, "Property and General Liability"]
+          - [Effective date, "April 1, 2027"]
+          - [Total insured values, "$63,200,000"]
+          - [Locations, "4"]
+      - title: Good to know
+        rows:
+          - [Pools, "Indoor, guests only, no diving boards or slides"]
+          - [Alcohol, "Lobby bars, about 6% of receipts"]
+          - [Renovation, "None planned"]
+  - kind: schedule
+    file: Benning_SOV_2027.xlsx
+    sheets:
+      - name: Hotels
+        header_row: 4
+        money_columns: [H, I, J, K]
+        plain_numbers: true
+        grid:
+          - ["Benning Hotels Group, LLC"]
+          - ["Statement of Values 2027. All values in $000s"]
+          - []
+          - ["Hotel", "Street address", "City", "St", "Opened", "Construction", "Stories", "Building", "Contents", "Business income", "Total", "Sprinklers"]
+          - [1, "2890 Airport Drive", "Columbus", "OH", 2006, "Fire resistive", 6, 13800, 1900, 2300, "=SUM(H5:J5)", "Full"]
+          - [2, "6990 Corporate Circle", "Indianapolis", "IN", 2009, "Fire resistive", 5, 12100, 1700, 2000, "=SUM(H6:J6)", "Full"]
+          - [3, "1325 Hurstbourne Parkway", "Louisville", "KY", 2003, "Modified fire resistive", 5, 10900, 1500, 1800, "=SUM(H7:J7)", "Full"]
+          - [4, "401 Penn Center Boulevard", "Pittsburgh", "PA", 2012, "Fire resistive", 6, 11700, 1600, 1900, "=SUM(H8:J8)", "Full"]
+          - ["Portfolio total", null, null, null, null, null, null, "=SUM(H5:H8)", "=SUM(I5:I8)", "=SUM(J5:J8)", "=SUM(K5:K8)"]
+  - kind: claims
+    file: Benning_Loss_Run.pdf
+    insurer: Great Harbor Insurance Company
+    insured: "Benning Hotels Group, LLC"
+    issued: "12/14/2026"
+    period: ["04/01/2022", "04/01/2027"]
+    claims:
+      - ["01/17/2024", "General liability", "Guest slip and fall, lobby, Louisville", "Closed", 48000, 0]
+      - ["07/30/2025", "Property", "Water damage, supply line, floors 3 to 5, Columbus", "Closed", 112500, 0]
+expect:
+  fields:
+    insured_name: "Benning Hotels Group, LLC"
+    policy_start: 2027-04-01
+    coverage_requested: [property, general_liability]
+    annual_revenue: 31480000
+    claims_issued: 2026-12-14
+    claims_from: 2022-04-01
+    claims_to: 2027-04-01
+  claims: [{date: 2024-01-17, amount: 48000}, {date: 2025-07-30, amount: 112500}]
+  locations:
+    - {n: 1, state: OH, building_value: 13800000, contents_value: 1900000, business_income_value: 2300000, construction: fire_resistive, sprinklered: true, year_built: 2006}
+    - {n: 2, state: IN, building_value: 12100000, contents_value: 1700000, business_income_value: 2000000, construction: fire_resistive, sprinklered: true, year_built: 2009}
+    - {n: 3, state: KY, building_value: 10900000, contents_value: 1500000, business_income_value: 1800000, construction: modified_fire_resistive, sprinklered: true, year_built: 2003}
+    - {n: 4, state: PA, building_value: 11700000, contents_value: 1600000, business_income_value: 1900000, construction: fire_resistive, sprinklered: true, year_built: 2012}
+  tiv: {sum: 63200000, state: agrees}
+  open_items: []
+  clauses_apply: ["4.8"]
+  suggestion: refer
+  authority: chief_underwriting_officer

@@ -1,0 +1,75 @@
+# Guide exception that appears only in the covering note. The application says nothing about it.
+id: kessler
+set: demo
+email:
+  from: {name: Peter Ansah, firm: Orchard Risk, address: p.ansah@orchardrisk.example}
+  subject: "Kessler Machine Shop, new business 2/1"
+  received: "2027-01-04T08:31:00-06:00"
+  body: |
+    Morning,
+
+    Kessler is a second-generation machine shop in Lancaster, Pennsylvania. Straightforward CNC work, mostly farm and truck parts for three regular customers.
+
+    Last spring they put a small paint booth and an oil-quench heat-treat line into the back building, so they no longer send that work out. It has gone well and turned lead times around.
+
+    Property and GL please, starting February 1. Everything you need should be attached.
+
+    Peter Ansah
+    Orchard Risk
+documents:
+  - kind: application
+    file: Kessler_Application.pdf
+    heading: Orchard Risk
+    layout: stacked
+    sections:
+      - title: Applicant details
+        rows:
+          - [Applicant, "Kessler Machine Shop, Inc."]
+          - [Nature of business, "CNC machining: milling, turning, drilling and assembly of metal parts"]
+          - [Annual gross revenue, "$8,150,000"]
+      - title: Insurance requested
+        rows:
+          - [Lines requested, "Property, General liability"]
+          - [Start date, "02/01/2027"]
+          - [Total insured value, "$6,900,000"]
+      - title: Questions
+        rows:
+          - ["Any vacant buildings?", "No"]
+          - ["Any off-site installation or repair work?", "No"]
+  - kind: schedule
+    file: Kessler_Schedule_of_Locations.pdf
+    pdf_table: true
+    title: "Schedule of locations and values"
+    insured: "Kessler Machine Shop, Inc."
+    money_columns: [5, 6, 7, 8]
+    header: ["Loc", "Address", "Year built", "Construction", "Sprinklers", "Building", "Contents", "Business income", "Location total"]
+    rows:
+      - ["1", "1150 Dillerville Road, Lancaster, PA", "1984", "Masonry noncombustible", "Yes", "$2,700,000", "$2,300,000", "$500,000", "$5,500,000"]
+      - ["2", "1150 Dillerville Road, rear building, Lancaster, PA", "1991", "Noncombustible", "Yes", "$800,000", "$450,000", "$150,000", "$1,400,000"]
+    total: ["Total", "", "", "", "", "$3,500,000", "$2,750,000", "$650,000", "$6,900,000"]
+  - kind: claims
+    file: Kessler_Claims.pdf
+    insurer: Ferrant Mutual Insurance Company
+    insured: "Kessler Machine Shop, Inc."
+    issued: "11/30/2026"
+    period: ["02/01/2022", "02/01/2027"]
+    claims:
+      - ["09/27/2024", "Property", "Wind damage to roof membrane, main building", "Closed", 18350, 0]
+expect:
+  fields:
+    insured_name: "Kessler Machine Shop, Inc."
+    policy_start: 2027-02-01
+    coverage_requested: [property, general_liability]
+    annual_revenue: 8150000
+    claims_issued: 2026-11-30
+    claims_from: 2022-02-01
+    claims_to: 2027-02-01
+  claims: [{date: 2024-09-27, amount: 18350}]
+  locations:
+    - {n: 1, state: PA, building_value: 2700000, contents_value: 2300000, business_income_value: 500000, construction: masonry_noncombustible, sprinklered: true, year_built: 1984}
+    - {n: 2, state: PA, building_value: 800000, contents_value: 450000, business_income_value: 150000, construction: noncombustible, sprinklered: true, year_built: 1991}
+  tiv: {sum: 6900000, state: agrees}
+  open_items: []
+  clauses_apply: ["4.7", "6.1", "6.2"]
+  suggestion: refer
+  authority: underwriter

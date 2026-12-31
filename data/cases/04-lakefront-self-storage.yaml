@@ -1,0 +1,118 @@
+# Conflicting insured value. The two figures sit on either side of the $10M authority line.
+id: lakefront
+set: demo
+email:
+  from: {name: Joan Abery, firm: Westmere Insurance, address: joan@westmere-insurance.example}
+  subject: "Lakefront Self Storage, renewal shopping, Feb 15"
+  received: "2026-12-31T09:05:00-06:00"
+  body: |
+    Hi there,
+
+    Lakefront Self Storage is a family business with drive-up storage along Lake Erie. Four long-standing sites plus the Dunkirk, New York property they bought in October. TIV is about $9.6M.
+
+    Looking for property and GL from February 15. No one lives on any of the sites. Two small break-ins in five years, that is all.
+
+    Happy to answer questions.
+
+    Joan Abery
+    Westmere Insurance
+documents:
+  - kind: application
+    file: Lakefront_Application.pdf
+    heading: Westmere Insurance
+    sections:
+      - title: Insured
+        rows:
+          - [Named insured, "Lakefront Self Storage LLC"]
+          - [Description of operations, "Drive-up and climate-controlled self storage. No residential units"]
+          - [Gross annual revenue, "$2,940,000"]
+      - title: Policy
+        rows:
+          - [Coverages, "Property, General liability"]
+          - [Requested effective date, "02/15/2027"]
+          - [Total insured value (all locations), "$9,600,000"]
+      - title: Other information
+        rows:
+          - [Vacant buildings, "None"]
+          - [Renovation or construction, "None"]
+  - kind: schedule
+    file: Lakefront_SOV_2027.xlsx
+    sheets:
+      - name: SOV
+        header_row: 5
+        money_columns: [H, I, J, K]
+        grid:
+          - ["LAKEFRONT SELF STORAGE LLC"]
+          - ["Statement of Values"]
+          - ["Prepared by Westmere Insurance"]
+          - []
+          - ["Premises", "Address", "City", "State", "Yr Built", "Construction", "Sprinklered", "Building Limit", "Business Personal Property", "Business Income", "TIV"]
+          - [1, "4412 Venice Road", "Sandusky", "OH", 1996, "Noncombustible", "No", 2150000, 60000, 240000, "=SUM(H6:J6)"]
+          - [2, "1650 Colorado Avenue", "Lorain", "OH", 2001, "Noncombustible", "No", 1980000, 45000, 205000, "=SUM(H7:J7)"]
+          - [3, "3021 Lake Avenue", "Ashtabula", "OH", 1989, "Joisted masonry", "No", 1740000, 40000, 180000, "=SUM(H8:J8)"]
+          - [4, "2208 West 12th Street", "Erie", "PA", 2008, "Noncombustible", "Yes", 2610000, 70000, 280000, "=SUM(H9:J9)"]
+          - [5, "77 Brigham Road", "Dunkirk", "NY", 1992, "Noncombustible", "No", 1130000, 35000, 135000, "=SUM(H10:J10)"]
+          - ["TOTAL", null, null, null, null, null, null, "=SUM(H6:H9)", "=SUM(I6:I9)", "=SUM(J6:J9)", "=SUM(K6:K9)"]
+  - kind: claims
+    file: Lakefront_Loss_Run.pdf
+    insurer: Great Harbor Insurance Company
+    insured: "Lakefront Self Storage LLC"
+    issued: "12/10/2026"
+    period: ["02/15/2022", "02/15/2027"]
+    claims:
+      - ["08/19/2023", "Property", "Break-in, lock and door damage, Lorain", "Closed", 6200, 0]
+      - ["11/02/2025", "Property", "Break-in, office contents, Sandusky", "Closed", 9850, 0]
+reply:
+  subject: "RE: Lakefront Self Storage, which insured value is right?"
+  body: |
+    Good catch. Dunkirk should be covered from day one, so the correct total insured value is $10,900,000. The $9.6M was last year's figure and I carried it over.
+
+    I have fixed the total on the schedule and attached it again. The location values themselves were right.
+
+    Joan
+  documents:
+    - kind: schedule
+      file: Lakefront_SOV_2027.xlsx
+      sheets:
+        - name: SOV
+          header_row: 5
+          money_columns: [H, I, J, K]
+          grid:
+            - ["LAKEFRONT SELF STORAGE LLC"]
+            - ["Statement of Values, corrected 01/05/2027"]
+            - ["Prepared by Westmere Insurance"]
+            - []
+            - ["Premises", "Address", "City", "State", "Yr Built", "Construction", "Sprinklered", "Building Limit", "Business Personal Property", "Business Income", "TIV"]
+            - [1, "4412 Venice Road", "Sandusky", "OH", 1996, "Noncombustible", "No", 2150000, 60000, 240000, "=SUM(H6:J6)"]
+            - [2, "1650 Colorado Avenue", "Lorain", "OH", 2001, "Noncombustible", "No", 1980000, 45000, 205000, "=SUM(H7:J7)"]
+            - [3, "3021 Lake Avenue", "Ashtabula", "OH", 1989, "Joisted masonry", "No", 1740000, 40000, 180000, "=SUM(H8:J8)"]
+            - [4, "2208 West 12th Street", "Erie", "PA", 2008, "Noncombustible", "Yes", 2610000, 70000, 280000, "=SUM(H9:J9)"]
+            - [5, "77 Brigham Road", "Dunkirk", "NY", 1992, "Noncombustible", "No", 1130000, 35000, 135000, "=SUM(H10:J10)"]
+            - ["TOTAL", null, null, null, null, null, null, "=SUM(H6:H10)", "=SUM(I6:I10)", "=SUM(J6:J10)", "=SUM(K6:K10)"]
+expect:
+  fields:
+    insured_name: "Lakefront Self Storage LLC"
+    policy_start: 2027-02-15
+    coverage_requested: [property, general_liability]
+    annual_revenue: 2940000
+    claims_issued: 2026-12-10
+    claims_from: 2022-02-15
+    claims_to: 2027-02-15
+  claims: [{date: 2023-08-19, amount: 6200}, {date: 2025-11-02, amount: 9850}]
+  locations:
+    - {n: 1, state: OH, building_value: 2150000, contents_value: 60000, business_income_value: 240000, construction: noncombustible, sprinklered: false, year_built: 1996}
+    - {n: 2, state: OH, building_value: 1980000, contents_value: 45000, business_income_value: 205000, construction: noncombustible, sprinklered: false, year_built: 2001}
+    - {n: 3, state: OH, building_value: 1740000, contents_value: 40000, business_income_value: 180000, construction: joisted_masonry, sprinklered: false, year_built: 1989}
+    - {n: 4, state: PA, building_value: 2610000, contents_value: 70000, business_income_value: 280000, construction: noncombustible, sprinklered: true, year_built: 2008}
+    - {n: 5, state: NY, building_value: 1130000, contents_value: 35000, business_income_value: 135000, construction: noncombustible, sprinklered: false, year_built: 1992}
+  tiv: {sum: 10900000, state: conflict}
+  open_items: [tiv.conflict]
+  clauses_apply: ["4.5"]
+  suggestion: ask_broker
+  authority: senior_underwriter
+  after_reply:            # once a person has recorded the broker's answer
+    broker_answer: {field: stated_total, value: "$10,900,000", quote: "the correct total insured value is $10,900,000"}
+    tiv: {sum: 10900000, state: confirmed}
+    open_items: []
+    suggestion: refer
+    authority: senior_underwriter

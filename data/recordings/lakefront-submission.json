@@ -1,0 +1,832 @@
+{
+ "model": "qwen3.5-4b-q4",
+ "recorded_at": "2026-12-30T21:30:29+00:00",
+ "release": "R-865EAE18",
+ "guide_version": "1.3",
+ "conversations": {
+  "guide": [
+   {
+    "content": [
+     {
+      "id": "X9OFMfAXZ1FUfV2XhJAS3J9b4vNdtL83",
+      "input": {
+       "sections": [
+        4,
+        5,
+        6
+       ]
+      },
+      "name": "open_sections",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1810,
+    "ms": 47518,
+    "output_tokens": 36,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "1awjkwl3QzpLGjlavQPwAlEManCoMNoD",
+      "input": {
+       "answers": [
+        {
+         "clause_id": "4.5",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Description of operations Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The business operates drive-up and climate-controlled self storage with no residential units on site.",
+         "result": "applies"
+        },
+        {
+         "clause_id": "5.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention combustible insulated panels, and self storage is generally not constructed with them.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.6",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Vacant buildings None"
+          }
+         ],
+         "reason": "The submission states there are no vacant buildings.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "5.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Renovation or construction None"
+          }
+         ],
+         "reason": "The submission states there is no renovation or construction.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.1",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any spray painting or spray finishing operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.2",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any heat treating with oil quench operations.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.3",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any bulk storage, refurbishing or charging of lithium batteries.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.4",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any flammable liquids in quantities over 120 gallons.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.5",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any alcohol sales.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.6",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any swimming pools.",
+         "result": "does_not_apply"
+        },
+        {
+         "clause_id": "6.7",
+         "evidence": [
+          {
+           "document": "D2",
+           "place": "p1",
+           "quote": "Drive-up and climate-controlled self storage. No residential units"
+          }
+         ],
+         "reason": "The submission does not mention any work away from the premises.",
+         "result": "does_not_apply"
+        }
+       ],
+       "not_mentioned": []
+      },
+      "name": "record_answers",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2836,
+    "ms": 169523,
+    "output_tokens": 796,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "packet": [
+   {
+    "content": [
+     {
+      "id": "G8virdpKZ5cghzapt1wuuaDkH1U3gh8J",
+      "input": {
+       "broker_message": {
+        "closing": "We appreciate your help in getting this resolved.",
+        "opening": "Hi Joan, we need clarification on the insured value for Lakefront Self Storage LLC.",
+        "questions": [
+         {
+          "item": "tiv.conflict",
+          "text": "The five locations on the schedule add up to $10,900,000, but the covering email, Lakefront_Application.pdf and Lakefront_SOV_2027.xlsx state $9,600,000. The schedule's own total (cell K11) adds rows 6 to 9 and leaves out row 10 (Dunkirk). Which total is correct?"
+         },
+         {
+          "item": "missing.year_built",
+          "text": "What is the year built for each of the five locations?"
+         }
+        ],
+        "subject": "Insured value conflict for Lakefront Self Storage LLC"
+       },
+       "headline": "Lakefront Self Storage LLC, Sandusky OH, $10.9M insured value",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "[business]",
+          "[4.5]"
+         ],
+         "text": "Drive-up and climate-controlled self storage, no residential units"
+        },
+        {
+         "based_on": [
+          "[revenue]",
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]",
+          "[L5]"
+         ],
+         "text": "Annual revenue $2.94M across five locations in OH and PA"
+        },
+        {
+         "based_on": [
+          "[C1]",
+          "[C2]"
+         ],
+         "text": "Claims history shows two closed incidents with no open claims"
+        },
+        {
+         "based_on": [
+          "[sum]",
+          "[T1]",
+          "[T2]",
+          "[T3]"
+         ],
+         "text": "Insured value is not settled: locations total $10.9M but documents state $9.6M"
+        },
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]",
+          "[L5]"
+         ],
+         "text": "Four of five locations lack sprinklers; Erie has sprinklers"
+        }
+       ],
+       "why": "The insured value is not settled. Three documents disagree with the sum of the location values, and the schedule's own total excludes the Dunkirk location."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2147,
+    "ms": 130637,
+    "output_tokens": 513,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "MTykh29fI8fWqazubglfp9nYfcixnLsw",
+      "input": {
+       "broker_message": {
+        "closing": "We appreciate your help in getting this resolved.",
+        "opening": "Hi Joan, we need clarification on the insured value for Lakefront Self Storage LLC.",
+        "questions": [
+         {
+          "item": "tiv.conflict",
+          "text": "The five locations on the schedule add up to $10,900,000, but the covering email, Lakefront_Application.pdf and Lakefront_SOV_2027.xlsx state $9,600,000. The schedule's own total (cell K11) adds rows 6 to 9 and leaves out row 10 (Dunkirk). Which total is correct?"
+         }
+        ],
+        "subject": "Insured value conflict for Lakefront Self Storage LLC"
+       },
+       "headline": "Lakefront Self Storage LLC, Sandusky OH, insured value not settled",
+       "next_step": "ask_broker",
+       "points": [
+        {
+         "based_on": [
+          "[business]",
+          "[4.5]"
+         ],
+         "text": "Drive-up and climate-controlled self storage, no residential units"
+        },
+        {
+         "based_on": [
+          "[revenue]",
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]",
+          "[L5]"
+         ],
+         "text": "Annual revenue $2.94M across five locations in OH, PA and NY"
+        },
+        {
+         "based_on": [
+          "[C1]",
+          "[C2]"
+         ],
+         "text": "Claims history shows two closed incidents with no open claims"
+        },
+        {
+         "based_on": [
+          "[sum]",
+          "[T1]",
+          "[T2]",
+          "[T3]"
+         ],
+         "text": "Insured value is not settled: locations total $10.9M but documents state $9.6M"
+        },
+        {
+         "based_on": [
+          "[L1]",
+          "[L2]",
+          "[L3]",
+          "[L4]",
+          "[L5]"
+         ],
+         "text": "Four of five locations lack sprinklers; Erie has sprinklers"
+        }
+       ],
+       "why": "The insured value is not settled. Three documents disagree with the sum of the location values, and the schedule's own total excludes the Dunkirk location."
+      },
+      "name": "submit_packet",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2787,
+    "ms": 115972,
+    "output_tokens": 485,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:153f0fa11e5392f1": [
+   {
+    "content": [
+     {
+      "id": "zXyGxMgNWBcGxKlFJz2vnfizkyxtdRrR",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Named insured Lakefront Self Storage LLC",
+         "value_text": "Lakefront Self Storage LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Description of operations Drive-up and climate-controlled self storage. No residential units",
+         "value_text": "Drive-up and climate-controlled self storage. No residential units"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Coverages Property, General liability",
+         "value_text": "Property, General liability"
+        },
+        {
+         "basis": "stated",
+         "field": "annual_revenue",
+         "note": null,
+         "place": "p1",
+         "quote": "Gross annual revenue $2,940,000",
+         "value_text": "$2,940,000"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "Requested effective date 02/15/2027",
+         "value_text": "02/15/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total insured value (all locations) $9,600,000",
+         "value_text": "$9,600,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "3HnF3OsEFVG3bpifp49wCxtw9V7ysnO7",
+      "input": {
+       "document_type": "application",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1880,
+    "ms": 85635,
+    "output_tokens": 416,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:17cb567ad1592447": [
+   {
+    "content": [
+     {
+      "id": "yszfmKMh6YGb2WCMMlWND55X19S3tVPO",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Lakefront Self Storage",
+         "value_text": "Lakefront Self Storage"
+        },
+        {
+         "basis": "stated",
+         "field": "business_description",
+         "note": null,
+         "place": "p1",
+         "quote": "Lakefront Self Storage is a family business with drive-up storage along Lake Erie",
+         "value_text": "family business with drive-up storage along Lake Erie"
+        },
+        {
+         "basis": "stated",
+         "field": "coverage_requested",
+         "note": null,
+         "place": "p1",
+         "quote": "Looking for property and GL from February 15",
+         "value_text": "property and GL"
+        },
+        {
+         "basis": "stated",
+         "field": "policy_start",
+         "note": null,
+         "place": "p1",
+         "quote": "February 15",
+         "value_text": "February 15"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "TIV is about $9.6M",
+         "value_text": "$9.6M"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "tdoaotjrmqQWxAVVNJ8Ho2E5WysLKq5e",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 1846,
+    "ms": 68987,
+    "output_tokens": 325,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "text": "The policy_start was rejected because \"February 15\" has no year. I need to leave that out and finish the document.",
+      "type": "text"
+     },
+     {
+      "id": "mfZCAg1D8SsgxWcm1lGQdHzDkobpijx1",
+      "input": {
+       "document_type": "covering_note",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2333,
+    "ms": 35077,
+    "output_tokens": 72,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:197e9ca9638f39ca": [
+   {
+    "content": [
+     {
+      "id": "P6TH5LnwMj2ucvkKu4hfoXA8DsRhr7pT",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "construction"
+        },
+        {
+         "column": "G",
+         "field": "sprinklered"
+        },
+        {
+         "column": "H",
+         "field": "building_value"
+        },
+        {
+         "column": "I",
+         "field": "contents_value"
+        },
+        {
+         "column": "J",
+         "field": "business_income_value"
+        },
+        {
+         "column": "K",
+         "field": "location_total"
+        }
+       ],
+       "first_row": 6,
+       "holds": "locations",
+       "last_row": 9,
+       "table": "SOV"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "Ts4t9YA0nMkQjQ9AmqpnJw0FbTUFu3Qf",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "SOV!A1",
+         "quote": "LAKEFRONT SELF STORAGE LLC",
+         "value_text": "LAKEFRONT SELF STORAGE LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "SOV!K11",
+         "quote": "$9,600,000 {=SUM(K6:K9)}",
+         "value_text": "$9,600,000"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "KjMhYWqfVqGDrHNrVo4CNvSYsogJoei0",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2352,
+    "ms": 101686,
+    "output_tokens": 419,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "UUL3TSt6tIYQ9xsyrAmTNsEzqocHOZH7",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "location_no"
+        },
+        {
+         "column": "B",
+         "field": "address"
+        },
+        {
+         "column": "C",
+         "field": "city"
+        },
+        {
+         "column": "D",
+         "field": "state"
+        },
+        {
+         "column": "E",
+         "field": "year_built"
+        },
+        {
+         "column": "F",
+         "field": "construction"
+        },
+        {
+         "column": "G",
+         "field": "sprinklered"
+        },
+        {
+         "column": "H",
+         "field": "building_value"
+        },
+        {
+         "column": "I",
+         "field": "contents_value"
+        },
+        {
+         "column": "J",
+         "field": "business_income_value"
+        },
+        {
+         "column": "K",
+         "field": "location_total"
+        }
+       ],
+       "first_row": 10,
+       "holds": "locations",
+       "last_row": 10,
+       "table": "SOV"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2901,
+    "ms": 52737,
+    "output_tokens": 226,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "r1h22At956wkdAljdCe1c8FNF3gMLrCE",
+      "input": {
+       "document_type": "schedule_of_values",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 3154,
+    "ms": 16830,
+    "output_tokens": 45,
+    "stop_reason": "tool_use"
+   }
+  ],
+  "reader:2379ea31a42d240a": [
+   {
+    "content": [
+     {
+      "id": "74E9RITQfCwYpIbyrfJ0Tx0INiZrvVKa",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "insured_name",
+         "note": null,
+         "place": "p1",
+         "quote": "Insured Lakefront Self Storage LLC",
+         "value_text": "Lakefront Self Storage LLC"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_issued",
+         "note": null,
+         "place": "p1",
+         "quote": "Report issued 12/10/2026",
+         "value_text": "12/10/2026"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_from",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/15/2022 to 02/15/2027",
+         "value_text": "02/15/2022"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_to",
+         "note": null,
+         "place": "p1",
+         "quote": "Period covered 02/15/2022 to 02/15/2027",
+         "value_text": "02/15/2027"
+        },
+        {
+         "basis": "stated",
+         "field": "claims_count",
+         "note": null,
+         "place": "p1",
+         "quote": "Number of claims: 2",
+         "value_text": "2"
+        },
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": null,
+         "place": "p1",
+         "quote": "Total incurred: $16,050",
+         "value_text": "$16,050"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     },
+     {
+      "id": "lkMHMKKa7hapFgRS99AP4tMILseBJo0o",
+      "input": {
+       "columns": [
+        {
+         "column": "A",
+         "field": "claim_date"
+        },
+        {
+         "column": "C",
+         "field": "claim_cause"
+        },
+        {
+         "column": "D",
+         "field": "claim_status"
+        },
+        {
+         "column": "G",
+         "field": "claim_amount"
+        }
+       ],
+       "first_row": 2,
+       "holds": "claims",
+       "last_row": 3,
+       "table": "p1t1"
+      },
+      "name": "map_table",
+      "type": "tool_use"
+     },
+     {
+      "id": "NptfjLDxb99qf94mxVdyB8PAxP1oiIEC",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2054,
+    "ms": 158598,
+    "output_tokens": 559,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "hrM8YgLeFScCDHuih5YRtsPFfa8E4dSH",
+      "input": {
+       "facts": [
+        {
+         "basis": "stated",
+         "field": "stated_total",
+         "note": "claims total in claims history report",
+         "place": "p1",
+         "quote": "Total incurred: $16,050",
+         "value_text": "$16,050"
+        }
+       ]
+      },
+      "name": "record_facts",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2814,
+    "ms": 42929,
+    "output_tokens": 91,
+    "stop_reason": "tool_use"
+   },
+   {
+    "content": [
+     {
+      "id": "hwwQf0FwEiWOiwmQAivBiOhyHMHs0lxU",
+      "input": {
+       "document_type": "claims_history",
+       "rows_left_out": []
+      },
+      "name": "finish_document",
+      "type": "tool_use"
+     }
+    ],
+    "input_tokens": 2975,
+    "ms": 12363,
+    "output_tokens": 44,
+    "stop_reason": "tool_use"
+   }
+  ]
+ },
+ "status": "completed"
+}
